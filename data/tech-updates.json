@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T22:14:13Z",
+  "updated_at": "2026-11-28T21:11:54Z",
   "items": [
     {
       "title": "Reinforcement learning with prediction-based rewards",
@@ -470,12 +470,21 @@
       "category": "AI & Agents"
     },
     {
-      "title": "Atlantic 1866: information and shipping in the age of the telegraph",
+      "title": "Rødhals Man: a life at the end of the Mesolithic world",
       "summary": "Comments",
       "description": "Comments",
-      "url": "https://atlantic-1866.com/",
+      "url": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
       "source": "Hacker News",
-      "published": "Wed, 25 Nov 2026 20:55:26 +0000",
+      "published": "Wed, 25 Nov 2026 21:27:55 +0000",
+      "category": "Technology"
+    },
+    {
+      "title": "How Old Electromechanical Pinball Machines Work",
+      "summary": "Comments",
+      "description": "Comments",
+      "url": "https://how-old-pinball-machines-work.mattmakai.com/",
+      "source": "Hacker News",
+      "published": "Wed, 25 Nov 2026 16:39:24 +0000",
       "category": "Technology"
     },
     {
@@ -515,6 +524,15 @@
       "category": "AI & Agents"
     },
     {
+      "title": "Essential Reading in the Age of Math 2.0",
+      "summary": "Comments",
+      "description": "Comments",
+      "url": "https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/",
+      "source": "Hacker News",
+      "published": "Wed, 25 Nov 2026 13:56:50 +0000",
+      "category": "Technology"
+    },
+    {
       "title": "Do inconsistent docs hurt AI coding agents?",
       "summary": "Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build. The post Do inconsistent docs hurt AI coding agents? appeared first on Microsoft for Developers .",
       "description": "Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build. The post Do inconsistent docs hurt AI coding agents? appeared first on Microsoft for Developers .",
@@ -524,12 +542,12 @@
       "category": "AI & Agents"
     },
     {
-      "title": "Lydian Chromatic Concept of Tonal Organization",
+      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
       "summary": "Comments",
       "description": "Comments",
-      "url": "https://en.wikipedia.org/wiki/Lydian_Chromatic_Concept_of_Tonal_Organization",
+      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
       "source": "Hacker News",
-      "published": "Wed, 25 Nov 2026 04:46:49 +0000",
+      "published": "Wed, 25 Nov 2026 02:06:32 +0000",
       "category": "Technology"
     },
     {
@@ -791,24 +809,6 @@
       "url": "https://openai.com/index/model-ml-chaz-englander",
       "source": "OpenAI News",
       "published": "Wed, 23 Jul 2025 00:00:00 GMT",
-      "category": "AI & Agents"
-    },
-    {
-      "title": "Introducing our latest image generation model in the API",
-      "summary": "Our latest image generation model is now available in the API via ‘gpt-image-1’—enabling developers and businesses to build professional-grade, customizable visuals directly into their own tools and platforms.",
-      "description": "Our latest image generation model is now available in the API via ‘gpt-image-1’—enabling developers and businesses to build professional-grade, customizable visuals directly into their own tools and platforms.",
-      "url": "https://openai.com/index/image-generation-api",
-      "source": "OpenAI News",
-      "published": "Wed, 23 Apr 2025 10:00:00 GMT",
-      "category": "AI & Agents"
-    },
-    {
-      "title": "The next chapter for UK sovereign AI",
-      "summary": "OpenAI expands its UK partnership with a new Ministry of Justice agreement, bringing ChatGPT to civil servants. It also introduces UK data residency for ChatGPT Enterprise, ChatGPT Edu, and the API Platform to support trusted and secure AI adoption.",
-      "description": "OpenAI expands its UK partnership with a new Ministry of Justice agreement, bringing ChatGPT to civil servants. It also introduces UK data residency for ChatGPT Enterprise, ChatGPT Edu, and the API Platform to support trusted and secure AI adoption.",
-      "url": "https://openai.com/index/the-next-chapter-for-uk-sovereign-ai",
-      "source": "OpenAI News",
-      "published": "Wed, 22 Oct 2025 16:00:00 GMT",
       "category": "AI & Agents"
     }
   ]
