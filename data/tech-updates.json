@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T21:11:54Z",
+  "updated_at": "2026-11-29T21:25:08Z",
   "items": [
     {
       "title": "Reinforcement learning with prediction-based rewards",
@@ -470,24 +470,6 @@
       "category": "AI & Agents"
     },
     {
-      "title": "Rødhals Man: a life at the end of the Mesolithic world",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
-      "source": "Hacker News",
-      "published": "Wed, 25 Nov 2026 21:27:55 +0000",
-      "category": "Technology"
-    },
-    {
-      "title": "How Old Electromechanical Pinball Machines Work",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://how-old-pinball-machines-work.mattmakai.com/",
-      "source": "Hacker News",
-      "published": "Wed, 25 Nov 2026 16:39:24 +0000",
-      "category": "Technology"
-    },
-    {
       "title": "Art of play in the age of AI",
       "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
       "description": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
@@ -495,15 +477,6 @@
       "source": "GitHub Blog",
       "published": "Wed, 25 Nov 2026 16:00:00 +0000",
       "category": "AI & Agents"
-    },
-    {
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "source": "Hacker News",
-      "published": "Wed, 25 Nov 2026 15:16:53 +0000",
-      "category": "Technology"
     },
     {
       "title": "How to choose the next safe step in application modernization",
@@ -524,15 +497,6 @@
       "category": "AI & Agents"
     },
     {
-      "title": "Essential Reading in the Age of Math 2.0",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/",
-      "source": "Hacker News",
-      "published": "Wed, 25 Nov 2026 13:56:50 +0000",
-      "category": "Technology"
-    },
-    {
       "title": "Do inconsistent docs hurt AI coding agents?",
       "summary": "Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build. The post Do inconsistent docs hurt AI coding agents? appeared first on Microsoft for Developers .",
       "description": "Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build. The post Do inconsistent docs hurt AI coding agents? appeared first on Microsoft for Developers .",
@@ -540,15 +504,6 @@
       "source": "Microsoft DevBlogs",
       "published": "Wed, 25 Nov 2026 11:46:06 +0000",
       "category": "AI & Agents"
-    },
-    {
-      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
-      "source": "Hacker News",
-      "published": "Wed, 25 Nov 2026 02:06:32 +0000",
-      "category": "Technology"
     },
     {
       "title": "Adversarial training methods for semi-supervised text classification",
@@ -809,6 +764,51 @@
       "url": "https://openai.com/index/model-ml-chaz-englander",
       "source": "OpenAI News",
       "published": "Wed, 23 Jul 2025 00:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "Introducing our latest image generation model in the API",
+      "summary": "Our latest image generation model is now available in the API via ‘gpt-image-1’—enabling developers and businesses to build professional-grade, customizable visuals directly into their own tools and platforms.",
+      "description": "Our latest image generation model is now available in the API via ‘gpt-image-1’—enabling developers and businesses to build professional-grade, customizable visuals directly into their own tools and platforms.",
+      "url": "https://openai.com/index/image-generation-api",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Apr 2025 10:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "The next chapter for UK sovereign AI",
+      "summary": "OpenAI expands its UK partnership with a new Ministry of Justice agreement, bringing ChatGPT to civil servants. It also introduces UK data residency for ChatGPT Enterprise, ChatGPT Edu, and the API Platform to support trusted and secure AI adoption.",
+      "description": "OpenAI expands its UK partnership with a new Ministry of Justice agreement, bringing ChatGPT to civil servants. It also introduces UK data residency for ChatGPT Enterprise, ChatGPT Edu, and the API Platform to support trusted and secure AI adoption.",
+      "url": "https://openai.com/index/the-next-chapter-for-uk-sovereign-ai",
+      "source": "OpenAI News",
+      "published": "Wed, 22 Oct 2025 16:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "AI in Japan—OpenAI’s Japan Economic Blueprint",
+      "summary": "OpenAI’s Japan Economic Blueprint outlines how Japan can harness AI to boost innovation, strengthen competitiveness, and enable sustainable, inclusive growth.",
+      "description": "OpenAI’s Japan Economic Blueprint outlines how Japan can harness AI to boost innovation, strengthen competitiveness, and enable sustainable, inclusive growth.",
+      "url": "https://openai.com/index/japan-economic-blueprint",
+      "source": "OpenAI News",
+      "published": "Wed, 22 Oct 2025 00:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "A landmark multi-year global partnership with News Corp",
+      "summary": "Companies Join Forces to Enrich OpenAI’s Generative AI Products and Platforms with Premium Journalism",
+      "description": "Companies Join Forces to Enrich OpenAI’s Generative AI Products and Platforms with Premium Journalism",
+      "url": "https://openai.com/index/news-corp-and-openai-sign-landmark-multi-year-global-partnership",
+      "source": "OpenAI News",
+      "published": "Wed, 22 May 2024 13:15:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "Building AI infrastructure with the Effingham County community",
+      "summary": "OpenAI announces Project Camellia in Effingham County, Georgia, with commitments to responsible energy, community investment, jobs, and access to Codex.",
+      "description": "OpenAI announces Project Camellia in Effingham County, Georgia, with commitments to responsible energy, community investment, jobs, and access to Codex.",
+      "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community",
+      "source": "OpenAI News",
+      "published": "Wed, 22 Jul 2026 13:00:00 GMT",
       "category": "AI & Agents"
     }
   ]

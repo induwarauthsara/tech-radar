@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T21:11:54Z",
+  "updated_at": "2026-11-29T21:25:08Z",
   "items": [
     {
       "name": "obsidian-skills",
@@ -14,39 +14,14 @@
   ],
   "developers": [
     {
+      "name": "YeonGyu-Kim",
+      "username": "code-yeongyu",
+      "url": "https://github.com/code-yeongyu"
+    },
+    {
       "name": "SaladDay",
       "username": "SaladDay",
       "url": "https://github.com/SaladDay"
-    },
-    {
-      "name": "Wey Gu",
-      "username": "wey-gu",
-      "url": "https://github.com/wey-gu"
-    },
-    {
-      "name": "Martin Vogel",
-      "username": "DeusData",
-      "url": "https://github.com/DeusData"
-    },
-    {
-      "name": "Douwe Maan",
-      "username": "DouweM",
-      "url": "https://github.com/DouweM"
-    },
-    {
-      "name": "Mervin Praison",
-      "username": "MervinPraison",
-      "url": "https://github.com/MervinPraison"
-    },
-    {
-      "name": "t8y2",
-      "username": "t8y2",
-      "url": "https://github.com/t8y2"
-    },
-    {
-      "name": "Neil",
-      "username": "nwparker",
-      "url": "https://github.com/nwparker"
     },
     {
       "name": "rUv",
@@ -54,29 +29,49 @@
       "url": "https://github.com/ruvnet"
     },
     {
-      "name": "YeonGyu-Kim",
-      "username": "code-yeongyu",
-      "url": "https://github.com/code-yeongyu"
-    },
-    {
-      "name": "Matt Van Horn",
-      "username": "mvanhorn",
-      "url": "https://github.com/mvanhorn"
-    },
-    {
-      "name": "Claus Ibsen",
-      "username": "davsclaus",
-      "url": "https://github.com/davsclaus"
-    },
-    {
-      "name": "Hako",
-      "username": "devswha",
-      "url": "https://github.com/devswha"
-    },
-    {
       "name": "Jules Lasne",
       "username": "Seluj78",
       "url": "https://github.com/Seluj78"
+    },
+    {
+      "name": "Neil",
+      "username": "nwparker",
+      "url": "https://github.com/nwparker"
+    },
+    {
+      "name": "Wey Gu",
+      "username": "wey-gu",
+      "url": "https://github.com/wey-gu"
+    },
+    {
+      "name": "Colby Mchenry",
+      "username": "colbymchenry",
+      "url": "https://github.com/colbymchenry"
+    },
+    {
+      "name": "Michael Ramos",
+      "username": "backnotprop",
+      "url": "https://github.com/backnotprop"
+    },
+    {
+      "name": "Kun Chen",
+      "username": "kunchenguid",
+      "url": "https://github.com/kunchenguid"
+    },
+    {
+      "name": "Martin Vogel",
+      "username": "DeusData",
+      "url": "https://github.com/DeusData"
+    },
+    {
+      "name": "t8y2",
+      "username": "t8y2",
+      "url": "https://github.com/t8y2"
+    },
+    {
+      "name": "Mitchell Hashimoto",
+      "username": "mitchellh",
+      "url": "https://github.com/mitchellh"
     },
     {
       "name": "Igor Lukanin",
@@ -84,34 +79,39 @@
       "url": "https://github.com/igorlukanin"
     },
     {
-      "name": "Ruben Bridgewater",
-      "username": "BridgeAR",
-      "url": "https://github.com/BridgeAR"
-    },
-    {
-      "name": "Chimney",
-      "username": "ccch1mneyyy",
-      "url": "https://github.com/ccch1mneyyy"
-    },
-    {
-      "name": "Tom Owers",
-      "username": "Gilbert09",
-      "url": "https://github.com/Gilbert09"
-    },
-    {
-      "name": "Dash",
-      "username": "dashhuang",
-      "url": "https://github.com/dashhuang"
-    },
-    {
-      "name": "冬霧",
-      "username": "chthollyphile",
-      "url": "https://github.com/chthollyphile"
+      "name": "Hako",
+      "username": "devswha",
+      "url": "https://github.com/devswha"
     },
     {
       "name": "Danila Poyarkov",
       "username": "dannote",
       "url": "https://github.com/dannote"
+    },
+    {
+      "name": "Wesley Liddick",
+      "username": "Wei-Shaw",
+      "url": "https://github.com/Wei-Shaw"
+    },
+    {
+      "name": "Pratham Mishra",
+      "username": "Pratham-Mishra04",
+      "url": "https://github.com/Pratham-Mishra04"
+    },
+    {
+      "name": "rafareborn",
+      "username": "hxreborn",
+      "url": "https://github.com/hxreborn"
+    },
+    {
+      "name": "Rasmus Widing",
+      "username": "Wirasm",
+      "url": "https://github.com/Wirasm"
+    },
+    {
+      "name": "Paul Bakaus",
+      "username": "pbakaus",
+      "url": "https://github.com/pbakaus"
     }
   ]
 }
