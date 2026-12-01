@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T21:25:08Z",
+  "updated_at": "2026-12-01T04:04:22Z",
   "items": [
     {
       "name": "obsidian-skills",
@@ -14,14 +14,14 @@
   ],
   "developers": [
     {
-      "name": "YeonGyu-Kim",
-      "username": "code-yeongyu",
-      "url": "https://github.com/code-yeongyu"
-    },
-    {
       "name": "SaladDay",
       "username": "SaladDay",
       "url": "https://github.com/SaladDay"
+    },
+    {
+      "name": "YeonGyu-Kim",
+      "username": "code-yeongyu",
+      "url": "https://github.com/code-yeongyu"
     },
     {
       "name": "rUv",
@@ -29,34 +29,29 @@
       "url": "https://github.com/ruvnet"
     },
     {
-      "name": "Jules Lasne",
-      "username": "Seluj78",
-      "url": "https://github.com/Seluj78"
-    },
-    {
-      "name": "Neil",
-      "username": "nwparker",
-      "url": "https://github.com/nwparker"
-    },
-    {
-      "name": "Wey Gu",
-      "username": "wey-gu",
-      "url": "https://github.com/wey-gu"
-    },
-    {
       "name": "Colby Mchenry",
       "username": "colbymchenry",
       "url": "https://github.com/colbymchenry"
     },
     {
-      "name": "Michael Ramos",
-      "username": "backnotprop",
-      "url": "https://github.com/backnotprop"
+      "name": "Maziyar Panahi",
+      "username": "maziyarpanahi",
+      "url": "https://github.com/maziyarpanahi"
     },
     {
-      "name": "Kun Chen",
-      "username": "kunchenguid",
-      "url": "https://github.com/kunchenguid"
+      "name": "Matt",
+      "username": "mattzcarey",
+      "url": "https://github.com/mattzcarey"
+    },
+    {
+      "name": "lauren",
+      "username": "poteto",
+      "url": "https://github.com/poteto"
+    },
+    {
+      "name": "Gaurav Gosain",
+      "username": "Gaurav-Gosain",
+      "url": "https://github.com/Gaurav-Gosain"
     },
     {
       "name": "Martin Vogel",
@@ -64,24 +59,39 @@
       "url": "https://github.com/DeusData"
     },
     {
-      "name": "t8y2",
-      "username": "t8y2",
-      "url": "https://github.com/t8y2"
+      "name": "Cheng",
+      "username": "zcbenz",
+      "url": "https://github.com/zcbenz"
     },
     {
-      "name": "Mitchell Hashimoto",
-      "username": "mitchellh",
-      "url": "https://github.com/mitchellh"
+      "name": "Hannes Rudolph",
+      "username": "hannesrudolph",
+      "url": "https://github.com/hannesrudolph"
     },
     {
-      "name": "Igor Lukanin",
-      "username": "igorlukanin",
-      "url": "https://github.com/igorlukanin"
+      "name": "odykyi",
+      "username": "odykyi",
+      "url": "https://github.com/odykyi"
     },
     {
-      "name": "Hako",
-      "username": "devswha",
-      "url": "https://github.com/devswha"
+      "name": "Addy Osmani",
+      "username": "addyosmani",
+      "url": "https://github.com/addyosmani"
+    },
+    {
+      "name": "Graham Steffaniak",
+      "username": "gtsteffaniak",
+      "url": "https://github.com/gtsteffaniak"
+    },
+    {
+      "name": "Ruslan Konviser",
+      "username": "evereq",
+      "url": "https://github.com/evereq"
+    },
+    {
+      "name": "Илия",
+      "username": "777genius",
+      "url": "https://github.com/777genius"
     },
     {
       "name": "Danila Poyarkov",
@@ -89,29 +99,19 @@
       "url": "https://github.com/dannote"
     },
     {
-      "name": "Wesley Liddick",
-      "username": "Wei-Shaw",
-      "url": "https://github.com/Wei-Shaw"
+      "name": "Hako",
+      "username": "devswha",
+      "url": "https://github.com/devswha"
     },
     {
-      "name": "Pratham Mishra",
-      "username": "Pratham-Mishra04",
-      "url": "https://github.com/Pratham-Mishra04"
+      "name": "YHH",
+      "username": "esengine",
+      "url": "https://github.com/esengine"
     },
     {
-      "name": "rafareborn",
-      "username": "hxreborn",
-      "url": "https://github.com/hxreborn"
-    },
-    {
-      "name": "Rasmus Widing",
-      "username": "Wirasm",
-      "url": "https://github.com/Wirasm"
-    },
-    {
-      "name": "Paul Bakaus",
-      "username": "pbakaus",
-      "url": "https://github.com/pbakaus"
+      "name": "shiaho",
+      "username": "shiaho777",
+      "url": "https://github.com/shiaho777"
     }
   ]
 }
