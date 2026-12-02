@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T04:04:22Z",
+  "updated_at": "2026-12-02T11:56:30Z",
   "items": [
     {
       "name": "obsidian-skills",
@@ -14,19 +14,19 @@
   ],
   "developers": [
     {
-      "name": "SaladDay",
-      "username": "SaladDay",
-      "url": "https://github.com/SaladDay"
-    },
-    {
       "name": "YeonGyu-Kim",
       "username": "code-yeongyu",
       "url": "https://github.com/code-yeongyu"
     },
     {
-      "name": "rUv",
-      "username": "ruvnet",
-      "url": "https://github.com/ruvnet"
+      "name": "SaladDay",
+      "username": "SaladDay",
+      "url": "https://github.com/SaladDay"
+    },
+    {
+      "name": "Tienson Qin",
+      "username": "tiensonqin",
+      "url": "https://github.com/tiensonqin"
     },
     {
       "name": "Colby Mchenry",
@@ -34,49 +34,14 @@
       "url": "https://github.com/colbymchenry"
     },
     {
-      "name": "Maziyar Panahi",
-      "username": "maziyarpanahi",
-      "url": "https://github.com/maziyarpanahi"
-    },
-    {
       "name": "Matt",
       "username": "mattzcarey",
       "url": "https://github.com/mattzcarey"
     },
     {
-      "name": "lauren",
-      "username": "poteto",
-      "url": "https://github.com/poteto"
-    },
-    {
-      "name": "Gaurav Gosain",
-      "username": "Gaurav-Gosain",
-      "url": "https://github.com/Gaurav-Gosain"
-    },
-    {
-      "name": "Martin Vogel",
-      "username": "DeusData",
-      "url": "https://github.com/DeusData"
-    },
-    {
-      "name": "Cheng",
-      "username": "zcbenz",
-      "url": "https://github.com/zcbenz"
-    },
-    {
-      "name": "Hannes Rudolph",
-      "username": "hannesrudolph",
-      "url": "https://github.com/hannesrudolph"
-    },
-    {
-      "name": "odykyi",
-      "username": "odykyi",
-      "url": "https://github.com/odykyi"
-    },
-    {
-      "name": "Addy Osmani",
-      "username": "addyosmani",
-      "url": "https://github.com/addyosmani"
+      "name": "rUv",
+      "username": "ruvnet",
+      "url": "https://github.com/ruvnet"
     },
     {
       "name": "Graham Steffaniak",
@@ -84,19 +49,24 @@
       "url": "https://github.com/gtsteffaniak"
     },
     {
-      "name": "Ruslan Konviser",
-      "username": "evereq",
-      "url": "https://github.com/evereq"
+      "name": "Simon Klee",
+      "username": "simonklee",
+      "url": "https://github.com/simonklee"
     },
     {
-      "name": "Илия",
-      "username": "777genius",
-      "url": "https://github.com/777genius"
+      "name": "Dogan Can Bakir",
+      "username": "dogancanbakir",
+      "url": "https://github.com/dogancanbakir"
     },
     {
-      "name": "Danila Poyarkov",
-      "username": "dannote",
-      "url": "https://github.com/dannote"
+      "name": "Vlad Shulcz",
+      "username": "vshulcz",
+      "url": "https://github.com/vshulcz"
+    },
+    {
+      "name": "Michael Brooks",
+      "username": "mwbrooks",
+      "url": "https://github.com/mwbrooks"
     },
     {
       "name": "Hako",
@@ -104,14 +74,44 @@
       "url": "https://github.com/devswha"
     },
     {
-      "name": "YHH",
-      "username": "esengine",
-      "url": "https://github.com/esengine"
+      "name": "odykyi",
+      "username": "odykyi",
+      "url": "https://github.com/odykyi"
     },
     {
-      "name": "shiaho",
-      "username": "shiaho777",
-      "url": "https://github.com/shiaho777"
+      "name": "Maziyar Panahi",
+      "username": "maziyarpanahi",
+      "url": "https://github.com/maziyarpanahi"
+    },
+    {
+      "name": "Shaw",
+      "username": "lalalune",
+      "url": "https://github.com/lalalune"
+    },
+    {
+      "name": "Emil Ernerfeldt",
+      "username": "emilk",
+      "url": "https://github.com/emilk"
+    },
+    {
+      "name": "Dr_rOot",
+      "username": "agalwood",
+      "url": "https://github.com/agalwood"
+    },
+    {
+      "name": "João Moura",
+      "username": "joaomdmoura",
+      "url": "https://github.com/joaomdmoura"
+    },
+    {
+      "name": "LoopGlitch26",
+      "username": "LoopGlitch26",
+      "url": "https://github.com/LoopGlitch26"
+    },
+    {
+      "name": "Sebastian Raschka",
+      "username": "rasbt",
+      "url": "https://github.com/rasbt"
     }
   ]
 }
