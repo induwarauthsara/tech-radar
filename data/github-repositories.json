@@ -1,32 +1,57 @@
 {
-  "updated_at": "2026-12-02T11:56:30Z",
+  "updated_at": "2026-12-03T16:00:11Z",
   "items": [
     {
-      "name": "obsidian-skills",
-      "full_name": "obsidianmd/obsidian-skills",
-      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "url": "https://github.com/obsidianmd/obsidian-skills",
-      "language": "Shell",
-      "stars_label": "53,975",
-      "period_stars": "704 stars this week",
+      "name": "artex-global",
+      "full_name": "jiwoochris/artex-global",
+      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+      "url": "https://github.com/jiwoochris/artex-global",
+      "language": "Go",
+      "stars_label": "5,727",
+      "period_stars": "658 stars this week",
       "trend_period": "Weekly"
+    },
+    {
+      "name": "replica-skill",
+      "full_name": "Jakeschincariol/replica-skill",
+      "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
+      "url": "https://github.com/Jakeschincariol/replica-skill",
+      "language": "Python",
+      "stars_label": "11,283",
+      "period_stars": "4,085 stars this month",
+      "trend_period": "Monthly"
     }
   ],
   "developers": [
     {
-      "name": "YeonGyu-Kim",
-      "username": "code-yeongyu",
-      "url": "https://github.com/code-yeongyu"
-    },
-    {
-      "name": "SaladDay",
-      "username": "SaladDay",
-      "url": "https://github.com/SaladDay"
+      "name": "Paul Bakaus",
+      "username": "pbakaus",
+      "url": "https://github.com/pbakaus"
     },
     {
       "name": "Tienson Qin",
       "username": "tiensonqin",
       "url": "https://github.com/tiensonqin"
+    },
+    {
+      "name": "Shaw",
+      "username": "lalalune",
+      "url": "https://github.com/lalalune"
+    },
+    {
+      "name": "Ben Halpern",
+      "username": "benhalpern",
+      "url": "https://github.com/benhalpern"
+    },
+    {
+      "name": "Michael Ramos",
+      "username": "backnotprop",
+      "url": "https://github.com/backnotprop"
+    },
+    {
+      "name": "Chimney",
+      "username": "ccch1mneyyy",
+      "url": "https://github.com/ccch1mneyyy"
     },
     {
       "name": "Colby Mchenry",
@@ -39,54 +64,14 @@
       "url": "https://github.com/mattzcarey"
     },
     {
-      "name": "rUv",
-      "username": "ruvnet",
-      "url": "https://github.com/ruvnet"
+      "name": "scotares",
+      "username": "eric8810",
+      "url": "https://github.com/eric8810"
     },
     {
-      "name": "Graham Steffaniak",
-      "username": "gtsteffaniak",
-      "url": "https://github.com/gtsteffaniak"
-    },
-    {
-      "name": "Simon Klee",
-      "username": "simonklee",
-      "url": "https://github.com/simonklee"
-    },
-    {
-      "name": "Dogan Can Bakir",
-      "username": "dogancanbakir",
-      "url": "https://github.com/dogancanbakir"
-    },
-    {
-      "name": "Vlad Shulcz",
-      "username": "vshulcz",
-      "url": "https://github.com/vshulcz"
-    },
-    {
-      "name": "Michael Brooks",
-      "username": "mwbrooks",
-      "url": "https://github.com/mwbrooks"
-    },
-    {
-      "name": "Hako",
-      "username": "devswha",
-      "url": "https://github.com/devswha"
-    },
-    {
-      "name": "odykyi",
-      "username": "odykyi",
-      "url": "https://github.com/odykyi"
-    },
-    {
-      "name": "Maziyar Panahi",
-      "username": "maziyarpanahi",
-      "url": "https://github.com/maziyarpanahi"
-    },
-    {
-      "name": "Shaw",
-      "username": "lalalune",
-      "url": "https://github.com/lalalune"
+      "name": "YeonGyu-Kim",
+      "username": "code-yeongyu",
+      "url": "https://github.com/code-yeongyu"
     },
     {
       "name": "Emil Ernerfeldt",
@@ -94,9 +79,39 @@
       "url": "https://github.com/emilk"
     },
     {
+      "name": "odykyi",
+      "username": "odykyi",
+      "url": "https://github.com/odykyi"
+    },
+    {
+      "name": "Slava Kurilyak",
+      "username": "slavakurilyak",
+      "url": "https://github.com/slavakurilyak"
+    },
+    {
+      "name": "rUv",
+      "username": "ruvnet",
+      "url": "https://github.com/ruvnet"
+    },
+    {
       "name": "Dr_rOot",
       "username": "agalwood",
       "url": "https://github.com/agalwood"
+    },
+    {
+      "name": "zhayujie",
+      "username": "zhayujie",
+      "url": "https://github.com/zhayujie"
+    },
+    {
+      "name": "Alpamys Makazhan",
+      "username": "MakazhanAlpamys",
+      "url": "https://github.com/MakazhanAlpamys"
+    },
+    {
+      "name": "Maximilian Roos",
+      "username": "max-sixty",
+      "url": "https://github.com/max-sixty"
     },
     {
       "name": "João Moura",
@@ -107,11 +122,6 @@
       "name": "LoopGlitch26",
       "username": "LoopGlitch26",
       "url": "https://github.com/LoopGlitch26"
-    },
-    {
-      "name": "Sebastian Raschka",
-      "username": "rasbt",
-      "url": "https://github.com/rasbt"
     }
   ]
 }
