@@ -1,127 +1,67 @@
 {
-  "updated_at": "2026-12-04T21:34:27Z",
+  "updated_at": "2026-12-05T21:25:12Z",
   "items": [
     {
-      "name": "bitcoin",
-      "full_name": "bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "language": "C++",
-      "stars_label": "90,994",
-      "period_stars": "47 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "openui",
-      "full_name": "thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "url": "https://github.com/thesysdev/openui",
-      "language": "TypeScript",
-      "stars_label": "17,104",
-      "period_stars": "222 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "openworker",
-      "full_name": "andrewyng/openworker",
-      "description": "",
-      "url": "https://github.com/andrewyng/openworker",
+      "name": "omlx",
+      "full_name": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "url": "https://github.com/jundot/omlx",
       "language": "Python",
-      "stars_label": "20,360",
-      "period_stars": "291 stars today",
+      "stars_label": "24,437",
+      "period_stars": "75 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "ciencia-da-computacao",
-      "full_name": "Universidade-Livre/ciencia-da-computacao",
-      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "language": "",
-      "stars_label": "21,286",
-      "period_stars": "58 stars today",
+      "name": "unsloth",
+      "full_name": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "url": "https://github.com/unslothai/unsloth",
+      "language": "Python",
+      "stars_label": "81,154",
+      "period_stars": "175 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "Droidspaces-OSS",
-      "full_name": "ravindu644/Droidspaces-OSS",
-      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
-      "language": "Kotlin",
-      "stars_label": "3,041",
-      "period_stars": "134 stars today",
+      "name": "Strata",
+      "full_name": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "url": "https://github.com/Niko1221/Strata",
+      "language": "C++",
+      "stars_label": "51,900",
+      "period_stars": "787 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "infisical",
-      "full_name": "Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "url": "https://github.com/Infisical/infisical",
+      "name": "mcp-server-guide",
+      "full_name": "figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "language": "Python",
+      "stars_label": "2,366",
+      "period_stars": "36 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "wacrm",
+      "full_name": "ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "url": "https://github.com/ArnasDon/wacrm",
       "language": "TypeScript",
-      "stars_label": "31,288",
-      "period_stars": "102 stars today",
+      "stars_label": "3,229",
+      "period_stars": "156 stars today",
       "trend_period": "Daily"
-    },
-    {
-      "name": "formal-math",
-      "full_name": "anthropics/formal-math",
-      "description": "",
-      "url": "https://github.com/anthropics/formal-math",
-      "language": "Lean",
-      "stars_label": "1,904",
-      "period_stars": "757 stars this week",
-      "trend_period": "Weekly"
-    },
-    {
-      "name": "awesome-design-md",
-      "full_name": "VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "language": "",
-      "stars_label": "133,201",
-      "period_stars": "3,096 stars this week",
-      "trend_period": "Weekly"
-    },
-    {
-      "name": "qm",
-      "full_name": "yc-software/qm",
-      "description": "Multiplayer agent harness for teams",
-      "url": "https://github.com/yc-software/qm",
-      "language": "TypeScript",
-      "stars_label": "16,257",
-      "period_stars": "436 stars this week",
-      "trend_period": "Weekly"
-    },
-    {
-      "name": "ladybird",
-      "full_name": "LadybirdBrowser/ladybird",
-      "description": "Truly independent web browser",
-      "url": "https://github.com/LadybirdBrowser/ladybird",
-      "language": "Rust",
-      "stars_label": "70,431",
-      "period_stars": "3,784 stars this month",
-      "trend_period": "Monthly"
     }
   ],
   "developers": [
     {
-      "name": "Paul Bakaus",
-      "username": "pbakaus",
-      "url": "https://github.com/pbakaus"
-    },
-    {
-      "name": "Derek Ross",
-      "username": "derekross",
-      "url": "https://github.com/derekross"
-    },
-    {
-      "name": "sam",
-      "username": "sam-goodwin",
-      "url": "https://github.com/sam-goodwin"
-    },
-    {
       "name": "DeepCold",
       "username": "deepcoldy",
       "url": "https://github.com/deepcoldy"
+    },
+    {
+      "name": "Chimney",
+      "username": "ccch1mneyyy",
+      "url": "https://github.com/ccch1mneyyy"
     },
     {
       "name": "Michael Ramos",
@@ -129,9 +69,69 @@
       "url": "https://github.com/backnotprop"
     },
     {
+      "name": "Derek Ross",
+      "username": "derekross",
+      "url": "https://github.com/derekross"
+    },
+    {
+      "name": "Dominic Gannaway",
+      "username": "trueadm",
+      "url": "https://github.com/trueadm"
+    },
+    {
+      "name": "cg33",
+      "username": "chenhg5",
+      "url": "https://github.com/chenhg5"
+    },
+    {
+      "name": "Paul Bakaus",
+      "username": "pbakaus",
+      "url": "https://github.com/pbakaus"
+    },
+    {
       "name": "Andre Rinas",
       "username": "andreknieriem",
       "url": "https://github.com/andreknieriem"
+    },
+    {
+      "name": "Ryan Cavanaugh",
+      "username": "RyanCavanaugh",
+      "url": "https://github.com/RyanCavanaugh"
+    },
+    {
+      "name": "EVA",
+      "username": "100yenadmin",
+      "url": "https://github.com/100yenadmin"
+    },
+    {
+      "name": "Richie McIlroy",
+      "username": "richiemcilroy",
+      "url": "https://github.com/richiemcilroy"
+    },
+    {
+      "name": "Alexandre Dulaunoy",
+      "username": "adulau",
+      "url": "https://github.com/adulau"
+    },
+    {
+      "name": "Vincenzo Fornaro",
+      "username": "JustVugg",
+      "url": "https://github.com/JustVugg"
+    },
+    {
+      "name": "Teng Lin",
+      "username": "teng-lin",
+      "url": "https://github.com/teng-lin"
+    },
+    {
+      "name": "AutoJanitor",
+      "username": "Scottcjn",
+      "url": "https://github.com/Scottcjn"
+    },
+    {
+      "name": "Mike Penz",
+      "username": "mikepenz",
+      "url": "https://github.com/mikepenz"
     },
     {
       "name": "zhayujie",
@@ -144,64 +144,14 @@
       "url": "https://github.com/slavakurilyak"
     },
     {
-      "name": "Shaw",
-      "username": "lalalune",
-      "url": "https://github.com/lalalune"
+      "name": "Christian Byrne",
+      "username": "christian-byrne",
+      "url": "https://github.com/christian-byrne"
     },
     {
-      "name": "Yu Zhang",
-      "username": "yzhangcs",
-      "url": "https://github.com/yzhangcs"
-    },
-    {
-      "name": "jxxghp",
-      "username": "jxxghp",
-      "url": "https://github.com/jxxghp"
-    },
-    {
-      "name": "Chenyme",
-      "username": "chenyme",
-      "url": "https://github.com/chenyme"
-    },
-    {
-      "name": "Chimney",
-      "username": "ccch1mneyyy",
-      "url": "https://github.com/ccch1mneyyy"
-    },
-    {
-      "name": "Andrew Nakas",
-      "username": "andrewnakas",
-      "url": "https://github.com/andrewnakas"
-    },
-    {
-      "name": "Mike Penz",
-      "username": "mikepenz",
-      "url": "https://github.com/mikepenz"
-    },
-    {
-      "name": "Vincenzo Fornaro",
-      "username": "JustVugg",
-      "url": "https://github.com/JustVugg"
-    },
-    {
-      "name": "Gaurav Gosain",
-      "username": "Gaurav-Gosain",
-      "url": "https://github.com/Gaurav-Gosain"
-    },
-    {
-      "name": "Bob",
-      "username": "TimeToBuildBob",
-      "url": "https://github.com/TimeToBuildBob"
-    },
-    {
-      "name": "Myles Scolnick",
-      "username": "mscolnick",
-      "url": "https://github.com/mscolnick"
-    },
-    {
-      "name": "Elie Steinbock",
-      "username": "elie222",
-      "url": "https://github.com/elie222"
+      "name": "Dotta",
+      "username": "cryppadotta",
+      "url": "https://github.com/cryppadotta"
     }
   ]
 }
