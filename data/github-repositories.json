@@ -1,102 +1,72 @@
 {
-  "updated_at": "2026-12-05T21:25:12Z",
+  "updated_at": "2026-12-06T21:26:20Z",
   "items": [
     {
-      "name": "omlx",
-      "full_name": "jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "url": "https://github.com/jundot/omlx",
+      "name": "icm-architect",
+      "full_name": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "url": "https://github.com/RinDig/icm-architect",
       "language": "Python",
-      "stars_label": "24,437",
-      "period_stars": "75 stars today",
+      "stars_label": "7,155",
+      "period_stars": "2,810 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "unsloth",
-      "full_name": "unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "url": "https://github.com/unslothai/unsloth",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
       "language": "Python",
-      "stars_label": "81,154",
-      "period_stars": "175 stars today",
+      "stars_label": "7,720",
+      "period_stars": "73 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "Strata",
-      "full_name": "Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "url": "https://github.com/Niko1221/Strata",
+      "name": "crossdesk",
+      "full_name": "kunkundi/crossdesk",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "url": "https://github.com/kunkundi/crossdesk",
       "language": "C++",
-      "stars_label": "51,900",
-      "period_stars": "787 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "mcp-server-guide",
-      "full_name": "figma/mcp-server-guide",
-      "description": "A guide on how to use the Figma MCP server",
-      "url": "https://github.com/figma/mcp-server-guide",
-      "language": "Python",
-      "stars_label": "2,366",
-      "period_stars": "36 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "wacrm",
-      "full_name": "ArnasDon/wacrm",
-      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "url": "https://github.com/ArnasDon/wacrm",
-      "language": "TypeScript",
-      "stars_label": "3,229",
-      "period_stars": "156 stars today",
-      "trend_period": "Daily"
+      "stars_label": "12,046",
+      "period_stars": "2,930 stars this week",
+      "trend_period": "Weekly"
     }
   ],
   "developers": [
-    {
-      "name": "DeepCold",
-      "username": "deepcoldy",
-      "url": "https://github.com/deepcoldy"
-    },
-    {
-      "name": "Chimney",
-      "username": "ccch1mneyyy",
-      "url": "https://github.com/ccch1mneyyy"
-    },
-    {
-      "name": "Michael Ramos",
-      "username": "backnotprop",
-      "url": "https://github.com/backnotprop"
-    },
     {
       "name": "Derek Ross",
       "username": "derekross",
       "url": "https://github.com/derekross"
     },
     {
-      "name": "Dominic Gannaway",
-      "username": "trueadm",
-      "url": "https://github.com/trueadm"
+      "name": "DeepCold",
+      "username": "deepcoldy",
+      "url": "https://github.com/deepcoldy"
     },
     {
-      "name": "cg33",
-      "username": "chenhg5",
-      "url": "https://github.com/chenhg5"
+      "name": "David Nguyen",
+      "username": "hoangsvit",
+      "url": "https://github.com/hoangsvit"
     },
     {
-      "name": "Paul Bakaus",
-      "username": "pbakaus",
-      "url": "https://github.com/pbakaus"
+      "name": "Amir Raminfar",
+      "username": "amir20",
+      "url": "https://github.com/amir20"
     },
     {
-      "name": "Andre Rinas",
-      "username": "andreknieriem",
-      "url": "https://github.com/andreknieriem"
+      "name": "tt-a1i",
+      "username": "tt-a1i",
+      "url": "https://github.com/tt-a1i"
     },
     {
-      "name": "Ryan Cavanaugh",
-      "username": "RyanCavanaugh",
-      "url": "https://github.com/RyanCavanaugh"
+      "name": "Henrik Rydgård",
+      "username": "hrydgard",
+      "url": "https://github.com/hrydgard"
+    },
+    {
+      "name": "Elie Steinbock",
+      "username": "elie222",
+      "url": "https://github.com/elie222"
     },
     {
       "name": "EVA",
@@ -104,44 +74,24 @@
       "url": "https://github.com/100yenadmin"
     },
     {
-      "name": "Richie McIlroy",
-      "username": "richiemcilroy",
-      "url": "https://github.com/richiemcilroy"
-    },
-    {
-      "name": "Alexandre Dulaunoy",
-      "username": "adulau",
-      "url": "https://github.com/adulau"
-    },
-    {
-      "name": "Vincenzo Fornaro",
-      "username": "JustVugg",
-      "url": "https://github.com/JustVugg"
-    },
-    {
       "name": "Teng Lin",
       "username": "teng-lin",
       "url": "https://github.com/teng-lin"
     },
     {
-      "name": "AutoJanitor",
-      "username": "Scottcjn",
-      "url": "https://github.com/Scottcjn"
+      "name": "Kim Morrison",
+      "username": "kim-em",
+      "url": "https://github.com/kim-em"
     },
     {
-      "name": "Mike Penz",
-      "username": "mikepenz",
-      "url": "https://github.com/mikepenz"
+      "name": "Luis Novo",
+      "username": "lfnovo",
+      "url": "https://github.com/lfnovo"
     },
     {
-      "name": "zhayujie",
-      "username": "zhayujie",
-      "url": "https://github.com/zhayujie"
-    },
-    {
-      "name": "Slava Kurilyak",
-      "username": "slavakurilyak",
-      "url": "https://github.com/slavakurilyak"
+      "name": "Richie McIlroy",
+      "username": "richiemcilroy",
+      "url": "https://github.com/richiemcilroy"
     },
     {
       "name": "Christian Byrne",
@@ -149,9 +99,39 @@
       "url": "https://github.com/christian-byrne"
     },
     {
-      "name": "Dotta",
-      "username": "cryppadotta",
-      "url": "https://github.com/cryppadotta"
+      "name": "Michael Ramos",
+      "username": "backnotprop",
+      "url": "https://github.com/backnotprop"
+    },
+    {
+      "name": "BlivionIaG",
+      "username": "BlivionIaG",
+      "url": "https://github.com/BlivionIaG"
+    },
+    {
+      "name": "sam",
+      "username": "sam-goodwin",
+      "url": "https://github.com/sam-goodwin"
+    },
+    {
+      "name": "Matt Van Horn",
+      "username": "mvanhorn",
+      "url": "https://github.com/mvanhorn"
+    },
+    {
+      "name": "YeonGyu-Kim",
+      "username": "code-yeongyu",
+      "url": "https://github.com/code-yeongyu"
+    },
+    {
+      "name": "Chimney",
+      "username": "ccch1mneyyy",
+      "url": "https://github.com/ccch1mneyyy"
+    },
+    {
+      "name": "zhayujie",
+      "username": "zhayujie",
+      "url": "https://github.com/zhayujie"
     }
   ]
 }
