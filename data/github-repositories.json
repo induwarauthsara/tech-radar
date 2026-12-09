@@ -1,75 +1,85 @@
 {
-  "updated_at": "2026-12-08T03:07:10Z",
+  "updated_at": "2026-12-09T00:14:40Z",
   "items": [
     {
-      "name": "basalt",
-      "full_name": "jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "url": "https://github.com/jesdga95/basalt",
-      "language": "C++",
-      "stars_label": "4,094",
-      "period_stars": "523 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "magnitude",
-      "full_name": "magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "language": "Rust",
-      "stars_label": "11,941",
-      "period_stars": "1,026 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "awesome-remote-job",
-      "full_name": "lukasz-madon/awesome-remote-job",
-      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
-      "url": "https://github.com/lukasz-madon/awesome-remote-job",
-      "language": "",
-      "stars_label": "54,438",
-      "period_stars": "1,780 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "mail",
-      "full_name": "flectar/mail",
-      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-      "url": "https://github.com/flectar/mail",
-      "language": "Rust",
-      "stars_label": "3,121",
-      "period_stars": "270 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "OpenCLI",
-      "full_name": "jackwener/OpenCLI",
-      "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
-      "url": "https://github.com/jackwener/OpenCLI",
-      "language": "JavaScript",
-      "stars_label": "32,283",
-      "period_stars": "124 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "awesome-go",
-      "full_name": "avelino/awesome-go",
-      "description": "A curated list of awesome Go frameworks, libraries and software",
-      "url": "https://github.com/avelino/awesome-go",
+      "name": "helm",
+      "full_name": "helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "url": "https://github.com/helm/helm",
       "language": "Go",
-      "stars_label": "198,252",
-      "period_stars": "219 stars today",
+      "stars_label": "30,721",
+      "period_stars": "23 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "ui-ux-pro-max-skill",
-      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "language": "Python",
-      "stars_label": "160,638",
-      "period_stars": "14,411 stars this month",
-      "trend_period": "Monthly"
+      "name": "prettier",
+      "full_name": "prettier/prettier",
+      "description": "Prettier is an opinionated code formatter.",
+      "url": "https://github.com/prettier/prettier",
+      "language": "JavaScript",
+      "stars_label": "52,658",
+      "period_stars": "19 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "flux2",
+      "full_name": "fluxcd/flux2",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "url": "https://github.com/fluxcd/flux2",
+      "language": "Go",
+      "stars_label": "8,691",
+      "period_stars": "13 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "elasticsearch",
+      "full_name": "elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "url": "https://github.com/elastic/elasticsearch",
+      "language": "Java",
+      "stars_label": "79,086",
+      "period_stars": "18 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "rancher",
+      "full_name": "rancher/rancher",
+      "description": "Complete container management platform",
+      "url": "https://github.com/rancher/rancher",
+      "language": "Go",
+      "stars_label": "26,207",
+      "period_stars": "14 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "harbor",
+      "full_name": "goharbor/harbor",
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "url": "https://github.com/goharbor/harbor",
+      "language": "Go",
+      "stars_label": "30,027",
+      "period_stars": "24 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "meshoptimizer",
+      "full_name": "zeux/meshoptimizer",
+      "description": "Mesh optimization library that makes meshes smaller and faster to render",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "language": "C++",
+      "stars_label": "9,308",
+      "period_stars": "27 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "loki",
+      "full_name": "grafana/loki",
+      "description": "Like Prometheus, but for logs.",
+      "url": "https://github.com/grafana/loki",
+      "language": "Go",
+      "stars_label": "29,518",
+      "period_stars": "29 stars today",
+      "trend_period": "Daily"
     }
   ],
   "developers": [
@@ -79,64 +89,14 @@
       "url": "https://github.com/tt-a1i"
     },
     {
-      "name": "Elie Habib",
-      "username": "koala73",
-      "url": "https://github.com/koala73"
-    },
-    {
-      "name": "Kim Morrison",
-      "username": "kim-em",
-      "url": "https://github.com/kim-em"
-    },
-    {
-      "name": "Derek Ross",
-      "username": "derekross",
-      "url": "https://github.com/derekross"
-    },
-    {
       "name": "David Nguyen",
       "username": "hoangsvit",
       "url": "https://github.com/hoangsvit"
     },
     {
-      "name": "Henrik Rydgård",
-      "username": "hrydgard",
-      "url": "https://github.com/hrydgard"
-    },
-    {
-      "name": "SUH SAECHAN",
-      "username": "Cassiiopeia",
-      "url": "https://github.com/Cassiiopeia"
-    },
-    {
-      "name": "Chimney",
-      "username": "ccch1mneyyy",
-      "url": "https://github.com/ccch1mneyyy"
-    },
-    {
-      "name": "DeepCold",
-      "username": "deepcoldy",
-      "url": "https://github.com/deepcoldy"
-    },
-    {
-      "name": "Ruben Fiszel",
-      "username": "rubenfiszel",
-      "url": "https://github.com/rubenfiszel"
-    },
-    {
-      "name": "Bob",
-      "username": "TimeToBuildBob",
-      "url": "https://github.com/TimeToBuildBob"
-    },
-    {
-      "name": "Wenyu Chiou",
-      "username": "WenyuChiou",
-      "url": "https://github.com/WenyuChiou"
-    },
-    {
-      "name": "YeonGyu-Kim",
-      "username": "code-yeongyu",
-      "url": "https://github.com/code-yeongyu"
+      "name": "Elie Habib",
+      "username": "koala73",
+      "url": "https://github.com/koala73"
     },
     {
       "name": "Jay",
@@ -144,19 +104,54 @@
       "url": "https://github.com/jay23606"
     },
     {
+      "name": "DeepCold",
+      "username": "deepcoldy",
+      "url": "https://github.com/deepcoldy"
+    },
+    {
+      "name": "Derek Ross",
+      "username": "derekross",
+      "url": "https://github.com/derekross"
+    },
+    {
+      "name": "Henrik Rydgård",
+      "username": "hrydgard",
+      "url": "https://github.com/hrydgard"
+    },
+    {
+      "name": "Klarkxy",
+      "username": "klarkxy",
+      "url": "https://github.com/klarkxy"
+    },
+    {
+      "name": "Amir Raminfar",
+      "username": "amir20",
+      "url": "https://github.com/amir20"
+    },
+    {
+      "name": "Martin Vogel",
+      "username": "DeusData",
+      "url": "https://github.com/DeusData"
+    },
+    {
+      "name": "Wenyu Chiou",
+      "username": "WenyuChiou",
+      "url": "https://github.com/WenyuChiou"
+    },
+    {
       "name": "rUv",
       "username": "ruvnet",
       "url": "https://github.com/ruvnet"
     },
     {
-      "name": "Matthew Parker",
-      "username": "SysAdminDoc",
-      "url": "https://github.com/SysAdminDoc"
+      "name": "Garry Tan",
+      "username": "garrytan",
+      "url": "https://github.com/garrytan"
     },
     {
-      "name": "ShirosakiMio",
-      "username": "ShirosakiMio",
-      "url": "https://github.com/ShirosakiMio"
+      "name": "Kim Morrison",
+      "username": "kim-em",
+      "url": "https://github.com/kim-em"
     },
     {
       "name": "LNP",
@@ -164,14 +159,29 @@
       "url": "https://github.com/LNPANDY"
     },
     {
-      "name": "Yuki Iwai",
-      "username": "tenzen-y",
-      "url": "https://github.com/tenzen-y"
+      "name": "Oliver Newth",
+      "username": "n3wth",
+      "url": "https://github.com/n3wth"
     },
     {
-      "name": "Samuel Schlesinger",
-      "username": "SamuelSchlesinger",
-      "url": "https://github.com/SamuelSchlesinger"
+      "name": "Xiaoyu Zhang",
+      "username": "BBuf",
+      "url": "https://github.com/BBuf"
+    },
+    {
+      "name": "Mike Penz",
+      "username": "mikepenz",
+      "url": "https://github.com/mikepenz"
+    },
+    {
+      "name": "brooklyn!",
+      "username": "OutThisLife",
+      "url": "https://github.com/OutThisLife"
+    },
+    {
+      "name": "teorth",
+      "username": "teorth",
+      "url": "https://github.com/teorth"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T03:07:10Z",
+  "updated_at": "2026-12-09T00:14:40Z",
   "seen_repositories": [
     "https://github.com/makecindy/cindy",
     "https://github.com/Nutlope/hallmark",
@@ -241,6 +241,14 @@
     "https://github.com/flectar/mail",
     "https://github.com/jackwener/OpenCLI",
     "https://github.com/avelino/awesome-go",
-    "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "https://github.com/helm/helm",
+    "https://github.com/prettier/prettier",
+    "https://github.com/fluxcd/flux2",
+    "https://github.com/elastic/elasticsearch",
+    "https://github.com/rancher/rancher",
+    "https://github.com/goharbor/harbor",
+    "https://github.com/zeux/meshoptimizer",
+    "https://github.com/grafana/loki"
   ]
 }
