@@ -1,97 +1,72 @@
 {
-  "updated_at": "2026-12-09T00:14:40Z",
+  "updated_at": "2026-12-10T04:26:17Z",
   "items": [
     {
-      "name": "helm",
-      "full_name": "helm/helm",
-      "description": "The Kubernetes Package Manager",
-      "url": "https://github.com/helm/helm",
+      "name": "hindsight",
+      "full_name": "hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "url": "https://github.com/hindsightai/hindsight",
+      "language": "Python",
+      "stars_label": "68,569",
+      "period_stars": "1,573 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "locally-uncensored",
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "language": "TypeScript",
+      "stars_label": "6,505",
+      "period_stars": "504 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "LangBot",
+      "full_name": "langbot-app/LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "url": "https://github.com/langbot-app/LangBot",
+      "language": "Python",
+      "stars_label": "20,780",
+      "period_stars": "265 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "sellbird",
+      "full_name": "ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "language": "Python",
+      "stars_label": "9,933",
+      "period_stars": "264 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "ai-money-maker-handbook",
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "language": "CSS",
+      "stars_label": "9,996",
+      "period_stars": "232 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "agent-beacon",
+      "full_name": "Asymptote-Labs/agent-beacon",
+      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon",
       "language": "Go",
-      "stars_label": "30,721",
-      "period_stars": "23 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "prettier",
-      "full_name": "prettier/prettier",
-      "description": "Prettier is an opinionated code formatter.",
-      "url": "https://github.com/prettier/prettier",
-      "language": "JavaScript",
-      "stars_label": "52,658",
-      "period_stars": "19 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "flux2",
-      "full_name": "fluxcd/flux2",
-      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
-      "url": "https://github.com/fluxcd/flux2",
-      "language": "Go",
-      "stars_label": "8,691",
-      "period_stars": "13 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "elasticsearch",
-      "full_name": "elastic/elasticsearch",
-      "description": "Free and Open Source, Distributed, RESTful Search Engine",
-      "url": "https://github.com/elastic/elasticsearch",
-      "language": "Java",
-      "stars_label": "79,086",
-      "period_stars": "18 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "rancher",
-      "full_name": "rancher/rancher",
-      "description": "Complete container management platform",
-      "url": "https://github.com/rancher/rancher",
-      "language": "Go",
-      "stars_label": "26,207",
-      "period_stars": "14 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "harbor",
-      "full_name": "goharbor/harbor",
-      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
-      "url": "https://github.com/goharbor/harbor",
-      "language": "Go",
-      "stars_label": "30,027",
-      "period_stars": "24 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "meshoptimizer",
-      "full_name": "zeux/meshoptimizer",
-      "description": "Mesh optimization library that makes meshes smaller and faster to render",
-      "url": "https://github.com/zeux/meshoptimizer",
-      "language": "C++",
-      "stars_label": "9,308",
-      "period_stars": "27 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "loki",
-      "full_name": "grafana/loki",
-      "description": "Like Prometheus, but for logs.",
-      "url": "https://github.com/grafana/loki",
-      "language": "Go",
-      "stars_label": "29,518",
-      "period_stars": "29 stars today",
-      "trend_period": "Daily"
+      "stars_label": "4,369",
+      "period_stars": "654 stars this week",
+      "trend_period": "Weekly"
     }
   ],
   "developers": [
     {
-      "name": "tt-a1i",
-      "username": "tt-a1i",
-      "url": "https://github.com/tt-a1i"
-    },
-    {
-      "name": "David Nguyen",
-      "username": "hoangsvit",
-      "url": "https://github.com/hoangsvit"
+      "name": "Mervin Praison",
+      "username": "MervinPraison",
+      "url": "https://github.com/MervinPraison"
     },
     {
       "name": "Elie Habib",
@@ -99,89 +74,94 @@
       "url": "https://github.com/koala73"
     },
     {
+      "name": "David Nguyen",
+      "username": "hoangsvit",
+      "url": "https://github.com/hoangsvit"
+    },
+    {
+      "name": "Paco Cartones",
+      "username": "pacocartones",
+      "url": "https://github.com/pacocartones"
+    },
+    {
+      "name": "tt-a1i",
+      "username": "tt-a1i",
+      "url": "https://github.com/tt-a1i"
+    },
+    {
+      "name": "YeonGyu-Kim",
+      "username": "code-yeongyu",
+      "url": "https://github.com/code-yeongyu"
+    },
+    {
       "name": "Jay",
       "username": "jay23606",
       "url": "https://github.com/jay23606"
     },
     {
-      "name": "DeepCold",
-      "username": "deepcoldy",
-      "url": "https://github.com/deepcoldy"
+      "name": "Elie Steinbock",
+      "username": "elie222",
+      "url": "https://github.com/elie222"
     },
     {
-      "name": "Derek Ross",
-      "username": "derekross",
-      "url": "https://github.com/derekross"
+      "name": "JUN",
+      "username": "lidge-jun",
+      "url": "https://github.com/lidge-jun"
     },
     {
-      "name": "Henrik Rydgård",
-      "username": "hrydgard",
-      "url": "https://github.com/hrydgard"
+      "name": "Mason Daugherty",
+      "username": "mdrxy",
+      "url": "https://github.com/mdrxy"
     },
     {
-      "name": "Klarkxy",
-      "username": "klarkxy",
-      "url": "https://github.com/klarkxy"
+      "name": "Thomas Marchand",
+      "username": "Th0rgal",
+      "url": "https://github.com/Th0rgal"
     },
     {
-      "name": "Amir Raminfar",
-      "username": "amir20",
-      "url": "https://github.com/amir20"
+      "name": "Xinghua Zhao",
+      "username": "zhaoxinghua09-cell",
+      "url": "https://github.com/zhaoxinghua09-cell"
     },
     {
-      "name": "Martin Vogel",
-      "username": "DeusData",
-      "url": "https://github.com/DeusData"
+      "name": "Илия",
+      "username": "777genius",
+      "url": "https://github.com/777genius"
     },
     {
-      "name": "Wenyu Chiou",
-      "username": "WenyuChiou",
-      "url": "https://github.com/WenyuChiou"
+      "name": "Shaojin Wen",
+      "username": "wenshao",
+      "url": "https://github.com/wenshao"
     },
     {
-      "name": "rUv",
-      "username": "ruvnet",
-      "url": "https://github.com/ruvnet"
+      "name": "Rach",
+      "username": "justrach",
+      "url": "https://github.com/justrach"
     },
     {
-      "name": "Garry Tan",
-      "username": "garrytan",
-      "url": "https://github.com/garrytan"
+      "name": "Ruslan Konviser",
+      "username": "evereq",
+      "url": "https://github.com/evereq"
     },
     {
-      "name": "Kim Morrison",
-      "username": "kim-em",
-      "url": "https://github.com/kim-em"
+      "name": "Eden Zimbelman",
+      "username": "zimeg",
+      "url": "https://github.com/zimeg"
     },
     {
-      "name": "LNP",
-      "username": "LNPANDY",
-      "url": "https://github.com/LNPANDY"
+      "name": "Jamie Pine",
+      "username": "jamiepine",
+      "url": "https://github.com/jamiepine"
     },
     {
-      "name": "Oliver Newth",
-      "username": "n3wth",
-      "url": "https://github.com/n3wth"
+      "name": "Dessalines",
+      "username": "dessalines",
+      "url": "https://github.com/dessalines"
     },
     {
-      "name": "Xiaoyu Zhang",
-      "username": "BBuf",
-      "url": "https://github.com/BBuf"
-    },
-    {
-      "name": "Mike Penz",
-      "username": "mikepenz",
-      "url": "https://github.com/mikepenz"
-    },
-    {
-      "name": "brooklyn!",
-      "username": "OutThisLife",
-      "url": "https://github.com/OutThisLife"
-    },
-    {
-      "name": "teorth",
-      "username": "teorth",
-      "url": "https://github.com/teorth"
+      "name": "Gaurav Gosain",
+      "username": "Gaurav-Gosain",
+      "url": "https://github.com/Gaurav-Gosain"
     }
   ]
 }

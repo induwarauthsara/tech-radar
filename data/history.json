@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:14:40Z",
+  "updated_at": "2026-12-10T04:26:17Z",
   "seen_repositories": [
     "https://github.com/makecindy/cindy",
     "https://github.com/Nutlope/hallmark",
@@ -249,6 +249,12 @@
     "https://github.com/rancher/rancher",
     "https://github.com/goharbor/harbor",
     "https://github.com/zeux/meshoptimizer",
-    "https://github.com/grafana/loki"
+    "https://github.com/grafana/loki",
+    "https://github.com/hindsightai/hindsight",
+    "https://github.com/PurpleDoubleD/locally-uncensored",
+    "https://github.com/langbot-app/LangBot",
+    "https://github.com/ethanplusai/sellbird",
+    "https://github.com/XiaomingX/ai-money-maker-handbook",
+    "https://github.com/Asymptote-Labs/agent-beacon"
   ]
 }
