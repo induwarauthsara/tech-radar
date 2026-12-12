@@ -1,172 +1,72 @@
 {
-  "updated_at": "2026-12-11T06:44:31Z",
+  "updated_at": "2026-12-12T06:41:35Z",
   "items": [
     {
-      "name": "sf-skills",
-      "full_name": "forcedotcom/sf-skills",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "url": "https://github.com/forcedotcom/sf-skills",
+      "name": "khazix-skills",
+      "full_name": "KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
       "language": "Python",
-      "stars_label": "1,407",
-      "period_stars": "6 stars today",
+      "stars_label": "23,549",
+      "period_stars": "178 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "hermes-agent",
-      "full_name": "NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "url": "https://github.com/NousResearch/hermes-agent",
+      "name": "PraisonAI",
+      "full_name": "MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "url": "https://github.com/MervinPraison/PraisonAI",
       "language": "Python",
-      "stars_label": "270,396",
-      "period_stars": "384 stars today",
+      "stars_label": "10,090",
+      "period_stars": "24 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "gpui",
-      "full_name": "zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "url": "https://github.com/zed-industries/gpui",
-      "language": "Rust",
-      "stars_label": "4,834",
-      "period_stars": "948 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "worldmonitor",
-      "full_name": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "url": "https://github.com/koala73/worldmonitor",
-      "language": "TypeScript",
-      "stars_label": "92,462",
-      "period_stars": "239 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "minimax-code",
-      "full_name": "MiniMax-AI/minimax-code",
-      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "url": "https://github.com/MiniMax-AI/minimax-code",
-      "language": "TypeScript",
-      "stars_label": "3,113",
-      "period_stars": "201 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "rust",
-      "full_name": "laravel/rust",
-      "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
-      "url": "https://github.com/laravel/rust",
-      "language": "TypeScript",
-      "stars_label": "3,158",
-      "period_stars": "945 stars this week",
-      "trend_period": "Weekly"
-    },
-    {
-      "name": "rust-framework",
-      "full_name": "laravel/rust-framework",
-      "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
-      "url": "https://github.com/laravel/rust-framework",
-      "language": "Rust",
-      "stars_label": "1,257",
-      "period_stars": "349 stars this week",
-      "trend_period": "Weekly"
-    },
-    {
-      "name": "ARTEX",
-      "full_name": "BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "url": "https://github.com/BaaRai/ARTEX",
+      "name": "router",
+      "full_name": "weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "url": "https://github.com/weave-os/router",
       "language": "Go",
-      "stars_label": "37,060",
-      "period_stars": "34,521 stars this month",
-      "trend_period": "Monthly"
+      "stars_label": "6,081",
+      "period_stars": "33 stars today",
+      "trend_period": "Daily"
     },
     {
-      "name": "lemo-opuscar",
-      "full_name": "lemomo-ai/lemo-opuscar",
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "language": "JavaScript",
-      "stars_label": "28,076",
-      "period_stars": "13,554 stars this month",
-      "trend_period": "Monthly"
+      "name": "PathOfBuilding-PoE2",
+      "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "language": "Lua",
+      "stars_label": "2,120",
+      "period_stars": "17 stars today",
+      "trend_period": "Daily"
     },
     {
-      "name": "blender-skills",
-      "full_name": "arjun988/blender-skills",
-      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
-      "url": "https://github.com/arjun988/blender-skills",
-      "language": "TypeScript",
-      "stars_label": "6,734",
-      "period_stars": "4,221 stars this month",
-      "trend_period": "Monthly"
+      "name": "xtool",
+      "full_name": "xtool-org/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "url": "https://github.com/xtool-org/xtool",
+      "language": "Swift",
+      "stars_label": "17,590",
+      "period_stars": "530 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "fframes",
+      "full_name": "dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "language": "Rust",
+      "stars_label": "6,831",
+      "period_stars": "1,748 stars this week",
+      "trend_period": "Weekly"
     }
   ],
   "developers": [
     {
-      "name": "JUN",
-      "username": "lidge-jun",
-      "url": "https://github.com/lidge-jun"
-    },
-    {
       "name": "Mervin Praison",
       "username": "MervinPraison",
       "url": "https://github.com/MervinPraison"
-    },
-    {
-      "name": "Elie Steinbock",
-      "username": "elie222",
-      "url": "https://github.com/elie222"
-    },
-    {
-      "name": "Alan Buscaglia",
-      "username": "Alan-TheGentleman",
-      "url": "https://github.com/Alan-TheGentleman"
-    },
-    {
-      "name": "YeonGyu-Kim",
-      "username": "code-yeongyu",
-      "url": "https://github.com/code-yeongyu"
-    },
-    {
-      "name": "Elie Habib",
-      "username": "koala73",
-      "url": "https://github.com/koala73"
-    },
-    {
-      "name": "Jamie Pine",
-      "username": "jamiepine",
-      "url": "https://github.com/jamiepine"
-    },
-    {
-      "name": "Yaowei Zheng",
-      "username": "hiyouga",
-      "url": "https://github.com/hiyouga"
-    },
-    {
-      "name": "Wesley Liddick",
-      "username": "Wei-Shaw",
-      "url": "https://github.com/Wei-Shaw"
-    },
-    {
-      "name": "Daniel Han",
-      "username": "danielhanchen",
-      "url": "https://github.com/danielhanchen"
-    },
-    {
-      "name": "Mason Daugherty",
-      "username": "mdrxy",
-      "url": "https://github.com/mdrxy"
-    },
-    {
-      "name": "Shubham Saboo",
-      "username": "Shubhamsaboo",
-      "url": "https://github.com/Shubhamsaboo"
-    },
-    {
-      "name": "Vincenzo Fornaro",
-      "username": "JustVugg",
-      "url": "https://github.com/JustVugg"
     },
     {
       "name": "Henrik Rydgård",
@@ -174,19 +74,14 @@
       "url": "https://github.com/hrydgard"
     },
     {
-      "name": "Gaurav Gosain",
-      "username": "Gaurav-Gosain",
-      "url": "https://github.com/Gaurav-Gosain"
+      "name": "kevaundray",
+      "username": "kevaundray",
+      "url": "https://github.com/kevaundray"
     },
     {
-      "name": "Kyle Sayers",
-      "username": "kylesayrs",
-      "url": "https://github.com/kylesayrs"
-    },
-    {
-      "name": "Earle F. Philhower, III",
-      "username": "earlephilhower",
-      "url": "https://github.com/earlephilhower"
+      "name": "JUN",
+      "username": "lidge-jun",
+      "url": "https://github.com/lidge-jun"
     },
     {
       "name": "Илия",
@@ -194,14 +89,79 @@
       "url": "https://github.com/777genius"
     },
     {
-      "name": "Timothy Carambat",
-      "username": "timothycarambat",
-      "url": "https://github.com/timothycarambat"
+      "name": "Gaurav Gosain",
+      "username": "Gaurav-Gosain",
+      "url": "https://github.com/Gaurav-Gosain"
     },
     {
-      "name": "anatoly yakovenko",
-      "username": "aeyakovenko",
-      "url": "https://github.com/aeyakovenko"
+      "name": "Wesley Liddick",
+      "username": "Wei-Shaw",
+      "url": "https://github.com/Wei-Shaw"
+    },
+    {
+      "name": "Elie Habib",
+      "username": "koala73",
+      "url": "https://github.com/koala73"
+    },
+    {
+      "name": "Chimney",
+      "username": "ccch1mneyyy",
+      "url": "https://github.com/ccch1mneyyy"
+    },
+    {
+      "name": "Jamie Pine",
+      "username": "jamiepine",
+      "url": "https://github.com/jamiepine"
+    },
+    {
+      "name": "Neil",
+      "username": "nwparker",
+      "url": "https://github.com/nwparker"
+    },
+    {
+      "name": "Garry Tan",
+      "username": "garrytan",
+      "url": "https://github.com/garrytan"
+    },
+    {
+      "name": "Vlad Shulcz",
+      "username": "vshulcz",
+      "url": "https://github.com/vshulcz"
+    },
+    {
+      "name": "Elie Steinbock",
+      "username": "elie222",
+      "url": "https://github.com/elie222"
+    },
+    {
+      "name": "Paul Kinlan",
+      "username": "PaulKinlan",
+      "url": "https://github.com/PaulKinlan"
+    },
+    {
+      "name": "Nico Burns",
+      "username": "nicoburns",
+      "url": "https://github.com/nicoburns"
+    },
+    {
+      "name": "Paco Cartones",
+      "username": "pacocartones",
+      "url": "https://github.com/pacocartones"
+    },
+    {
+      "name": "Kai",
+      "username": "RealKai42",
+      "url": "https://github.com/RealKai42"
+    },
+    {
+      "name": "Thomas Marchand",
+      "username": "Th0rgal",
+      "url": "https://github.com/Th0rgal"
+    },
+    {
+      "name": "YeonGyu-Kim",
+      "username": "code-yeongyu",
+      "url": "https://github.com/code-yeongyu"
     }
   ]
 }
