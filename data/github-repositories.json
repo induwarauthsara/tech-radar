@@ -1,82 +1,27 @@
 {
-  "updated_at": "2026-12-12T06:41:35Z",
+  "updated_at": "2026-12-13T05:19:59Z",
   "items": [
     {
-      "name": "khazix-skills",
-      "full_name": "KKKKhazix/khazix-skills",
-      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "url": "https://github.com/KKKKhazix/khazix-skills",
-      "language": "Python",
-      "stars_label": "23,549",
-      "period_stars": "178 stars today",
+      "name": "Hentai-Park",
+      "full_name": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "language": "TypeScript",
+      "stars_label": "10,102",
+      "period_stars": "1,618 stars today",
       "trend_period": "Daily"
-    },
-    {
-      "name": "PraisonAI",
-      "full_name": "MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "language": "Python",
-      "stars_label": "10,090",
-      "period_stars": "24 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "router",
-      "full_name": "weave-os/router",
-      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-      "url": "https://github.com/weave-os/router",
-      "language": "Go",
-      "stars_label": "6,081",
-      "period_stars": "33 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "PathOfBuilding-PoE2",
-      "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "description": "",
-      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "language": "Lua",
-      "stars_label": "2,120",
-      "period_stars": "17 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "xtool",
-      "full_name": "xtool-org/xtool",
-      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-      "url": "https://github.com/xtool-org/xtool",
-      "language": "Swift",
-      "stars_label": "17,590",
-      "period_stars": "530 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "fframes",
-      "full_name": "dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
-      "url": "https://github.com/dmtrKovalenko/fframes",
-      "language": "Rust",
-      "stars_label": "6,831",
-      "period_stars": "1,748 stars this week",
-      "trend_period": "Weekly"
     }
   ],
   "developers": [
     {
-      "name": "Mervin Praison",
-      "username": "MervinPraison",
-      "url": "https://github.com/MervinPraison"
-    },
-    {
-      "name": "Henrik Rydgård",
-      "username": "hrydgard",
-      "url": "https://github.com/hrydgard"
-    },
-    {
       "name": "kevaundray",
       "username": "kevaundray",
       "url": "https://github.com/kevaundray"
+    },
+    {
+      "name": "Yaowei Zheng",
+      "username": "hiyouga",
+      "url": "https://github.com/hiyouga"
     },
     {
       "name": "JUN",
@@ -84,44 +29,14 @@
       "url": "https://github.com/lidge-jun"
     },
     {
-      "name": "Илия",
-      "username": "777genius",
-      "url": "https://github.com/777genius"
+      "name": "Paco Cartones",
+      "username": "pacocartones",
+      "url": "https://github.com/pacocartones"
     },
     {
-      "name": "Gaurav Gosain",
-      "username": "Gaurav-Gosain",
-      "url": "https://github.com/Gaurav-Gosain"
-    },
-    {
-      "name": "Wesley Liddick",
-      "username": "Wei-Shaw",
-      "url": "https://github.com/Wei-Shaw"
-    },
-    {
-      "name": "Elie Habib",
-      "username": "koala73",
-      "url": "https://github.com/koala73"
-    },
-    {
-      "name": "Chimney",
-      "username": "ccch1mneyyy",
-      "url": "https://github.com/ccch1mneyyy"
-    },
-    {
-      "name": "Jamie Pine",
-      "username": "jamiepine",
-      "url": "https://github.com/jamiepine"
-    },
-    {
-      "name": "Neil",
-      "username": "nwparker",
-      "url": "https://github.com/nwparker"
-    },
-    {
-      "name": "Garry Tan",
-      "username": "garrytan",
-      "url": "https://github.com/garrytan"
+      "name": "Shangjie Chen",
+      "username": "DeanChensj",
+      "url": "https://github.com/DeanChensj"
     },
     {
       "name": "Vlad Shulcz",
@@ -129,14 +44,39 @@
       "url": "https://github.com/vshulcz"
     },
     {
-      "name": "Elie Steinbock",
-      "username": "elie222",
-      "url": "https://github.com/elie222"
+      "name": "Wesley Liddick",
+      "username": "Wei-Shaw",
+      "url": "https://github.com/Wei-Shaw"
     },
     {
-      "name": "Paul Kinlan",
-      "username": "PaulKinlan",
-      "url": "https://github.com/PaulKinlan"
+      "name": "Henrik Rydgård",
+      "username": "hrydgard",
+      "url": "https://github.com/hrydgard"
+    },
+    {
+      "name": "Chimney",
+      "username": "ccch1mneyyy",
+      "url": "https://github.com/ccch1mneyyy"
+    },
+    {
+      "name": "Mervin Praison",
+      "username": "MervinPraison",
+      "url": "https://github.com/MervinPraison"
+    },
+    {
+      "name": "Илия",
+      "username": "777genius",
+      "url": "https://github.com/777genius"
+    },
+    {
+      "name": "David SF",
+      "username": "dsfaccini",
+      "url": "https://github.com/dsfaccini"
+    },
+    {
+      "name": "Serhii Londar",
+      "username": "serhii-londar",
+      "url": "https://github.com/serhii-londar"
     },
     {
       "name": "Nico Burns",
@@ -144,14 +84,14 @@
       "url": "https://github.com/nicoburns"
     },
     {
-      "name": "Paco Cartones",
-      "username": "pacocartones",
-      "url": "https://github.com/pacocartones"
-    },
-    {
       "name": "Kai",
       "username": "RealKai42",
       "url": "https://github.com/RealKai42"
+    },
+    {
+      "name": "Gaurav Gosain",
+      "username": "Gaurav-Gosain",
+      "url": "https://github.com/Gaurav-Gosain"
     },
     {
       "name": "Thomas Marchand",
@@ -159,9 +99,19 @@
       "url": "https://github.com/Th0rgal"
     },
     {
-      "name": "YeonGyu-Kim",
-      "username": "code-yeongyu",
-      "url": "https://github.com/code-yeongyu"
+      "name": "Garrett Johnson",
+      "username": "gkjohnson",
+      "url": "https://github.com/gkjohnson"
+    },
+    {
+      "name": "Garry Tan",
+      "username": "garrytan",
+      "url": "https://github.com/garrytan"
+    },
+    {
+      "name": "Kanish Jeba Mathew M",
+      "username": "KanishJebaMathewM",
+      "url": "https://github.com/KanishJebaMathewM"
     }
   ]
 }
