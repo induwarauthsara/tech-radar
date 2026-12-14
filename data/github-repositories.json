@@ -1,62 +1,57 @@
 {
-  "updated_at": "2026-12-13T05:19:59Z",
+  "updated_at": "2026-12-14T04:31:37Z",
   "items": [
     {
-      "name": "Hentai-Park",
-      "full_name": "twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "name": "shannon",
+      "full_name": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "url": "https://github.com/KeygraphHQ/shannon",
       "language": "TypeScript",
-      "stars_label": "10,102",
-      "period_stars": "1,618 stars today",
+      "stars_label": "53,541",
+      "period_stars": "83 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "llmfit",
+      "full_name": "AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "language": "Rust",
+      "stars_label": "40,316",
+      "period_stars": "202 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "blackbird",
+      "full_name": "antoniaci/blackbird",
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "url": "https://github.com/antoniaci/blackbird",
+      "language": "Python",
+      "stars_label": "10,978",
+      "period_stars": "67 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "libredesk",
+      "full_name": "abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "language": "Go",
+      "stars_label": "4,329",
+      "period_stars": "134 stars today",
       "trend_period": "Daily"
     }
   ],
   "developers": [
-    {
-      "name": "kevaundray",
-      "username": "kevaundray",
-      "url": "https://github.com/kevaundray"
-    },
-    {
-      "name": "Yaowei Zheng",
-      "username": "hiyouga",
-      "url": "https://github.com/hiyouga"
-    },
-    {
-      "name": "JUN",
-      "username": "lidge-jun",
-      "url": "https://github.com/lidge-jun"
-    },
-    {
-      "name": "Paco Cartones",
-      "username": "pacocartones",
-      "url": "https://github.com/pacocartones"
-    },
-    {
-      "name": "Shangjie Chen",
-      "username": "DeanChensj",
-      "url": "https://github.com/DeanChensj"
-    },
-    {
-      "name": "Vlad Shulcz",
-      "username": "vshulcz",
-      "url": "https://github.com/vshulcz"
-    },
-    {
-      "name": "Wesley Liddick",
-      "username": "Wei-Shaw",
-      "url": "https://github.com/Wei-Shaw"
-    },
     {
       "name": "Henrik Rydgård",
       "username": "hrydgard",
       "url": "https://github.com/hrydgard"
     },
     {
-      "name": "Chimney",
-      "username": "ccch1mneyyy",
-      "url": "https://github.com/ccch1mneyyy"
+      "name": "Vincenzo Fornaro",
+      "username": "JustVugg",
+      "url": "https://github.com/JustVugg"
     },
     {
       "name": "Mervin Praison",
@@ -64,54 +59,89 @@
       "url": "https://github.com/MervinPraison"
     },
     {
-      "name": "Илия",
+      "name": "Flávio Martil",
+      "username": "flaviomartil",
+      "url": "https://github.com/flaviomartil"
+    },
+    {
+      "name": "JUN",
+      "username": "lidge-jun",
+      "url": "https://github.com/lidge-jun"
+    },
+    {
+      "name": "mxsm",
+      "username": "mxsm",
+      "url": "https://github.com/mxsm"
+    },
+    {
+      "name": "kevaundray",
+      "username": "kevaundray",
+      "url": "https://github.com/kevaundray"
+    },
+    {
+      "name": "Vlad Shulcz",
+      "username": "vshulcz",
+      "url": "https://github.com/vshulcz"
+    },
+    {
+      "name": "Paco Cartones",
+      "username": "pacocartones",
+      "url": "https://github.com/pacocartones"
+    },
+    {
+      "name": "Peng Xiao",
+      "username": "pengx17",
+      "url": "https://github.com/pengx17"
+    },
+    {
+      "name": "Chimney",
+      "username": "ccch1mneyyy",
+      "url": "https://github.com/ccch1mneyyy"
+    },
+    {
+      "name": "Shaw",
+      "username": "lalalune",
+      "url": "https://github.com/lalalune"
+    },
+    {
+      "name": "iliya",
       "username": "777genius",
       "url": "https://github.com/777genius"
     },
     {
-      "name": "David SF",
-      "username": "dsfaccini",
-      "url": "https://github.com/dsfaccini"
+      "name": "tt-a1i",
+      "username": "tt-a1i",
+      "url": "https://github.com/tt-a1i"
     },
     {
-      "name": "Serhii Londar",
-      "username": "serhii-londar",
-      "url": "https://github.com/serhii-londar"
+      "name": "Wesley Liddick",
+      "username": "Wei-Shaw",
+      "url": "https://github.com/Wei-Shaw"
     },
     {
-      "name": "Nico Burns",
-      "username": "nicoburns",
-      "url": "https://github.com/nicoburns"
+      "name": "Ahmed Nagdy",
+      "username": "amElnagdy",
+      "url": "https://github.com/amElnagdy"
     },
     {
-      "name": "Kai",
-      "username": "RealKai42",
-      "url": "https://github.com/RealKai42"
+      "name": "Kun Chen",
+      "username": "kunchenguid",
+      "url": "https://github.com/kunchenguid"
     },
     {
-      "name": "Gaurav Gosain",
-      "username": "Gaurav-Gosain",
-      "url": "https://github.com/Gaurav-Gosain"
+      "name": "Yaowei Zheng",
+      "username": "hiyouga",
+      "url": "https://github.com/hiyouga"
     },
     {
-      "name": "Thomas Marchand",
-      "username": "Th0rgal",
-      "url": "https://github.com/Th0rgal"
+      "name": "Igor Lukanin",
+      "username": "igorlukanin",
+      "url": "https://github.com/igorlukanin"
     },
     {
-      "name": "Garrett Johnson",
-      "username": "gkjohnson",
-      "url": "https://github.com/gkjohnson"
-    },
-    {
-      "name": "Garry Tan",
-      "username": "garrytan",
-      "url": "https://github.com/garrytan"
-    },
-    {
-      "name": "Kanish Jeba Mathew M",
-      "username": "KanishJebaMathewM",
-      "url": "https://github.com/KanishJebaMathewM"
+      "name": "Mantra",
+      "username": "mantrakp04",
+      "url": "https://github.com/mantrakp04"
     }
   ]
 }
