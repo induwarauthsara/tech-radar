@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T04:31:37Z",
+  "updated_at": "2026-12-15T10:56:34Z",
   "seen_repositories": [
     "https://github.com/makecindy/cindy",
     "https://github.com/Nutlope/hallmark",
@@ -276,6 +276,10 @@
     "https://github.com/KeygraphHQ/shannon",
     "https://github.com/AlexsJones/llmfit",
     "https://github.com/antoniaci/blackbird",
-    "https://github.com/abhinavxd/libredesk"
+    "https://github.com/abhinavxd/libredesk",
+    "https://github.com/horizon-rust/horizon",
+    "https://github.com/danieldaeschle/rusty-teams",
+    "https://github.com/openai/plugins",
+    "https://github.com/EL4CTEO/blender-skills"
   ]
 }
