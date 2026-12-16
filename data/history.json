@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:44:27Z",
+  "updated_at": "2026-12-16T21:52:42Z",
   "seen_repositories": [
     "https://github.com/makecindy/cindy",
     "https://github.com/Nutlope/hallmark",
@@ -280,6 +280,13 @@
     "https://github.com/horizon-rust/horizon",
     "https://github.com/danieldaeschle/rusty-teams",
     "https://github.com/openai/plugins",
-    "https://github.com/EL4CTEO/blender-skills"
+    "https://github.com/EL4CTEO/blender-skills",
+    "https://github.com/shanraisshan/claude-code-best-practice",
+    "https://github.com/Zaneris/passenger",
+    "https://github.com/jamwithai/production-agentic-rag-course",
+    "https://github.com/vllm-project/vllm-ascend",
+    "https://github.com/aquasecurity/trivy",
+    "https://github.com/gofiber/fiber",
+    "https://github.com/MengTo/Skills"
   ]
 }
