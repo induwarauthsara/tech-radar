@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T10:56:34Z",
+  "updated_at": "2026-12-16T06:44:27Z",
   "items": [
     {
       "name": "horizon",
@@ -49,9 +49,59 @@
       "url": "https://github.com/flaviomartil"
     },
     {
-      "name": "Paco Cartones",
-      "username": "pacocartones",
-      "url": "https://github.com/pacocartones"
+      "name": "Daniel Meppiel",
+      "username": "danielmeppiel",
+      "url": "https://github.com/danielmeppiel"
+    },
+    {
+      "name": "Igor Lukanin",
+      "username": "igorlukanin",
+      "url": "https://github.com/igorlukanin"
+    },
+    {
+      "name": "Michael Ramos",
+      "username": "backnotprop",
+      "url": "https://github.com/backnotprop"
+    },
+    {
+      "name": "shiaho",
+      "username": "shiaho777",
+      "url": "https://github.com/shiaho777"
+    },
+    {
+      "name": "Mattt",
+      "username": "mattt",
+      "url": "https://github.com/mattt"
+    },
+    {
+      "name": "Dotta",
+      "username": "cryppadotta",
+      "url": "https://github.com/cryppadotta"
+    },
+    {
+      "name": "LNP",
+      "username": "LNPANDY",
+      "url": "https://github.com/LNPANDY"
+    },
+    {
+      "name": "Shangjie Chen",
+      "username": "DeanChensj",
+      "url": "https://github.com/DeanChensj"
+    },
+    {
+      "name": "mxsm",
+      "username": "mxsm",
+      "url": "https://github.com/mxsm"
+    },
+    {
+      "name": "Henrik Rydgård",
+      "username": "hrydgard",
+      "url": "https://github.com/hrydgard"
+    },
+    {
+      "name": "Magnus Hedemark",
+      "username": "magnus919",
+      "url": "https://github.com/magnus919"
     },
     {
       "name": "Kun Chen",
@@ -64,84 +114,34 @@
       "url": "https://github.com/amElnagdy"
     },
     {
-      "name": "Igor Lukanin",
-      "username": "igorlukanin",
-      "url": "https://github.com/igorlukanin"
+      "name": "rdbt",
+      "username": "rdbtCVS",
+      "url": "https://github.com/rdbtCVS"
     },
     {
-      "name": "Matt Van Horn",
-      "username": "mvanhorn",
-      "url": "https://github.com/mvanhorn"
+      "name": "Henrik Klee",
+      "username": "henrikklee",
+      "url": "https://github.com/henrikklee"
     },
     {
-      "name": "冬霧",
-      "username": "chthollyphile",
-      "url": "https://github.com/chthollyphile"
+      "name": "Garry Tan",
+      "username": "garrytan",
+      "url": "https://github.com/garrytan"
     },
     {
-      "name": "Shangjie Chen",
-      "username": "DeanChensj",
-      "url": "https://github.com/DeanChensj"
+      "name": "BigPizzaV3",
+      "username": "BigPizzaV3",
+      "url": "https://github.com/BigPizzaV3"
     },
     {
-      "name": "Henrik Rydgård",
-      "username": "hrydgard",
-      "url": "https://github.com/hrydgard"
+      "name": "dgtlmoon",
+      "username": "dgtlmoon",
+      "url": "https://github.com/dgtlmoon"
     },
     {
-      "name": "Chimney",
-      "username": "ccch1mneyyy",
-      "url": "https://github.com/ccch1mneyyy"
-    },
-    {
-      "name": "LNP",
-      "username": "LNPANDY",
-      "url": "https://github.com/LNPANDY"
-    },
-    {
-      "name": "Sam Corcos",
-      "username": "samcorcos",
-      "url": "https://github.com/samcorcos"
-    },
-    {
-      "name": "tt-a1i",
-      "username": "tt-a1i",
-      "url": "https://github.com/tt-a1i"
-    },
-    {
-      "name": "Vincenzo Fornaro",
-      "username": "JustVugg",
-      "url": "https://github.com/JustVugg"
-    },
-    {
-      "name": "mxsm",
-      "username": "mxsm",
-      "url": "https://github.com/mxsm"
-    },
-    {
-      "name": "Yaowei Zheng",
-      "username": "hiyouga",
-      "url": "https://github.com/hiyouga"
-    },
-    {
-      "name": "Dotta",
-      "username": "cryppadotta",
-      "url": "https://github.com/cryppadotta"
-    },
-    {
-      "name": "JUN",
-      "username": "lidge-jun",
-      "url": "https://github.com/lidge-jun"
-    },
-    {
-      "name": "J. Nick Koston",
-      "username": "bdraco",
-      "url": "https://github.com/bdraco"
-    },
-    {
-      "name": "Daniel Meppiel",
-      "username": "danielmeppiel",
-      "url": "https://github.com/danielmeppiel"
+      "name": "Vlad Shulcz",
+      "username": "vshulcz",
+      "url": "https://github.com/vshulcz"
     }
   ]
 }
