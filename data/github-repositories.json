@@ -1,102 +1,52 @@
 {
-  "updated_at": "2026-12-16T21:52:42Z",
+  "updated_at": "2026-12-17T18:34:33Z",
   "items": [
     {
-      "name": "claude-code-best-practice",
-      "full_name": "shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "language": "HTML",
-      "stars_label": "71,182",
-      "period_stars": "899 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "passenger",
-      "full_name": "Zaneris/passenger",
-      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "url": "https://github.com/Zaneris/passenger",
-      "language": "C#",
-      "stars_label": "1,855",
-      "period_stars": "521 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "production-agentic-rag-course",
-      "full_name": "jamwithai/production-agentic-rag-course",
-      "description": "",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "name": "gemini-skills",
+      "full_name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "url": "https://github.com/google-gemini/gemini-skills",
       "language": "Python",
-      "stars_label": "10,858",
-      "period_stars": "170 stars today",
+      "stars_label": "5,838",
+      "period_stars": "242 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "vllm-ascend",
-      "full_name": "vllm-project/vllm-ascend",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "url": "https://github.com/vllm-project/vllm-ascend",
+      "name": "openpilot",
+      "full_name": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "url": "https://github.com/commaai/openpilot",
       "language": "Python",
-      "stars_label": "3,343",
-      "period_stars": "6 stars today",
+      "stars_label": "65,166",
+      "period_stars": "264 stars today",
       "trend_period": "Daily"
-    },
-    {
-      "name": "trivy",
-      "full_name": "aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "url": "https://github.com/aquasecurity/trivy",
-      "language": "Go",
-      "stars_label": "40,449",
-      "period_stars": "77 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "fiber",
-      "full_name": "gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "url": "https://github.com/gofiber/fiber",
-      "language": "Go",
-      "stars_label": "40,641",
-      "period_stars": "124 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "Skills",
-      "full_name": "MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-      "url": "https://github.com/MengTo/Skills",
-      "language": "HTML",
-      "stars_label": "10,631",
-      "period_stars": "2,974 stars this month",
-      "trend_period": "Monthly"
     }
   ],
   "developers": [
+    {
+      "name": "mxsm",
+      "username": "mxsm",
+      "url": "https://github.com/mxsm"
+    },
+    {
+      "name": "Eugene Yakhnenko",
+      "username": "eugenioenko",
+      "url": "https://github.com/eugenioenko"
+    },
     {
       "name": "Daniel Meppiel",
       "username": "danielmeppiel",
       "url": "https://github.com/danielmeppiel"
     },
     {
-      "name": "Michael Ramos",
-      "username": "backnotprop",
-      "url": "https://github.com/backnotprop"
+      "name": "Kim Morrison",
+      "username": "kim-em",
+      "url": "https://github.com/kim-em"
     },
     {
-      "name": "Magnus Hedemark",
-      "username": "magnus919",
-      "url": "https://github.com/magnus919"
-    },
-    {
-      "name": "shiaho",
-      "username": "shiaho777",
-      "url": "https://github.com/shiaho777"
-    },
-    {
-      "name": "Garry Tan",
-      "username": "garrytan",
-      "url": "https://github.com/garrytan"
+      "name": "朱昆鹏",
+      "username": "zhukunpenglinyutong",
+      "url": "https://github.com/zhukunpenglinyutong"
     },
     {
       "name": "Aaron Patterson",
@@ -109,69 +59,69 @@
       "url": "https://github.com/ranxianglei"
     },
     {
+      "name": "shiaho",
+      "username": "shiaho777",
+      "url": "https://github.com/shiaho777"
+    },
+    {
+      "name": "t8y2",
+      "username": "t8y2",
+      "url": "https://github.com/t8y2"
+    },
+    {
+      "name": "BigPizzaV3",
+      "username": "BigPizzaV3",
+      "url": "https://github.com/BigPizzaV3"
+    },
+    {
       "name": "Ilya (Nerual Dreming) Timonin",
       "username": "timoncool",
       "url": "https://github.com/timoncool"
     },
     {
-      "name": "李国宝",
-      "username": "liguobao",
-      "url": "https://github.com/liguobao"
+      "name": "Henrique Rocha",
+      "username": "iqui27",
+      "url": "https://github.com/iqui27"
     },
     {
-      "name": "Dotta",
-      "username": "cryppadotta",
-      "url": "https://github.com/cryppadotta"
+      "name": "Boulanouar Walid",
+      "username": "walidboulanouar",
+      "url": "https://github.com/walidboulanouar"
     },
     {
-      "name": "Matt Van Horn",
-      "username": "mvanhorn",
-      "url": "https://github.com/mvanhorn"
+      "name": "Chimney",
+      "username": "ccch1mneyyy",
+      "url": "https://github.com/ccch1mneyyy"
     },
     {
-      "name": "Ahmed Nagdy",
-      "username": "amElnagdy",
-      "url": "https://github.com/amElnagdy"
+      "name": "Magnus Hedemark",
+      "username": "magnus919",
+      "url": "https://github.com/magnus919"
     },
     {
-      "name": "Flávio Martil",
-      "username": "flaviomartil",
-      "url": "https://github.com/flaviomartil"
+      "name": "Michael Ramos",
+      "username": "backnotprop",
+      "url": "https://github.com/backnotprop"
     },
     {
-      "name": "LNP",
-      "username": "LNPANDY",
-      "url": "https://github.com/LNPANDY"
+      "name": "Alexandre Dulaunoy",
+      "username": "adulau",
+      "url": "https://github.com/adulau"
     },
     {
-      "name": "haelyra",
-      "username": "haelyra",
-      "url": "https://github.com/haelyra"
+      "name": "Eric Hartford",
+      "username": "ehartford",
+      "url": "https://github.com/ehartford"
     },
     {
-      "name": "Charlie Cheever",
-      "username": "ccheever",
-      "url": "https://github.com/ccheever"
+      "name": "Ivan Malison",
+      "username": "colonelpanic8",
+      "url": "https://github.com/colonelpanic8"
     },
     {
-      "name": "Brigs",
-      "username": "abrignoni",
-      "url": "https://github.com/abrignoni"
-    },
-    {
-      "name": "Emil Ernerfeldt",
-      "username": "emilk",
-      "url": "https://github.com/emilk"
-    },
-    {
-      "name": "Nathaniel Woodthorpe",
-      "username": "d12",
-      "url": "https://github.com/d12"
-    },
-    {
-      "name": "rdbt",
-      "username": "rdbtCVS",
-      "url": "https://github.com/rdbtCVS"
+      "name": "Nico Burns",
+      "username": "nicoburns",
+      "url": "https://github.com/nicoburns"
     }
   ]
 }

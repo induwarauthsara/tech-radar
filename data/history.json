@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:52:42Z",
+  "updated_at": "2026-12-17T18:34:33Z",
   "seen_repositories": [
     "https://github.com/makecindy/cindy",
     "https://github.com/Nutlope/hallmark",
@@ -287,6 +287,8 @@
     "https://github.com/vllm-project/vllm-ascend",
     "https://github.com/aquasecurity/trivy",
     "https://github.com/gofiber/fiber",
-    "https://github.com/MengTo/Skills"
+    "https://github.com/MengTo/Skills",
+    "https://github.com/google-gemini/gemini-skills",
+    "https://github.com/commaai/openpilot"
   ]
 }
