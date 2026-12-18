@@ -1,67 +1,62 @@
 {
-  "updated_at": "2026-12-17T18:34:33Z",
+  "updated_at": "2026-12-18T18:17:16Z",
   "items": [
     {
-      "name": "gemini-skills",
-      "full_name": "google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "language": "Python",
-      "stars_label": "5,838",
-      "period_stars": "242 stars today",
+      "name": "cinetic",
+      "full_name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "language": "TypeScript",
+      "stars_label": "3,705",
+      "period_stars": "768 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "openpilot",
-      "full_name": "commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "url": "https://github.com/commaai/openpilot",
-      "language": "Python",
-      "stars_label": "65,166",
-      "period_stars": "264 stars today",
+      "name": "unitycatalog",
+      "full_name": "unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "language": "Java",
+      "stars_label": "3,880",
+      "period_stars": "112 stars today",
       "trend_period": "Daily"
+    },
+    {
+      "name": "anarlog",
+      "full_name": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "url": "https://github.com/fastrepl/anarlog",
+      "language": "Rust",
+      "stars_label": "10,422",
+      "period_stars": "16 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "physicsnemo",
+      "full_name": "NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "language": "Python",
+      "stars_label": "3,758",
+      "period_stars": "37 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "Argus",
+      "full_name": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "url": "https://github.com/Ray-lea/Argus",
+      "language": "Rust",
+      "stars_label": "25,905",
+      "period_stars": "11,560 stars this week",
+      "trend_period": "Weekly"
     }
   ],
   "developers": [
     {
-      "name": "mxsm",
-      "username": "mxsm",
-      "url": "https://github.com/mxsm"
-    },
-    {
-      "name": "Eugene Yakhnenko",
-      "username": "eugenioenko",
-      "url": "https://github.com/eugenioenko"
-    },
-    {
-      "name": "Daniel Meppiel",
-      "username": "danielmeppiel",
-      "url": "https://github.com/danielmeppiel"
-    },
-    {
-      "name": "Kim Morrison",
-      "username": "kim-em",
-      "url": "https://github.com/kim-em"
-    },
-    {
-      "name": "朱昆鹏",
-      "username": "zhukunpenglinyutong",
-      "url": "https://github.com/zhukunpenglinyutong"
-    },
-    {
-      "name": "Aaron Patterson",
-      "username": "tenderlove",
-      "url": "https://github.com/tenderlove"
-    },
-    {
-      "name": "ranxianglei",
-      "username": "ranxianglei",
-      "url": "https://github.com/ranxianglei"
-    },
-    {
-      "name": "shiaho",
-      "username": "shiaho777",
-      "url": "https://github.com/shiaho777"
+      "name": "Garry Tan",
+      "username": "garrytan",
+      "url": "https://github.com/garrytan"
     },
     {
       "name": "t8y2",
@@ -69,19 +64,19 @@
       "url": "https://github.com/t8y2"
     },
     {
-      "name": "BigPizzaV3",
-      "username": "BigPizzaV3",
-      "url": "https://github.com/BigPizzaV3"
+      "name": "Michael Ramos",
+      "username": "backnotprop",
+      "url": "https://github.com/backnotprop"
     },
     {
-      "name": "Ilya (Nerual Dreming) Timonin",
-      "username": "timoncool",
-      "url": "https://github.com/timoncool"
+      "name": "sam",
+      "username": "sam-goodwin",
+      "url": "https://github.com/sam-goodwin"
     },
     {
-      "name": "Henrique Rocha",
-      "username": "iqui27",
-      "url": "https://github.com/iqui27"
+      "name": "DeepCold",
+      "username": "deepcoldy",
+      "url": "https://github.com/deepcoldy"
     },
     {
       "name": "Boulanouar Walid",
@@ -89,9 +84,44 @@
       "url": "https://github.com/walidboulanouar"
     },
     {
-      "name": "Chimney",
-      "username": "ccch1mneyyy",
-      "url": "https://github.com/ccch1mneyyy"
+      "name": "Henrique Rocha",
+      "username": "iqui27",
+      "url": "https://github.com/iqui27"
+    },
+    {
+      "name": "Charlie Cheever",
+      "username": "ccheever",
+      "url": "https://github.com/ccheever"
+    },
+    {
+      "name": "Matt Van Horn",
+      "username": "mvanhorn",
+      "url": "https://github.com/mvanhorn"
+    },
+    {
+      "name": "Wenyu Chiou",
+      "username": "WenyuChiou",
+      "url": "https://github.com/WenyuChiou"
+    },
+    {
+      "name": "ranxianglei",
+      "username": "ranxianglei",
+      "url": "https://github.com/ranxianglei"
+    },
+    {
+      "name": "Kim Morrison",
+      "username": "kim-em",
+      "url": "https://github.com/kim-em"
+    },
+    {
+      "name": "shiaho",
+      "username": "shiaho777",
+      "url": "https://github.com/shiaho777"
+    },
+    {
+      "name": "Eugene Yakhnenko",
+      "username": "eugenioenko",
+      "url": "https://github.com/eugenioenko"
     },
     {
       "name": "Magnus Hedemark",
@@ -99,29 +129,29 @@
       "url": "https://github.com/magnus919"
     },
     {
-      "name": "Michael Ramos",
-      "username": "backnotprop",
-      "url": "https://github.com/backnotprop"
+      "name": "Ilya (Nerual Dreming) Timonin",
+      "username": "timoncool",
+      "url": "https://github.com/timoncool"
     },
     {
-      "name": "Alexandre Dulaunoy",
-      "username": "adulau",
-      "url": "https://github.com/adulau"
+      "name": "jxxghp",
+      "username": "jxxghp",
+      "url": "https://github.com/jxxghp"
     },
     {
-      "name": "Eric Hartford",
-      "username": "ehartford",
-      "url": "https://github.com/ehartford"
+      "name": "Florian Rival",
+      "username": "4ian",
+      "url": "https://github.com/4ian"
     },
     {
-      "name": "Ivan Malison",
-      "username": "colonelpanic8",
-      "url": "https://github.com/colonelpanic8"
+      "name": "Daniel Meppiel",
+      "username": "danielmeppiel",
+      "url": "https://github.com/danielmeppiel"
     },
     {
-      "name": "Nico Burns",
-      "username": "nicoburns",
-      "url": "https://github.com/nicoburns"
+      "name": "Willie",
+      "username": "runkids",
+      "url": "https://github.com/runkids"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:34:33Z",
+  "updated_at": "2026-12-18T18:17:16Z",
   "seen_repositories": [
     "https://github.com/makecindy/cindy",
     "https://github.com/Nutlope/hallmark",
@@ -289,6 +289,11 @@
     "https://github.com/gofiber/fiber",
     "https://github.com/MengTo/Skills",
     "https://github.com/google-gemini/gemini-skills",
-    "https://github.com/commaai/openpilot"
+    "https://github.com/commaai/openpilot",
+    "https://github.com/Leonxlnx/cinetic",
+    "https://github.com/unitycatalog/unitycatalog",
+    "https://github.com/fastrepl/anarlog",
+    "https://github.com/NVIDIA/physicsnemo",
+    "https://github.com/Ray-lea/Argus"
   ]
 }
