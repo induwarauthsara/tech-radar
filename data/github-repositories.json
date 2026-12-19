@@ -1,72 +1,97 @@
 {
-  "updated_at": "2026-12-18T18:17:16Z",
+  "updated_at": "2026-12-19T17:47:01Z",
   "items": [
     {
-      "name": "cinetic",
-      "full_name": "Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "language": "TypeScript",
-      "stars_label": "3,705",
-      "period_stars": "768 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "unitycatalog",
-      "full_name": "unitycatalog/unitycatalog",
-      "description": "Open, Multi-modal Catalog for Data & AI",
-      "url": "https://github.com/unitycatalog/unitycatalog",
-      "language": "Java",
-      "stars_label": "3,880",
-      "period_stars": "112 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "anarlog",
-      "full_name": "fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "url": "https://github.com/fastrepl/anarlog",
-      "language": "Rust",
-      "stars_label": "10,422",
-      "period_stars": "16 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "physicsnemo",
-      "full_name": "NVIDIA/physicsnemo",
-      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "url": "https://github.com/NVIDIA/physicsnemo",
+      "name": "GNM",
+      "full_name": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "url": "https://github.com/google/GNM",
       "language": "Python",
-      "stars_label": "3,758",
-      "period_stars": "37 stars today",
+      "stars_label": "2,668",
+      "period_stars": "329 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "Argus",
-      "full_name": "Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "url": "https://github.com/Ray-lea/Argus",
-      "language": "Rust",
-      "stars_label": "25,905",
-      "period_stars": "11,560 stars this week",
-      "trend_period": "Weekly"
+      "name": "agentic-awesome-skills",
+      "full_name": "sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "language": "Python",
+      "stars_label": "51,996",
+      "period_stars": "83 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "knolo-core",
+      "full_name": "HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "language": "JavaScript",
+      "stars_label": "370",
+      "period_stars": "12 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "ds4",
+      "full_name": "antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "url": "https://github.com/antirez/ds4",
+      "language": "C",
+      "stars_label": "24,805",
+      "period_stars": "95 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "hexstrike-ai",
+      "full_name": "0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "language": "Python",
+      "stars_label": "15,574",
+      "period_stars": "334 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "openhaystack",
+      "full_name": "seemoo-lab/openhaystack",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "language": "Swift",
+      "stars_label": "14,847",
+      "period_stars": "189 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "immich",
+      "full_name": "immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "url": "https://github.com/immich-app/immich",
+      "language": "TypeScript",
+      "stars_label": "122,145",
+      "period_stars": "197 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "Vibe-Trading",
+      "full_name": "HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "language": "Python",
+      "stars_label": "40,526",
+      "period_stars": "241 stars today",
+      "trend_period": "Daily"
     }
   ],
   "developers": [
     {
-      "name": "Garry Tan",
-      "username": "garrytan",
-      "url": "https://github.com/garrytan"
+      "name": "Charlie Cheever",
+      "username": "ccheever",
+      "url": "https://github.com/ccheever"
     },
     {
-      "name": "t8y2",
-      "username": "t8y2",
-      "url": "https://github.com/t8y2"
-    },
-    {
-      "name": "Michael Ramos",
-      "username": "backnotprop",
-      "url": "https://github.com/backnotprop"
+      "name": "Eduardo Machado",
+      "username": "eduwxyz",
+      "url": "https://github.com/eduwxyz"
     },
     {
       "name": "sam",
@@ -79,29 +104,9 @@
       "url": "https://github.com/deepcoldy"
     },
     {
-      "name": "Boulanouar Walid",
-      "username": "walidboulanouar",
-      "url": "https://github.com/walidboulanouar"
-    },
-    {
-      "name": "Henrique Rocha",
-      "username": "iqui27",
-      "url": "https://github.com/iqui27"
-    },
-    {
-      "name": "Charlie Cheever",
-      "username": "ccheever",
-      "url": "https://github.com/ccheever"
-    },
-    {
-      "name": "Matt Van Horn",
-      "username": "mvanhorn",
-      "url": "https://github.com/mvanhorn"
-    },
-    {
-      "name": "Wenyu Chiou",
-      "username": "WenyuChiou",
-      "url": "https://github.com/WenyuChiou"
+      "name": "David Nguyen",
+      "username": "hoangsvit",
+      "url": "https://github.com/hoangsvit"
     },
     {
       "name": "ranxianglei",
@@ -109,49 +114,74 @@
       "url": "https://github.com/ranxianglei"
     },
     {
-      "name": "Kim Morrison",
-      "username": "kim-em",
-      "url": "https://github.com/kim-em"
-    },
-    {
-      "name": "shiaho",
-      "username": "shiaho777",
-      "url": "https://github.com/shiaho777"
-    },
-    {
       "name": "Eugene Yakhnenko",
       "username": "eugenioenko",
       "url": "https://github.com/eugenioenko"
     },
     {
-      "name": "Magnus Hedemark",
-      "username": "magnus919",
-      "url": "https://github.com/magnus919"
+      "name": "t8y2",
+      "username": "t8y2",
+      "url": "https://github.com/t8y2"
     },
     {
-      "name": "Ilya (Nerual Dreming) Timonin",
-      "username": "timoncool",
-      "url": "https://github.com/timoncool"
+      "name": "朱昆鹏",
+      "username": "zhukunpenglinyutong",
+      "url": "https://github.com/zhukunpenglinyutong"
     },
     {
-      "name": "jxxghp",
-      "username": "jxxghp",
-      "url": "https://github.com/jxxghp"
+      "name": "mxsm",
+      "username": "mxsm",
+      "url": "https://github.com/mxsm"
     },
     {
-      "name": "Florian Rival",
-      "username": "4ian",
-      "url": "https://github.com/4ian"
+      "name": "Abue Ammar",
+      "username": "abue-ammar",
+      "url": "https://github.com/abue-ammar"
     },
     {
-      "name": "Daniel Meppiel",
-      "username": "danielmeppiel",
-      "url": "https://github.com/danielmeppiel"
+      "name": "Martin Vogel",
+      "username": "DeusData",
+      "url": "https://github.com/DeusData"
     },
     {
-      "name": "Willie",
-      "username": "runkids",
-      "url": "https://github.com/runkids"
+      "name": "Robert Nisipeanu",
+      "username": "robertnisipeanu",
+      "url": "https://github.com/robertnisipeanu"
+    },
+    {
+      "name": "Emil Ernerfeldt",
+      "username": "emilk",
+      "url": "https://github.com/emilk"
+    },
+    {
+      "name": "lollipopkit🏳️‍⚧️",
+      "username": "lollipopkit",
+      "url": "https://github.com/lollipopkit"
+    },
+    {
+      "name": "Helian Nuits",
+      "username": "SXP-Simon",
+      "url": "https://github.com/SXP-Simon"
+    },
+    {
+      "name": "Aaqibhafeez Khan",
+      "username": "Aaqibhafeezkhan",
+      "url": "https://github.com/Aaqibhafeezkhan"
+    },
+    {
+      "name": "Dan Smolsky",
+      "username": "Tarquinen",
+      "url": "https://github.com/Tarquinen"
+    },
+    {
+      "name": "Matt Van Horn",
+      "username": "mvanhorn",
+      "url": "https://github.com/mvanhorn"
+    },
+    {
+      "name": "Rach",
+      "username": "justrach",
+      "url": "https://github.com/justrach"
     }
   ]
 }
