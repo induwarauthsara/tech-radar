@@ -1,157 +1,67 @@
 {
-  "updated_at": "2026-12-19T17:47:01Z",
+  "updated_at": "2026-12-20T17:53:09Z",
   "items": [
     {
-      "name": "GNM",
-      "full_name": "google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "url": "https://github.com/google/GNM",
+      "name": "jcode",
+      "full_name": "1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "url": "https://github.com/1jehuang/jcode",
+      "language": "Rust",
+      "stars_label": "22,954",
+      "period_stars": "180 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "harness2",
+      "full_name": "google-research/harness2",
+      "description": "",
+      "url": "https://github.com/google-research/harness2",
       "language": "Python",
-      "stars_label": "2,668",
-      "period_stars": "329 stars today",
+      "stars_label": "30,727",
+      "period_stars": "357 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "agentic-awesome-skills",
-      "full_name": "sickn33/agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "name": "Claude-Red",
+      "full_name": "SnailSploit/Claude-Red",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "url": "https://github.com/SnailSploit/Claude-Red",
       "language": "Python",
-      "stars_label": "51,996",
-      "period_stars": "83 stars today",
+      "stars_label": "12,828",
+      "period_stars": "191 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "knolo-core",
-      "full_name": "HiveForensics-AI/knolo-core",
-      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "language": "JavaScript",
-      "stars_label": "370",
-      "period_stars": "12 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "ds4",
-      "full_name": "antirez/ds4",
-      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "url": "https://github.com/antirez/ds4",
-      "language": "C",
-      "stars_label": "24,805",
-      "period_stars": "95 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "hexstrike-ai",
-      "full_name": "0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "language": "Python",
-      "stars_label": "15,574",
-      "period_stars": "334 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "openhaystack",
-      "full_name": "seemoo-lab/openhaystack",
-      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-      "url": "https://github.com/seemoo-lab/openhaystack",
-      "language": "Swift",
-      "stars_label": "14,847",
-      "period_stars": "189 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "immich",
-      "full_name": "immich-app/immich",
-      "description": "High performance self-hosted photo and video management solution.",
-      "url": "https://github.com/immich-app/immich",
+      "name": "OpenHack",
+      "full_name": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "url": "https://github.com/openhackai/OpenHack",
       "language": "TypeScript",
-      "stars_label": "122,145",
-      "period_stars": "197 stars today",
+      "stars_label": "2,661",
+      "period_stars": "512 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "Vibe-Trading",
-      "full_name": "HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "language": "Python",
-      "stars_label": "40,526",
-      "period_stars": "241 stars today",
+      "name": "V14.00-v14.23-Research",
+      "full_name": "ZigZagBoi1/V14.00-v14.23-Research",
+      "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+      "language": "Assembly",
+      "stars_label": "895",
+      "period_stars": "42 stars today",
       "trend_period": "Daily"
     }
   ],
   "developers": [
     {
-      "name": "Charlie Cheever",
-      "username": "ccheever",
-      "url": "https://github.com/ccheever"
+      "name": "Matt Van Horn",
+      "username": "mvanhorn",
+      "url": "https://github.com/mvanhorn"
     },
     {
-      "name": "Eduardo Machado",
-      "username": "eduwxyz",
-      "url": "https://github.com/eduwxyz"
-    },
-    {
-      "name": "sam",
-      "username": "sam-goodwin",
-      "url": "https://github.com/sam-goodwin"
-    },
-    {
-      "name": "DeepCold",
-      "username": "deepcoldy",
-      "url": "https://github.com/deepcoldy"
-    },
-    {
-      "name": "David Nguyen",
-      "username": "hoangsvit",
-      "url": "https://github.com/hoangsvit"
-    },
-    {
-      "name": "ranxianglei",
-      "username": "ranxianglei",
-      "url": "https://github.com/ranxianglei"
-    },
-    {
-      "name": "Eugene Yakhnenko",
-      "username": "eugenioenko",
-      "url": "https://github.com/eugenioenko"
-    },
-    {
-      "name": "t8y2",
-      "username": "t8y2",
-      "url": "https://github.com/t8y2"
-    },
-    {
-      "name": "朱昆鹏",
-      "username": "zhukunpenglinyutong",
-      "url": "https://github.com/zhukunpenglinyutong"
-    },
-    {
-      "name": "mxsm",
-      "username": "mxsm",
-      "url": "https://github.com/mxsm"
-    },
-    {
-      "name": "Abue Ammar",
-      "username": "abue-ammar",
-      "url": "https://github.com/abue-ammar"
-    },
-    {
-      "name": "Martin Vogel",
-      "username": "DeusData",
-      "url": "https://github.com/DeusData"
-    },
-    {
-      "name": "Robert Nisipeanu",
-      "username": "robertnisipeanu",
-      "url": "https://github.com/robertnisipeanu"
-    },
-    {
-      "name": "Emil Ernerfeldt",
-      "username": "emilk",
-      "url": "https://github.com/emilk"
+      "name": "Shaw",
+      "username": "lalalune",
+      "url": "https://github.com/lalalune"
     },
     {
       "name": "lollipopkit🏳️‍⚧️",
@@ -159,14 +69,54 @@
       "url": "https://github.com/lollipopkit"
     },
     {
-      "name": "Helian Nuits",
-      "username": "SXP-Simon",
-      "url": "https://github.com/SXP-Simon"
+      "name": "sam",
+      "username": "sam-goodwin",
+      "url": "https://github.com/sam-goodwin"
     },
     {
-      "name": "Aaqibhafeez Khan",
-      "username": "Aaqibhafeezkhan",
-      "url": "https://github.com/Aaqibhafeezkhan"
+      "name": "Elie Steinbock",
+      "username": "elie222",
+      "url": "https://github.com/elie222"
+    },
+    {
+      "name": "DrDisagree",
+      "username": "Mahmud0808",
+      "url": "https://github.com/Mahmud0808"
+    },
+    {
+      "name": "Colby Mchenry",
+      "username": "colbymchenry",
+      "url": "https://github.com/colbymchenry"
+    },
+    {
+      "name": "Langning Zhang",
+      "username": "Boulea7",
+      "url": "https://github.com/Boulea7"
+    },
+    {
+      "name": "Paul Bakaus",
+      "username": "pbakaus",
+      "url": "https://github.com/pbakaus"
+    },
+    {
+      "name": "Henrique Rocha",
+      "username": "iqui27",
+      "url": "https://github.com/iqui27"
+    },
+    {
+      "name": "Huang Xin",
+      "username": "chrox",
+      "url": "https://github.com/chrox"
+    },
+    {
+      "name": "Avenox",
+      "username": "avenoxai",
+      "url": "https://github.com/avenoxai"
+    },
+    {
+      "name": "Robert Nisipeanu",
+      "username": "robertnisipeanu",
+      "url": "https://github.com/robertnisipeanu"
     },
     {
       "name": "Dan Smolsky",
@@ -174,14 +124,34 @@
       "url": "https://github.com/Tarquinen"
     },
     {
-      "name": "Matt Van Horn",
-      "username": "mvanhorn",
-      "url": "https://github.com/mvanhorn"
+      "name": "Willie",
+      "username": "runkids",
+      "url": "https://github.com/runkids"
     },
     {
-      "name": "Rach",
-      "username": "justrach",
-      "url": "https://github.com/justrach"
+      "name": "Maziyar Panahi",
+      "username": "maziyarpanahi",
+      "url": "https://github.com/maziyarpanahi"
+    },
+    {
+      "name": "Kurt Himebauch",
+      "username": "xXJSONDeruloXx",
+      "url": "https://github.com/xXJSONDeruloXx"
+    },
+    {
+      "name": "Amir Raminfar",
+      "username": "amir20",
+      "url": "https://github.com/amir20"
+    },
+    {
+      "name": "Joseph Turian",
+      "username": "turian",
+      "url": "https://github.com/turian"
+    },
+    {
+      "name": "Samuel Schlesinger",
+      "username": "SamuelSchlesinger",
+      "url": "https://github.com/SamuelSchlesinger"
     }
   ]
 }
