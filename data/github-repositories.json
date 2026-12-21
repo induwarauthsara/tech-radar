@@ -1,107 +1,47 @@
 {
-  "updated_at": "2026-12-20T17:53:09Z",
+  "updated_at": "2026-12-21T21:47:32Z",
   "items": [
     {
-      "name": "jcode",
-      "full_name": "1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "url": "https://github.com/1jehuang/jcode",
-      "language": "Rust",
-      "stars_label": "22,954",
-      "period_stars": "180 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "harness2",
-      "full_name": "google-research/harness2",
-      "description": "",
-      "url": "https://github.com/google-research/harness2",
+      "name": "garak",
+      "full_name": "NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "url": "https://github.com/NVIDIA/garak",
       "language": "Python",
-      "stars_label": "30,727",
-      "period_stars": "357 stars today",
+      "stars_label": "11,798",
+      "period_stars": "647 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "Claude-Red",
-      "full_name": "SnailSploit/Claude-Red",
-      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-      "url": "https://github.com/SnailSploit/Claude-Red",
-      "language": "Python",
-      "stars_label": "12,828",
-      "period_stars": "191 stars today",
+      "name": "techo5",
+      "full_name": "HuskerMinion/techo5",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "language": "Go",
+      "stars_label": "1,680",
+      "period_stars": "158 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "OpenHack",
-      "full_name": "openhackai/OpenHack",
-      "description": "The #1 Open Source Pentest Harness",
-      "url": "https://github.com/openhackai/OpenHack",
-      "language": "TypeScript",
-      "stars_label": "2,661",
-      "period_stars": "512 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "V14.00-v14.23-Research",
-      "full_name": "ZigZagBoi1/V14.00-v14.23-Research",
-      "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
-      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
-      "language": "Assembly",
-      "stars_label": "895",
-      "period_stars": "42 stars today",
+      "name": "3FS",
+      "full_name": "deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "language": "C++",
+      "stars_label": "11,551",
+      "period_stars": "482 stars today",
       "trend_period": "Daily"
     }
   ],
   "developers": [
-    {
-      "name": "Matt Van Horn",
-      "username": "mvanhorn",
-      "url": "https://github.com/mvanhorn"
-    },
-    {
-      "name": "Shaw",
-      "username": "lalalune",
-      "url": "https://github.com/lalalune"
-    },
-    {
-      "name": "lollipopkit🏳️‍⚧️",
-      "username": "lollipopkit",
-      "url": "https://github.com/lollipopkit"
-    },
-    {
-      "name": "sam",
-      "username": "sam-goodwin",
-      "url": "https://github.com/sam-goodwin"
-    },
     {
       "name": "Elie Steinbock",
       "username": "elie222",
       "url": "https://github.com/elie222"
     },
     {
-      "name": "DrDisagree",
-      "username": "Mahmud0808",
-      "url": "https://github.com/Mahmud0808"
-    },
-    {
-      "name": "Colby Mchenry",
-      "username": "colbymchenry",
-      "url": "https://github.com/colbymchenry"
-    },
-    {
-      "name": "Langning Zhang",
-      "username": "Boulea7",
-      "url": "https://github.com/Boulea7"
-    },
-    {
-      "name": "Paul Bakaus",
-      "username": "pbakaus",
-      "url": "https://github.com/pbakaus"
-    },
-    {
-      "name": "Henrique Rocha",
-      "username": "iqui27",
-      "url": "https://github.com/iqui27"
+      "name": "Samuel Schlesinger",
+      "username": "SamuelSchlesinger",
+      "url": "https://github.com/SamuelSchlesinger"
     },
     {
       "name": "Huang Xin",
@@ -109,29 +49,34 @@
       "url": "https://github.com/chrox"
     },
     {
-      "name": "Avenox",
-      "username": "avenoxai",
-      "url": "https://github.com/avenoxai"
+      "name": "lollipopkit🏳️‍⚧️",
+      "username": "lollipopkit",
+      "url": "https://github.com/lollipopkit"
     },
     {
-      "name": "Robert Nisipeanu",
-      "username": "robertnisipeanu",
-      "url": "https://github.com/robertnisipeanu"
+      "name": "ShuaixinHuang",
+      "username": "ShuaixinHuang",
+      "url": "https://github.com/ShuaixinHuang"
     },
     {
-      "name": "Dan Smolsky",
-      "username": "Tarquinen",
-      "url": "https://github.com/Tarquinen"
+      "name": "morluto",
+      "username": "morluto",
+      "url": "https://github.com/morluto"
     },
     {
-      "name": "Willie",
-      "username": "runkids",
-      "url": "https://github.com/runkids"
+      "name": "DeepCold",
+      "username": "deepcoldy",
+      "url": "https://github.com/deepcoldy"
     },
     {
-      "name": "Maziyar Panahi",
-      "username": "maziyarpanahi",
-      "url": "https://github.com/maziyarpanahi"
+      "name": "Matt Van Horn",
+      "username": "mvanhorn",
+      "url": "https://github.com/mvanhorn"
+    },
+    {
+      "name": "Ruslan Konviser",
+      "username": "evereq",
+      "url": "https://github.com/evereq"
     },
     {
       "name": "Kurt Himebauch",
@@ -139,9 +84,29 @@
       "url": "https://github.com/xXJSONDeruloXx"
     },
     {
+      "name": "kalil0321",
+      "username": "kalil0321",
+      "url": "https://github.com/kalil0321"
+    },
+    {
+      "name": "Langning Zhang",
+      "username": "Boulea7",
+      "url": "https://github.com/Boulea7"
+    },
+    {
+      "name": "Robert Nisipeanu",
+      "username": "robertnisipeanu",
+      "url": "https://github.com/robertnisipeanu"
+    },
+    {
       "name": "Amir Raminfar",
       "username": "amir20",
       "url": "https://github.com/amir20"
+    },
+    {
+      "name": "Jamie Pine",
+      "username": "jamiepine",
+      "url": "https://github.com/jamiepine"
     },
     {
       "name": "Joseph Turian",
@@ -149,9 +114,24 @@
       "url": "https://github.com/turian"
     },
     {
-      "name": "Samuel Schlesinger",
-      "username": "SamuelSchlesinger",
-      "url": "https://github.com/SamuelSchlesinger"
+      "name": "Eduardo Machado",
+      "username": "eduwxyz",
+      "url": "https://github.com/eduwxyz"
+    },
+    {
+      "name": "DrDisagree",
+      "username": "Mahmud0808",
+      "url": "https://github.com/Mahmud0808"
+    },
+    {
+      "name": "Alex Grönholm",
+      "username": "agronholm",
+      "url": "https://github.com/agronholm"
+    },
+    {
+      "name": "Sattyam Jain",
+      "username": "sattyamjjain",
+      "url": "https://github.com/sattyamjjain"
     }
   ]
 }

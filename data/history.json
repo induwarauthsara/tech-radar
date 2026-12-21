@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:53:09Z",
+  "updated_at": "2026-12-21T21:47:32Z",
   "seen_repositories": [
     "https://github.com/makecindy/cindy",
     "https://github.com/Nutlope/hallmark",
@@ -307,6 +307,9 @@
     "https://github.com/google-research/harness2",
     "https://github.com/SnailSploit/Claude-Red",
     "https://github.com/openhackai/OpenHack",
-    "https://github.com/ZigZagBoi1/V14.00-v14.23-Research"
+    "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+    "https://github.com/NVIDIA/garak",
+    "https://github.com/HuskerMinion/techo5",
+    "https://github.com/deepseek-ai/3FS"
   ]
 }
