@@ -1,52 +1,82 @@
 {
-  "updated_at": "2026-12-21T21:47:32Z",
+  "updated_at": "2026-12-22T19:59:17Z",
   "items": [
     {
-      "name": "garak",
-      "full_name": "NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
-      "url": "https://github.com/NVIDIA/garak",
+      "name": "NOCA",
+      "full_name": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "url": "https://github.com/NVIDIA/NOCA",
       "language": "Python",
-      "stars_label": "11,798",
-      "period_stars": "647 stars today",
+      "stars_label": "8,246",
+      "period_stars": "2,494 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "techo5",
-      "full_name": "HuskerMinion/techo5",
-      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
-      "url": "https://github.com/HuskerMinion/techo5",
-      "language": "Go",
-      "stars_label": "1,680",
-      "period_stars": "158 stars today",
+      "name": "reverse-api-engineer",
+      "full_name": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "language": "Python",
+      "stars_label": "7,533",
+      "period_stars": "457 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "3FS",
-      "full_name": "deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "language": "C++",
-      "stars_label": "11,551",
-      "period_stars": "482 stars today",
+      "name": "bootstrap",
+      "full_name": "twbs/bootstrap",
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "url": "https://github.com/twbs/bootstrap",
+      "language": "JavaScript",
+      "stars_label": "175,337",
+      "period_stars": "16 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "pi",
+      "full_name": "earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "url": "https://github.com/earendil-works/pi",
+      "language": "TypeScript",
+      "stars_label": "128,470",
+      "period_stars": "310 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "transitions.dev",
+      "full_name": "Jakubantalik/transitions.dev",
+      "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "language": "HTML",
+      "stars_label": "7,378",
+      "period_stars": "110 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "vite",
+      "full_name": "vitejs/vite",
+      "description": "Next generation frontend tooling. It's fast!",
+      "url": "https://github.com/vitejs/vite",
+      "language": "TypeScript",
+      "stars_label": "84,732",
+      "period_stars": "32 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "Deep-Live-Cam",
+      "full_name": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "language": "Python",
+      "stars_label": "100,542",
+      "period_stars": "412 stars today",
       "trend_period": "Daily"
     }
   ],
   "developers": [
     {
-      "name": "Elie Steinbock",
-      "username": "elie222",
-      "url": "https://github.com/elie222"
-    },
-    {
-      "name": "Samuel Schlesinger",
-      "username": "SamuelSchlesinger",
-      "url": "https://github.com/SamuelSchlesinger"
-    },
-    {
-      "name": "Huang Xin",
-      "username": "chrox",
-      "url": "https://github.com/chrox"
+      "name": "Ruslan Konviser",
+      "username": "evereq",
+      "url": "https://github.com/evereq"
     },
     {
       "name": "lollipopkit🏳️‍⚧️",
@@ -54,9 +84,19 @@
       "url": "https://github.com/lollipopkit"
     },
     {
-      "name": "ShuaixinHuang",
-      "username": "ShuaixinHuang",
-      "url": "https://github.com/ShuaixinHuang"
+      "name": "Robert Nisipeanu",
+      "username": "robertnisipeanu",
+      "url": "https://github.com/robertnisipeanu"
+    },
+    {
+      "name": "Elie Steinbock",
+      "username": "elie222",
+      "url": "https://github.com/elie222"
+    },
+    {
+      "name": "Dipankar Sarkar",
+      "username": "dipankar",
+      "url": "https://github.com/dipankar"
     },
     {
       "name": "morluto",
@@ -64,9 +104,9 @@
       "url": "https://github.com/morluto"
     },
     {
-      "name": "DeepCold",
-      "username": "deepcoldy",
-      "url": "https://github.com/deepcoldy"
+      "name": "kalil0321",
+      "username": "kalil0321",
+      "url": "https://github.com/kalil0321"
     },
     {
       "name": "Matt Van Horn",
@@ -74,19 +114,14 @@
       "url": "https://github.com/mvanhorn"
     },
     {
-      "name": "Ruslan Konviser",
-      "username": "evereq",
-      "url": "https://github.com/evereq"
+      "name": "ShuaixinHuang",
+      "username": "ShuaixinHuang",
+      "url": "https://github.com/ShuaixinHuang"
     },
     {
-      "name": "Kurt Himebauch",
-      "username": "xXJSONDeruloXx",
-      "url": "https://github.com/xXJSONDeruloXx"
-    },
-    {
-      "name": "kalil0321",
-      "username": "kalil0321",
-      "url": "https://github.com/kalil0321"
+      "name": "Ben Brandt",
+      "username": "benbrandt",
+      "url": "https://github.com/benbrandt"
     },
     {
       "name": "Langning Zhang",
@@ -94,44 +129,49 @@
       "url": "https://github.com/Boulea7"
     },
     {
-      "name": "Robert Nisipeanu",
-      "username": "robertnisipeanu",
-      "url": "https://github.com/robertnisipeanu"
+      "name": "Weblate (bot)",
+      "username": "weblate",
+      "url": "https://github.com/weblate"
     },
     {
-      "name": "Amir Raminfar",
-      "username": "amir20",
-      "url": "https://github.com/amir20"
+      "name": "J. Nick Koston",
+      "username": "bdraco",
+      "url": "https://github.com/bdraco"
     },
     {
-      "name": "Jamie Pine",
-      "username": "jamiepine",
-      "url": "https://github.com/jamiepine"
+      "name": "Graham Steffaniak",
+      "username": "gtsteffaniak",
+      "url": "https://github.com/gtsteffaniak"
     },
     {
-      "name": "Joseph Turian",
-      "username": "turian",
-      "url": "https://github.com/turian"
+      "name": "Paul Bakaus",
+      "username": "pbakaus",
+      "url": "https://github.com/pbakaus"
     },
     {
-      "name": "Eduardo Machado",
-      "username": "eduwxyz",
-      "url": "https://github.com/eduwxyz"
+      "name": "Chong Liu",
+      "username": "ImChong",
+      "url": "https://github.com/ImChong"
     },
     {
-      "name": "DrDisagree",
-      "username": "Mahmud0808",
-      "url": "https://github.com/Mahmud0808"
+      "name": "Avenox",
+      "username": "avenoxai",
+      "url": "https://github.com/avenoxai"
     },
     {
-      "name": "Alex Grönholm",
-      "username": "agronholm",
-      "url": "https://github.com/agronholm"
+      "name": "BaaRai",
+      "username": "BaaRai",
+      "url": "https://github.com/BaaRai"
     },
     {
-      "name": "Sattyam Jain",
-      "username": "sattyamjjain",
-      "url": "https://github.com/sattyamjjain"
+      "name": "Kim Morrison",
+      "username": "kim-em",
+      "url": "https://github.com/kim-em"
+    },
+    {
+      "name": "Douwe Maan",
+      "username": "DouweM",
+      "url": "https://github.com/DouweM"
     }
   ]
 }
