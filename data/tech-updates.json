@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:40:47Z",
+  "updated_at": "2026-12-24T19:37:47Z",
   "items": [
     {
       "title": "Reinforcement learning with prediction-based rewards",
@@ -299,19 +299,19 @@
       "category": "Developer Tools"
     },
     {
-      "title": "EMEA Youth & Wellbeing Grant",
-      "summary": "Apply for the EMEA Youth & Wellbeing Grant, a €500,000 program funding NGOs and researchers advancing youth safety and wellbeing in the age of AI.",
-      "description": "Apply for the EMEA Youth & Wellbeing Grant, a €500,000 program funding NGOs and researchers advancing youth safety and wellbeing in the age of AI.",
-      "url": "https://openai.com/index/emea-youth-and-wellbeing-grant",
+      "title": "The next chapter for AI in the EU",
+      "summary": "OpenAI launches the EU Economic Blueprint 2.0 with new data, partnerships, and initiatives to accelerate AI adoption, skills, and growth across Europe.",
+      "description": "OpenAI launches the EU Economic Blueprint 2.0 with new data, partnerships, and initiatives to accelerate AI adoption, skills, and growth across Europe.",
+      "url": "https://openai.com/index/the-next-chapter-for-ai-in-the-eu",
       "source": "OpenAI News",
       "published": "Wed, 28 Jan 2026 01:00:00 GMT",
       "category": "AI & Agents"
     },
     {
-      "title": "The next chapter for AI in the EU",
-      "summary": "OpenAI launches the EU Economic Blueprint 2.0 with new data, partnerships, and initiatives to accelerate AI adoption, skills, and growth across Europe.",
-      "description": "OpenAI launches the EU Economic Blueprint 2.0 with new data, partnerships, and initiatives to accelerate AI adoption, skills, and growth across Europe.",
-      "url": "https://openai.com/index/the-next-chapter-for-ai-in-the-eu",
+      "title": "EMEA Youth & Wellbeing Grant",
+      "summary": "Apply for the EMEA Youth & Wellbeing Grant, a €500,000 program funding NGOs and researchers advancing youth safety and wellbeing in the age of AI.",
+      "description": "Apply for the EMEA Youth & Wellbeing Grant, a €500,000 program funding NGOs and researchers advancing youth safety and wellbeing in the age of AI.",
+      "url": "https://openai.com/index/emea-youth-and-wellbeing-grant",
       "source": "OpenAI News",
       "published": "Wed, 28 Jan 2026 01:00:00 GMT",
       "category": "AI & Agents"
@@ -425,19 +425,19 @@
       "category": "AI & Agents"
     },
     {
-      "title": "Learning never stops: How AI makes learning continuous",
-      "summary": "OpenAI’s new report explores how students and educators use ChatGPT to make learning more continuous, with support that extends beyond the classroom.",
-      "description": "OpenAI’s new report explores how students and educators use ChatGPT to make learning more continuous, with support that extends beyond the classroom.",
-      "url": "https://openai.com/index/learning-never-stops",
+      "title": "Bringing ChatGPT for Teachers to more U.S. school districts",
+      "summary": "ChatGPT for Teachers is expanding to 55 U.S. school systems, bringing secure AI tools, training, and support to over 100,000 more educators and staff.",
+      "description": "ChatGPT for Teachers is expanding to 55 U.S. school systems, bringing secure AI tools, training, and support to over 100,000 more educators and staff.",
+      "url": "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts",
       "source": "OpenAI News",
       "published": "Wed, 26 Aug 2026 10:00:00 GMT",
       "category": "AI & Agents"
     },
     {
-      "title": "Bringing ChatGPT for Teachers to more U.S. school districts",
-      "summary": "ChatGPT for Teachers is expanding to 55 U.S. school systems, bringing secure AI tools, training, and support to over 100,000 more educators and staff.",
-      "description": "ChatGPT for Teachers is expanding to 55 U.S. school systems, bringing secure AI tools, training, and support to over 100,000 more educators and staff.",
-      "url": "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts",
+      "title": "Learning never stops: How AI makes learning continuous",
+      "summary": "OpenAI’s new report explores how students and educators use ChatGPT to make learning more continuous, with support that extends beyond the classroom.",
+      "description": "OpenAI’s new report explores how students and educators use ChatGPT to make learning more continuous, with support that extends beyond the classroom.",
+      "url": "https://openai.com/index/learning-never-stops",
       "source": "OpenAI News",
       "published": "Wed, 26 Aug 2026 10:00:00 GMT",
       "category": "AI & Agents"
@@ -596,15 +596,6 @@
       "category": "Technology"
     },
     {
-      "title": "Introducing ChatGPT and Whisper APIs",
-      "summary": "Open the original source for the full announcement and technical details.",
-      "description": "",
-      "url": "https://openai.com/index/introducing-chatgpt-and-whisper-apis",
-      "source": "OpenAI News",
-      "published": "Wed, 24 Apr 2024 00:00:00 GMT",
-      "category": "Technology"
-    },
-    {
       "title": "GPT-4 API general availability and deprecation of older models in the Completions API",
       "summary": "GPT-3.5 Turbo, DALL·E and Whisper APIs are also generally available, and we are releasing a deprecation plan for older models of the Completions API, which will retire at the beginning of 2024.",
       "description": "GPT-3.5 Turbo, DALL·E and Whisper APIs are also generally available, and we are releasing a deprecation plan for older models of the Completions API, which will retire at the beginning of 2024.",
@@ -612,6 +603,15 @@
       "source": "OpenAI News",
       "published": "Wed, 24 Apr 2024 00:00:00 GMT",
       "category": "AI & Agents"
+    },
+    {
+      "title": "Introducing ChatGPT and Whisper APIs",
+      "summary": "Open the original source for the full announcement and technical details.",
+      "description": "",
+      "url": "https://openai.com/index/introducing-chatgpt-and-whisper-apis",
+      "source": "OpenAI News",
+      "published": "Wed, 24 Apr 2024 00:00:00 GMT",
+      "category": "Technology"
     },
     {
       "title": "AWS CRT for JavaScript and AWS IoT Device SDK for JavaScript v2 align with the Node.js release schedule",
@@ -641,15 +641,6 @@
       "category": "AI & Agents"
     },
     {
-      "title": "Sam Altman’s remarks at the United Nations Security Council",
-      "summary": "OpenAI CEO Sam Altman discusses AI safety, human control, and international cooperation in remarks to the United Nations Security Council.",
-      "description": "OpenAI CEO Sam Altman discusses AI safety, human control, and international cooperation in remarks to the United Nations Security Council.",
-      "url": "https://openai.com/index/sam-altman-un-security-council-remarks",
-      "source": "OpenAI News",
-      "published": "Wed, 23 Sep 2026 12:00:00 GMT",
-      "category": "AI & Agents"
-    },
-    {
       "title": "Ringg’s AI agents resolve up to 65% of customer calls with OpenAI",
       "summary": "Using GPT-5.6, Ringg powers multilingual agents across voice, chat, WhatsApp, and web for 90% less cost vs. GPT-4.1.",
       "description": "Using GPT-5.6, Ringg powers multilingual agents across voice, chat, WhatsApp, and web for 90% less cost vs. GPT-4.1.",
@@ -675,6 +666,15 @@
       "source": "OpenAI News",
       "published": "Wed, 23 Sep 2026 12:00:00 GMT",
       "category": "Technology"
+    },
+    {
+      "title": "Sam Altman’s remarks at the United Nations Security Council",
+      "summary": "OpenAI CEO Sam Altman discusses AI safety, human control, and international cooperation in remarks to the United Nations Security Council.",
+      "description": "OpenAI CEO Sam Altman discusses AI safety, human control, and international cooperation in remarks to the United Nations Security Council.",
+      "url": "https://openai.com/index/sam-altman-un-security-council-remarks",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Sep 2026 12:00:00 GMT",
+      "category": "AI & Agents"
     },
     {
       "title": "Introducing MentalHealthBench",
@@ -740,48 +740,57 @@
       "category": "AI & Agents"
     },
     {
-      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "summary": "Comments",
       "description": "Comments",
-      "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+      "url": "https://devin.ai/blog/neon-vs-opus",
       "source": "Hacker News",
-      "published": "Wed, 23 Dec 2026 19:02:35 +0000",
-      "category": "AI & Agents"
-    },
-    {
-      "title": "No human or AI has collected our security bounty yet",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-      "source": "Hacker News",
-      "published": "Wed, 23 Dec 2026 18:20:05 +0000",
-      "category": "AI & Agents"
-    },
-    {
-      "title": "What happened to SkyMall's IP addresses?",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://quin.fyi/posts/skymall.html",
-      "source": "Hacker News",
-      "published": "Wed, 23 Dec 2026 17:58:39 +0000",
+      "published": "Wed, 23 Dec 2026 23:51:07 +0000",
       "category": "Technology"
     },
     {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "title": "The hard problem of consciousness doesn't correlate with anything",
       "summary": "Comments",
       "description": "Comments",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
       "source": "Hacker News",
-      "published": "Wed, 23 Dec 2026 17:46:50 +0000",
+      "published": "Wed, 23 Dec 2026 23:50:16 +0000",
+      "category": "Technology"
+    },
+    {
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "summary": "Comments",
+      "description": "Comments",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "source": "Hacker News",
+      "published": "Wed, 23 Dec 2026 20:50:59 +0000",
+      "category": "Technology"
+    },
+    {
+      "title": "Show HN: Say Sans – see how English sounds",
+      "summary": "Comments",
+      "description": "Comments",
+      "url": "https://adam.am/saysans/",
+      "source": "Hacker News",
+      "published": "Wed, 23 Dec 2026 20:34:29 +0000",
+      "category": "Technology"
+    },
+    {
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "description": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "source": "Cloudflare Blog",
+      "published": "Wed, 23 Dec 2026 20:11:04 GMT",
       "category": "AI & Agents"
     },
     {
-      "title": "Inference Engineering for Decision Models",
+      "title": "Open-source AI backers are organizing for a Washington fight",
       "summary": "Comments",
       "description": "Comments",
-      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News",
-      "published": "Wed, 23 Dec 2026 17:15:15 +0000",
+      "published": "Wed, 23 Dec 2026 19:17:45 +0000",
       "category": "AI & Agents"
     },
     {
@@ -794,21 +803,12 @@
       "category": "Technology"
     },
     {
-      "title": "OSS Scanner: Early results and updates",
+      "title": "The Langlands Lab",
       "summary": "Comments",
       "description": "Comments",
-      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
       "source": "Hacker News",
-      "published": "Wed, 23 Dec 2026 16:41:44 +0000",
-      "category": "Technology"
-    },
-    {
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "source": "Hacker News",
-      "published": "Wed, 23 Dec 2026 16:29:20 +0000",
+      "published": "Wed, 23 Dec 2026 09:36:47 +0000",
       "category": "Technology"
     }
   ]

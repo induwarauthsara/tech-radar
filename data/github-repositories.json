@@ -1,97 +1,102 @@
 {
-  "updated_at": "2026-12-23T19:40:47Z",
+  "updated_at": "2026-12-24T19:37:47Z",
   "items": [
     {
-      "name": "NOCA",
-      "full_name": "NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "language": "Python",
-      "stars_label": "8,246",
-      "period_stars": "2,494 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "reverse-api-engineer",
-      "full_name": "kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "language": "Python",
-      "stars_label": "7,533",
-      "period_stars": "457 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "bootstrap",
-      "full_name": "twbs/bootstrap",
-      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-      "url": "https://github.com/twbs/bootstrap",
+      "name": "demolab",
+      "full_name": "google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "url": "https://github.com/google-gemini/demolab",
       "language": "JavaScript",
-      "stars_label": "175,337",
-      "period_stars": "16 stars today",
+      "stars_label": "9,254",
+      "period_stars": "550 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "pi",
-      "full_name": "earendil-works/pi",
-      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "url": "https://github.com/earendil-works/pi",
-      "language": "TypeScript",
-      "stars_label": "128,470",
-      "period_stars": "310 stars today",
+      "name": "prompts.chat",
+      "full_name": "f/prompts.chat",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "url": "https://github.com/f/prompts.chat",
+      "language": "MDX",
+      "stars_label": "181,001",
+      "period_stars": "146 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "transitions.dev",
-      "full_name": "Jakubantalik/transitions.dev",
-      "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-      "url": "https://github.com/Jakubantalik/transitions.dev",
-      "language": "HTML",
-      "stars_label": "7,378",
-      "period_stars": "110 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "vite",
-      "full_name": "vitejs/vite",
-      "description": "Next generation frontend tooling. It's fast!",
-      "url": "https://github.com/vitejs/vite",
-      "language": "TypeScript",
-      "stars_label": "84,732",
-      "period_stars": "32 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "Deep-Live-Cam",
-      "full_name": "hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "name": "litellm",
+      "full_name": "BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "url": "https://github.com/BerriAI/litellm",
       "language": "Python",
-      "stars_label": "100,542",
-      "period_stars": "412 stars today",
+      "stars_label": "65,750",
+      "period_stars": "80 stars today",
       "trend_period": "Daily"
+    },
+    {
+      "name": "sandbox-runtime",
+      "full_name": "anthropics/sandbox-runtime",
+      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "language": "TypeScript",
+      "stars_label": "8,298",
+      "period_stars": "429 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "monty",
+      "full_name": "pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "url": "https://github.com/pydantic/monty",
+      "language": "Rust",
+      "stars_label": "9,818",
+      "period_stars": "124 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "OpenIHU",
+      "full_name": "x119/OpenIHU",
+      "description": "Take control of your Volvo.",
+      "url": "https://github.com/x119/OpenIHU",
+      "language": "Python",
+      "stars_label": "212",
+      "period_stars": "37 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "rune",
+      "full_name": "anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "url": "https://github.com/anomalyco/rune",
+      "language": "Rust",
+      "stars_label": "14,422",
+      "period_stars": "3,396 stars this week",
+      "trend_period": "Weekly"
+    },
+    {
+      "name": "skills",
+      "full_name": "wondelai/skills",
+      "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
+      "url": "https://github.com/wondelai/skills",
+      "language": "Python",
+      "stars_label": "3,833",
+      "period_stars": "1,007 stars this month",
+      "trend_period": "Monthly"
     }
   ],
   "developers": [
     {
-      "name": "Ruslan Konviser",
-      "username": "evereq",
-      "url": "https://github.com/evereq"
+      "name": "𝕏0L0™",
+      "username": "davdxpx",
+      "url": "https://github.com/davdxpx"
     },
     {
-      "name": "lollipopkit🏳️‍⚧️",
-      "username": "lollipopkit",
-      "url": "https://github.com/lollipopkit"
+      "name": "Douwe Maan",
+      "username": "DouweM",
+      "url": "https://github.com/DouweM"
     },
     {
-      "name": "Robert Nisipeanu",
-      "username": "robertnisipeanu",
-      "url": "https://github.com/robertnisipeanu"
-    },
-    {
-      "name": "Elie Steinbock",
-      "username": "elie222",
-      "url": "https://github.com/elie222"
+      "name": "Amir Raminfar",
+      "username": "amir20",
+      "url": "https://github.com/amir20"
     },
     {
       "name": "Dipankar Sarkar",
@@ -99,9 +104,24 @@
       "url": "https://github.com/dipankar"
     },
     {
-      "name": "morluto",
-      "username": "morluto",
-      "url": "https://github.com/morluto"
+      "name": "Avenox",
+      "username": "avenoxai",
+      "url": "https://github.com/avenoxai"
+    },
+    {
+      "name": "Paco Cartones",
+      "username": "pacocartones",
+      "url": "https://github.com/pacocartones"
+    },
+    {
+      "name": "Denis Shiryaev",
+      "username": "DenisSergeevitch",
+      "url": "https://github.com/DenisSergeevitch"
+    },
+    {
+      "name": "Shihab",
+      "username": "shihabal3amri",
+      "url": "https://github.com/shihabal3amri"
     },
     {
       "name": "kalil0321",
@@ -109,34 +129,44 @@
       "url": "https://github.com/kalil0321"
     },
     {
+      "name": "Andrew Kumanyaev",
+      "username": "zzet",
+      "url": "https://github.com/zzet"
+    },
+    {
+      "name": "jhaizhou-ops",
+      "username": "jhaizhou-ops",
+      "url": "https://github.com/jhaizhou-ops"
+    },
+    {
+      "name": "Tim Neutkens",
+      "username": "timneutkens",
+      "url": "https://github.com/timneutkens"
+    },
+    {
+      "name": "Cliff Hall",
+      "username": "cliffhall",
+      "url": "https://github.com/cliffhall"
+    },
+    {
       "name": "Matt Van Horn",
       "username": "mvanhorn",
       "url": "https://github.com/mvanhorn"
     },
     {
-      "name": "ShuaixinHuang",
-      "username": "ShuaixinHuang",
-      "url": "https://github.com/ShuaixinHuang"
+      "name": "Boris Cherny",
+      "username": "bcherny",
+      "url": "https://github.com/bcherny"
     },
     {
-      "name": "Ben Brandt",
-      "username": "benbrandt",
-      "url": "https://github.com/benbrandt"
+      "name": "Pedro Henrique Penna",
+      "username": "ppenna",
+      "url": "https://github.com/ppenna"
     },
     {
-      "name": "Langning Zhang",
-      "username": "Boulea7",
-      "url": "https://github.com/Boulea7"
-    },
-    {
-      "name": "Weblate (bot)",
-      "username": "weblate",
-      "url": "https://github.com/weblate"
-    },
-    {
-      "name": "J. Nick Koston",
-      "username": "bdraco",
-      "url": "https://github.com/bdraco"
+      "name": "Maximilian Roos",
+      "username": "max-sixty",
+      "url": "https://github.com/max-sixty"
     },
     {
       "name": "Graham Steffaniak",
@@ -144,34 +174,14 @@
       "url": "https://github.com/gtsteffaniak"
     },
     {
-      "name": "Paul Bakaus",
-      "username": "pbakaus",
-      "url": "https://github.com/pbakaus"
+      "name": "Garry Tan",
+      "username": "garrytan",
+      "url": "https://github.com/garrytan"
     },
     {
-      "name": "Chong Liu",
-      "username": "ImChong",
-      "url": "https://github.com/ImChong"
-    },
-    {
-      "name": "Avenox",
-      "username": "avenoxai",
-      "url": "https://github.com/avenoxai"
-    },
-    {
-      "name": "BaaRai",
-      "username": "BaaRai",
-      "url": "https://github.com/BaaRai"
-    },
-    {
-      "name": "Kim Morrison",
-      "username": "kim-em",
-      "url": "https://github.com/kim-em"
-    },
-    {
-      "name": "Douwe Maan",
-      "username": "DouweM",
-      "url": "https://github.com/DouweM"
+      "name": "orkunisitmak",
+      "username": "orkunisitmak",
+      "url": "https://github.com/orkunisitmak"
     }
   ]
 }
