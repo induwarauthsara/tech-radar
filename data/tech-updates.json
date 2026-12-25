@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:37:47Z",
+  "updated_at": "2026-12-25T19:25:11Z",
   "items": [
     {
       "title": "Reinforcement learning with prediction-based rewards",
@@ -740,42 +740,6 @@
       "category": "AI & Agents"
     },
     {
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "source": "Hacker News",
-      "published": "Wed, 23 Dec 2026 23:51:07 +0000",
-      "category": "Technology"
-    },
-    {
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "source": "Hacker News",
-      "published": "Wed, 23 Dec 2026 23:50:16 +0000",
-      "category": "Technology"
-    },
-    {
-      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "source": "Hacker News",
-      "published": "Wed, 23 Dec 2026 20:50:59 +0000",
-      "category": "Technology"
-    },
-    {
-      "title": "Show HN: Say Sans – see how English sounds",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://adam.am/saysans/",
-      "source": "Hacker News",
-      "published": "Wed, 23 Dec 2026 20:34:29 +0000",
-      "category": "Technology"
-    },
-    {
       "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
       "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
       "description": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
@@ -794,22 +758,58 @@
       "category": "AI & Agents"
     },
     {
-      "title": "Shellvetica",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://eieio.games/shellvetica/",
-      "source": "Hacker News",
-      "published": "Wed, 23 Dec 2026 17:13:48 +0000",
-      "category": "Technology"
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "category": "AI & Agents"
     },
     {
-      "title": "The Langlands Lab",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-      "source": "Hacker News",
-      "published": "Wed, 23 Dec 2026 09:36:47 +0000",
-      "category": "Technology"
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "Introducing our latest image generation model in the API",
+      "summary": "Our latest image generation model is now available in the API via ‘gpt-image-1’—enabling developers and businesses to build professional-grade, customizable visuals directly into their own tools and platforms.",
+      "description": "Our latest image generation model is now available in the API via ‘gpt-image-1’—enabling developers and businesses to build professional-grade, customizable visuals directly into their own tools and platforms.",
+      "url": "https://openai.com/index/image-generation-api",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Apr 2025 10:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "The next chapter for UK sovereign AI",
+      "summary": "OpenAI expands its UK partnership with a new Ministry of Justice agreement, bringing ChatGPT to civil servants. It also introduces UK data residency for ChatGPT Enterprise, ChatGPT Edu, and the API Platform to support trusted and secure AI adoption.",
+      "description": "OpenAI expands its UK partnership with a new Ministry of Justice agreement, bringing ChatGPT to civil servants. It also introduces UK data residency for ChatGPT Enterprise, ChatGPT Edu, and the API Platform to support trusted and secure AI adoption.",
+      "url": "https://openai.com/index/the-next-chapter-for-uk-sovereign-ai",
+      "source": "OpenAI News",
+      "published": "Wed, 22 Oct 2025 16:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "AI in Japan—OpenAI’s Japan Economic Blueprint",
+      "summary": "OpenAI’s Japan Economic Blueprint outlines how Japan can harness AI to boost innovation, strengthen competitiveness, and enable sustainable, inclusive growth.",
+      "description": "OpenAI’s Japan Economic Blueprint outlines how Japan can harness AI to boost innovation, strengthen competitiveness, and enable sustainable, inclusive growth.",
+      "url": "https://openai.com/index/japan-economic-blueprint",
+      "source": "OpenAI News",
+      "published": "Wed, 22 Oct 2025 00:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "A landmark multi-year global partnership with News Corp",
+      "summary": "Companies Join Forces to Enrich OpenAI’s Generative AI Products and Platforms with Premium Journalism",
+      "description": "Companies Join Forces to Enrich OpenAI’s Generative AI Products and Platforms with Premium Journalism",
+      "url": "https://openai.com/index/news-corp-and-openai-sign-landmark-multi-year-global-partnership",
+      "source": "OpenAI News",
+      "published": "Wed, 22 May 2024 13:15:00 GMT",
+      "category": "AI & Agents"
     }
   ]
 }

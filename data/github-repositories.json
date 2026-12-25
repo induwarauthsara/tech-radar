@@ -1,167 +1,82 @@
 {
-  "updated_at": "2026-12-24T19:37:47Z",
+  "updated_at": "2026-12-25T19:25:11Z",
   "items": [
     {
-      "name": "demolab",
-      "full_name": "google-gemini/demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "url": "https://github.com/google-gemini/demolab",
-      "language": "JavaScript",
-      "stars_label": "9,254",
-      "period_stars": "550 stars today",
+      "name": "dsh-Go",
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "language": "Dart",
+      "stars_label": "77,404",
+      "period_stars": "2,386 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "prompts.chat",
-      "full_name": "f/prompts.chat",
-      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "url": "https://github.com/f/prompts.chat",
-      "language": "MDX",
-      "stars_label": "181,001",
-      "period_stars": "146 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "litellm",
-      "full_name": "BerriAI/litellm",
-      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "url": "https://github.com/BerriAI/litellm",
+      "name": "mlflow",
+      "full_name": "mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "url": "https://github.com/mlflow/mlflow",
       "language": "Python",
-      "stars_label": "65,750",
-      "period_stars": "80 stars today",
+      "stars_label": "30,248",
+      "period_stars": "95 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "sandbox-runtime",
-      "full_name": "anthropics/sandbox-runtime",
-      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-      "url": "https://github.com/anthropics/sandbox-runtime",
+      "name": "echo-dot-assist",
+      "full_name": "Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "language": "C",
+      "stars_label": "3,672",
+      "period_stars": "293 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "dsh-TUI",
+      "full_name": "ccch1mneyyy/dsh-TUI",
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
       "language": "TypeScript",
-      "stars_label": "8,298",
-      "period_stars": "429 stars today",
+      "stars_label": "9,608",
+      "period_stars": "55 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "monty",
-      "full_name": "pydantic/monty",
-      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "url": "https://github.com/pydantic/monty",
-      "language": "Rust",
-      "stars_label": "9,818",
-      "period_stars": "124 stars today",
+      "name": "arman-vpn-client",
+      "full_name": "armanlife/arman-vpn-client",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "language": "Go",
+      "stars_label": "2,388",
+      "period_stars": "396 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "OpenIHU",
-      "full_name": "x119/OpenIHU",
-      "description": "Take control of your Volvo.",
-      "url": "https://github.com/x119/OpenIHU",
+      "name": "agent-sprite-forge",
+      "full_name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
       "language": "Python",
-      "stars_label": "212",
-      "period_stars": "37 stars today",
+      "stars_label": "7,331",
+      "period_stars": "127 stars today",
       "trend_period": "Daily"
-    },
-    {
-      "name": "rune",
-      "full_name": "anomalyco/rune",
-      "description": "Rune: Native UI framework",
-      "url": "https://github.com/anomalyco/rune",
-      "language": "Rust",
-      "stars_label": "14,422",
-      "period_stars": "3,396 stars this week",
-      "trend_period": "Weekly"
-    },
-    {
-      "name": "skills",
-      "full_name": "wondelai/skills",
-      "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
-      "url": "https://github.com/wondelai/skills",
-      "language": "Python",
-      "stars_label": "3,833",
-      "period_stars": "1,007 stars this month",
-      "trend_period": "Monthly"
     }
   ],
   "developers": [
-    {
-      "name": "𝕏0L0™",
-      "username": "davdxpx",
-      "url": "https://github.com/davdxpx"
-    },
-    {
-      "name": "Douwe Maan",
-      "username": "DouweM",
-      "url": "https://github.com/DouweM"
-    },
-    {
-      "name": "Amir Raminfar",
-      "username": "amir20",
-      "url": "https://github.com/amir20"
-    },
-    {
-      "name": "Dipankar Sarkar",
-      "username": "dipankar",
-      "url": "https://github.com/dipankar"
-    },
-    {
-      "name": "Avenox",
-      "username": "avenoxai",
-      "url": "https://github.com/avenoxai"
-    },
-    {
-      "name": "Paco Cartones",
-      "username": "pacocartones",
-      "url": "https://github.com/pacocartones"
-    },
     {
       "name": "Denis Shiryaev",
       "username": "DenisSergeevitch",
       "url": "https://github.com/DenisSergeevitch"
     },
     {
-      "name": "Shihab",
-      "username": "shihabal3amri",
-      "url": "https://github.com/shihabal3amri"
+      "name": "Sergey Ovchinnikov",
+      "username": "sokrypton",
+      "url": "https://github.com/sokrypton"
     },
     {
-      "name": "kalil0321",
-      "username": "kalil0321",
-      "url": "https://github.com/kalil0321"
-    },
-    {
-      "name": "Andrew Kumanyaev",
-      "username": "zzet",
-      "url": "https://github.com/zzet"
-    },
-    {
-      "name": "jhaizhou-ops",
-      "username": "jhaizhou-ops",
-      "url": "https://github.com/jhaizhou-ops"
-    },
-    {
-      "name": "Tim Neutkens",
-      "username": "timneutkens",
-      "url": "https://github.com/timneutkens"
-    },
-    {
-      "name": "Cliff Hall",
-      "username": "cliffhall",
-      "url": "https://github.com/cliffhall"
-    },
-    {
-      "name": "Matt Van Horn",
-      "username": "mvanhorn",
-      "url": "https://github.com/mvanhorn"
-    },
-    {
-      "name": "Boris Cherny",
-      "username": "bcherny",
-      "url": "https://github.com/bcherny"
-    },
-    {
-      "name": "Pedro Henrique Penna",
-      "username": "ppenna",
-      "url": "https://github.com/ppenna"
+      "name": "morluto",
+      "username": "morluto",
+      "url": "https://github.com/morluto"
     },
     {
       "name": "Maximilian Roos",
@@ -169,19 +84,84 @@
       "url": "https://github.com/max-sixty"
     },
     {
-      "name": "Graham Steffaniak",
-      "username": "gtsteffaniak",
-      "url": "https://github.com/gtsteffaniak"
+      "name": "𝕏0L0™",
+      "username": "davdxpx",
+      "url": "https://github.com/davdxpx"
     },
     {
-      "name": "Garry Tan",
-      "username": "garrytan",
-      "url": "https://github.com/garrytan"
+      "name": "Mervin Praison",
+      "username": "MervinPraison",
+      "url": "https://github.com/MervinPraison"
     },
     {
-      "name": "orkunisitmak",
-      "username": "orkunisitmak",
-      "url": "https://github.com/orkunisitmak"
+      "name": "Avenox",
+      "username": "avenoxai",
+      "url": "https://github.com/avenoxai"
+    },
+    {
+      "name": "Parminder Klair",
+      "username": "perminder-klair",
+      "url": "https://github.com/perminder-klair"
+    },
+    {
+      "name": "Chimney",
+      "username": "ccch1mneyyy",
+      "url": "https://github.com/ccch1mneyyy"
+    },
+    {
+      "name": "kalil0321",
+      "username": "kalil0321",
+      "url": "https://github.com/kalil0321"
+    },
+    {
+      "name": "igawa6",
+      "username": "igawa6",
+      "url": "https://github.com/igawa6"
+    },
+    {
+      "name": "Amir Raminfar",
+      "username": "amir20",
+      "url": "https://github.com/amir20"
+    },
+    {
+      "name": "Garrett Johnson",
+      "username": "gkjohnson",
+      "url": "https://github.com/gkjohnson"
+    },
+    {
+      "name": "TerpBot",
+      "username": "OnlyTerp",
+      "url": "https://github.com/OnlyTerp"
+    },
+    {
+      "name": "Pedro Henrique Penna",
+      "username": "ppenna",
+      "url": "https://github.com/ppenna"
+    },
+    {
+      "name": "cg33",
+      "username": "chenhg5",
+      "url": "https://github.com/chenhg5"
+    },
+    {
+      "name": "Shihab",
+      "username": "shihabal3amri",
+      "url": "https://github.com/shihabal3amri"
+    },
+    {
+      "name": "Neil",
+      "username": "nwparker",
+      "url": "https://github.com/nwparker"
+    },
+    {
+      "name": "小唐的Token",
+      "username": "Renly1994",
+      "url": "https://github.com/Renly1994"
+    },
+    {
+      "name": "Cindy Zhang",
+      "username": "cixzhang",
+      "url": "https://github.com/cixzhang"
     }
   ]
 }
