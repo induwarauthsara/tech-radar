@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:25:11Z",
+  "updated_at": "2026-12-26T18:16:21Z",
   "items": [
     {
       "title": "Reinforcement learning with prediction-based rewards",
@@ -749,15 +749,6 @@
       "category": "AI & Agents"
     },
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "source": "Hacker News",
-      "published": "Wed, 23 Dec 2026 19:17:45 +0000",
-      "category": "AI & Agents"
-    },
-    {
       "title": "Animating worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
@@ -809,6 +800,15 @@
       "url": "https://openai.com/index/news-corp-and-openai-sign-landmark-multi-year-global-partnership",
       "source": "OpenAI News",
       "published": "Wed, 22 May 2024 13:15:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "Building AI infrastructure with the Effingham County community",
+      "summary": "OpenAI announces Project Camellia in Effingham County, Georgia, with commitments to responsible energy, community investment, jobs, and access to Codex.",
+      "description": "OpenAI announces Project Camellia in Effingham County, Georgia, with commitments to responsible energy, community investment, jobs, and access to Codex.",
+      "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community",
+      "source": "OpenAI News",
+      "published": "Wed, 22 Jul 2026 13:00:00 GMT",
       "category": "AI & Agents"
     }
   ]
