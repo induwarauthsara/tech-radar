@@ -1,157 +1,27 @@
 {
-  "updated_at": "2026-12-27T18:33:08Z",
+  "updated_at": "2026-12-28T23:28:40Z",
   "items": [
     {
-      "name": "whisper",
-      "full_name": "openai/whisper",
-      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
-      "url": "https://github.com/openai/whisper",
-      "language": "Python",
-      "stars_label": "116,143",
-      "period_stars": "249 stars today",
+      "name": "agent-wechat",
+      "full_name": "thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "language": "Rust",
+      "stars_label": "3,459",
+      "period_stars": "873 stars today",
       "trend_period": "Daily"
-    },
-    {
-      "name": "Moltskin-Browser",
-      "full_name": "yushui2022/Moltskin-Browser",
-      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "language": "Python",
-      "stars_label": "1,023",
-      "period_stars": "227 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "everything",
-      "full_name": "HeyPuter/everything",
-      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "url": "https://github.com/HeyPuter/everything",
-      "language": "JavaScript",
-      "stars_label": "13,938",
-      "period_stars": "1,465 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "lusor",
-      "full_name": "lusor-ai/lusor",
-      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "url": "https://github.com/lusor-ai/lusor",
-      "language": "TypeScript",
-      "stars_label": "1,562",
-      "period_stars": "46 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "warp",
-      "full_name": "NVIDIA/warp",
-      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "url": "https://github.com/NVIDIA/warp",
-      "language": "Python",
-      "stars_label": "7,961",
-      "period_stars": "208 stars today",
-      "trend_period": "Daily"
-    },
-    {
-      "name": "Wan2.2",
-      "full_name": "Wan-Video/Wan2.2",
-      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
-      "url": "https://github.com/Wan-Video/Wan2.2",
-      "language": "Python",
-      "stars_label": "21,029",
-      "period_stars": "2,001 stars this month",
-      "trend_period": "Monthly"
-    },
-    {
-      "name": "three.js",
-      "full_name": "mrdoob/three.js",
-      "description": "JavaScript 3D Library.",
-      "url": "https://github.com/mrdoob/three.js",
-      "language": "JavaScript",
-      "stars_label": "122,986",
-      "period_stars": "3,514 stars this month",
-      "trend_period": "Monthly"
     }
   ],
   "developers": [
-    {
-      "name": "iliya",
-      "username": "777genius",
-      "url": "https://github.com/777genius"
-    },
-    {
-      "name": "morluto",
-      "username": "morluto",
-      "url": "https://github.com/morluto"
-    },
-    {
-      "name": "Dmytro Mishkin",
-      "username": "ducha-aiki",
-      "url": "https://github.com/ducha-aiki"
-    },
-    {
-      "name": "Sergey Ovchinnikov",
-      "username": "sokrypton",
-      "url": "https://github.com/sokrypton"
-    },
-    {
-      "name": "Denis Shiryaev",
-      "username": "DenisSergeevitch",
-      "url": "https://github.com/DenisSergeevitch"
-    },
-    {
-      "name": "TerpBot",
-      "username": "OnlyTerp",
-      "url": "https://github.com/OnlyTerp"
-    },
-    {
-      "name": "Mervin Praison",
-      "username": "MervinPraison",
-      "url": "https://github.com/MervinPraison"
-    },
-    {
-      "name": "Maximilian Roos",
-      "username": "max-sixty",
-      "url": "https://github.com/max-sixty"
-    },
-    {
-      "name": "Shubham Saboo",
-      "username": "Shubhamsaboo",
-      "url": "https://github.com/Shubhamsaboo"
-    },
-    {
-      "name": "Mateus Seiboth",
-      "username": "mateusseiboth",
-      "url": "https://github.com/mateusseiboth"
-    },
-    {
-      "name": "Cindy Zhang",
-      "username": "cixzhang",
-      "url": "https://github.com/cixzhang"
-    },
-    {
-      "name": "Garry Tan",
-      "username": "garrytan",
-      "url": "https://github.com/garrytan"
-    },
-    {
-      "name": "David Heinemeier Hansson",
-      "username": "dhh",
-      "url": "https://github.com/dhh"
-    },
     {
       "name": "Igor Lukanin",
       "username": "igorlukanin",
       "url": "https://github.com/igorlukanin"
     },
     {
-      "name": "Vlad Shulcz",
-      "username": "vshulcz",
-      "url": "https://github.com/vshulcz"
-    },
-    {
-      "name": "kalil0321",
-      "username": "kalil0321",
-      "url": "https://github.com/kalil0321"
+      "name": "InlitX",
+      "username": "InlitX",
+      "url": "https://github.com/InlitX"
     },
     {
       "name": "Mert Kaya",
@@ -159,19 +29,89 @@
       "url": "https://github.com/mertkayacs"
     },
     {
+      "name": "Nick Yu",
+      "username": "thisnick",
+      "url": "https://github.com/thisnick"
+    },
+    {
+      "name": "Garry Tan",
+      "username": "garrytan",
+      "url": "https://github.com/garrytan"
+    },
+    {
+      "name": "Sergey Ovchinnikov",
+      "username": "sokrypton",
+      "url": "https://github.com/sokrypton"
+    },
+    {
+      "name": "boykopovar",
+      "username": "boykopovar",
+      "url": "https://github.com/boykopovar"
+    },
+    {
+      "name": "lif",
+      "username": "majiayu000",
+      "url": "https://github.com/majiayu000"
+    },
+    {
+      "name": "mxsm",
+      "username": "mxsm",
+      "url": "https://github.com/mxsm"
+    },
+    {
+      "name": "Mervin Praison",
+      "username": "MervinPraison",
+      "url": "https://github.com/MervinPraison"
+    },
+    {
+      "name": "Aaqibhafeez Khan",
+      "username": "Aaqibhafeezkhan",
+      "url": "https://github.com/Aaqibhafeezkhan"
+    },
+    {
+      "name": "Kun Chen",
+      "username": "kunchenguid",
+      "url": "https://github.com/kunchenguid"
+    },
+    {
+      "name": "Kai",
+      "username": "RealKai42",
+      "url": "https://github.com/RealKai42"
+    },
+    {
+      "name": "Luke Curley",
+      "username": "kixelated",
+      "url": "https://github.com/kixelated"
+    },
+    {
+      "name": "iliya",
+      "username": "777genius",
+      "url": "https://github.com/777genius"
+    },
+    {
+      "name": "Elie Habib",
+      "username": "koala73",
+      "url": "https://github.com/koala73"
+    },
+    {
       "name": "Willie",
       "username": "runkids",
       "url": "https://github.com/runkids"
     },
     {
-      "name": "BaaRai",
-      "username": "BaaRai",
-      "url": "https://github.com/BaaRai"
+      "name": "Matt Van Horn",
+      "username": "mvanhorn",
+      "url": "https://github.com/mvanhorn"
     },
     {
-      "name": "odykyi",
-      "username": "odykyi",
-      "url": "https://github.com/odykyi"
+      "name": "Vlad Shulcz",
+      "username": "vshulcz",
+      "url": "https://github.com/vshulcz"
+    },
+    {
+      "name": "PhantomPtr",
+      "username": "phantomptr",
+      "url": "https://github.com/phantomptr"
     }
   ]
 }
