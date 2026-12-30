@@ -1,25 +1,45 @@
 {
-  "updated_at": "2026-12-29T20:55:03Z",
+  "updated_at": "2026-12-30T20:23:05Z",
   "items": [
     {
-      "name": "raea",
-      "full_name": "shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-      "url": "https://github.com/shinyobjectz/raea",
-      "language": "TypeScript",
-      "stars_label": "7,594",
-      "period_stars": "222 stars today",
+      "name": "VoxCPM",
+      "full_name": "OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "language": "Python",
+      "stars_label": "46,592",
+      "period_stars": "487 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "ragflow",
-      "full_name": "infiniflow/ragflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "url": "https://github.com/infiniflow/ragflow",
-      "language": "Go",
-      "stars_label": "96,596",
-      "period_stars": "273 stars today",
+      "name": "marketingskills",
+      "full_name": "coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "language": "JavaScript",
+      "stars_label": "69,830",
+      "period_stars": "409 stars today",
       "trend_period": "Daily"
+    },
+    {
+      "name": "nv-uefi-unlocker",
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "language": "Rust",
+      "stars_label": "5,667",
+      "period_stars": "1,217 stars today",
+      "trend_period": "Daily"
+    },
+    {
+      "name": "ai-pose-gallery-zh",
+      "full_name": "anhao/ai-pose-gallery-zh",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "language": "TypeScript",
+      "stars_label": "13,340",
+      "period_stars": "2,195 stars this week",
+      "trend_period": "Weekly"
     }
   ],
   "developers": [
@@ -29,19 +49,9 @@
       "url": "https://github.com/sokrypton"
     },
     {
-      "name": "Willie",
-      "username": "runkids",
-      "url": "https://github.com/runkids"
-    },
-    {
-      "name": "PhantomPtr",
-      "username": "phantomptr",
-      "url": "https://github.com/phantomptr"
-    },
-    {
-      "name": "iliya",
-      "username": "777genius",
-      "url": "https://github.com/777genius"
+      "name": "Elie Habib",
+      "username": "koala73",
+      "url": "https://github.com/koala73"
     },
     {
       "name": "InlitX",
@@ -49,14 +59,9 @@
       "url": "https://github.com/InlitX"
     },
     {
-      "name": "Nick Yu",
-      "username": "thisnick",
-      "url": "https://github.com/thisnick"
-    },
-    {
-      "name": "Martian",
-      "username": "martian56",
-      "url": "https://github.com/martian56"
+      "name": "Willie",
+      "username": "runkids",
+      "url": "https://github.com/runkids"
     },
     {
       "name": "Garry Tan",
@@ -64,14 +69,39 @@
       "url": "https://github.com/garrytan"
     },
     {
-      "name": "David Sherret",
-      "username": "dsherret",
-      "url": "https://github.com/dsherret"
+      "name": "PhantomPtr",
+      "username": "phantomptr",
+      "url": "https://github.com/phantomptr"
     },
     {
-      "name": "LNP",
-      "username": "LNPANDY",
-      "url": "https://github.com/LNPANDY"
+      "name": "Kun Chen",
+      "username": "kunchenguid",
+      "url": "https://github.com/kunchenguid"
+    },
+    {
+      "name": "lif",
+      "username": "majiayu000",
+      "url": "https://github.com/majiayu000"
+    },
+    {
+      "name": "Nick Yu",
+      "username": "thisnick",
+      "url": "https://github.com/thisnick"
+    },
+    {
+      "name": "Matt Van Horn",
+      "username": "mvanhorn",
+      "url": "https://github.com/mvanhorn"
+    },
+    {
+      "name": "Alexander Panasenko",
+      "username": "alex09x",
+      "url": "https://github.com/alex09x"
+    },
+    {
+      "name": "BaaRai",
+      "username": "BaaRai",
+      "url": "https://github.com/BaaRai"
     },
     {
       "name": "zhayujie",
@@ -79,14 +109,9 @@
       "url": "https://github.com/zhayujie"
     },
     {
-      "name": "Shubham Saboo",
-      "username": "Shubhamsaboo",
-      "url": "https://github.com/Shubhamsaboo"
-    },
-    {
-      "name": "physicsdolphin",
-      "username": "physicsdolphin",
-      "url": "https://github.com/physicsdolphin"
+      "name": "Everett",
+      "username": "everettjf",
+      "url": "https://github.com/everettjf"
     },
     {
       "name": "boykopovar",
@@ -94,34 +119,29 @@
       "url": "https://github.com/boykopovar"
     },
     {
-      "name": "lauren",
-      "username": "poteto",
-      "url": "https://github.com/poteto"
+      "name": "Pekka Enberg",
+      "username": "penberg",
+      "url": "https://github.com/penberg"
     },
     {
-      "name": "DeepCold",
-      "username": "deepcoldy",
-      "url": "https://github.com/deepcoldy"
+      "name": "Kai",
+      "username": "RealKai42",
+      "url": "https://github.com/RealKai42"
     },
     {
-      "name": "Maximilian Roos",
-      "username": "max-sixty",
-      "url": "https://github.com/max-sixty"
+      "name": "Omar Ibrahim",
+      "username": "omaribrahim6",
+      "url": "https://github.com/omaribrahim6"
     },
     {
-      "name": "朱昆鹏",
-      "username": "zhukunpenglinyutong",
-      "url": "https://github.com/zhukunpenglinyutong"
+      "name": "morluto",
+      "username": "morluto",
+      "url": "https://github.com/morluto"
     },
     {
-      "name": "Flávio Martil",
-      "username": "flaviomartil",
-      "url": "https://github.com/flaviomartil"
-    },
-    {
-      "name": "Florian BRUNIAUX",
-      "username": "FlorianBruniaux",
-      "url": "https://github.com/FlorianBruniaux"
+      "name": "physicsdolphin",
+      "username": "physicsdolphin",
+      "url": "https://github.com/physicsdolphin"
     }
   ]
 }
