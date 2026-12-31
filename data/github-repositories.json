@@ -1,62 +1,72 @@
 {
-  "updated_at": "2026-12-30T20:23:05Z",
+  "updated_at": "2026-12-31T20:38:36Z",
   "items": [
     {
-      "name": "VoxCPM",
-      "full_name": "OpenBMB/VoxCPM",
-      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-      "url": "https://github.com/OpenBMB/VoxCPM",
+      "name": "maigret",
+      "full_name": "soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "url": "https://github.com/soxoj/maigret",
       "language": "Python",
-      "stars_label": "46,592",
-      "period_stars": "487 stars today",
+      "stars_label": "42,841",
+      "period_stars": "134 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "marketingskills",
-      "full_name": "coreyhaines31/marketingskills",
-      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "url": "https://github.com/coreyhaines31/marketingskills",
-      "language": "JavaScript",
-      "stars_label": "69,830",
-      "period_stars": "409 stars today",
+      "name": "hatchet",
+      "full_name": "hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "language": "Go",
+      "stars_label": "8,709",
+      "period_stars": "22 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "nv-uefi-unlocker",
-      "full_name": "physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "language": "Rust",
-      "stars_label": "5,667",
-      "period_stars": "1,217 stars today",
+      "name": "deer-flow",
+      "full_name": "bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "url": "https://github.com/bytedance/deer-flow",
+      "language": "Python",
+      "stars_label": "88,201",
+      "period_stars": "403 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "ai-pose-gallery-zh",
-      "full_name": "anhao/ai-pose-gallery-zh",
-      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-      "url": "https://github.com/anhao/ai-pose-gallery-zh",
-      "language": "TypeScript",
-      "stars_label": "13,340",
-      "period_stars": "2,195 stars this week",
-      "trend_period": "Weekly"
+      "name": "MiniCPM-o",
+      "full_name": "OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "language": "Python",
+      "stars_label": "27,993",
+      "period_stars": "208 stars today",
+      "trend_period": "Daily"
     }
   ],
   "developers": [
-    {
-      "name": "Sergey Ovchinnikov",
-      "username": "sokrypton",
-      "url": "https://github.com/sokrypton"
-    },
     {
       "name": "Elie Habib",
       "username": "koala73",
       "url": "https://github.com/koala73"
     },
     {
-      "name": "InlitX",
-      "username": "InlitX",
-      "url": "https://github.com/InlitX"
+      "name": "Mervin Praison",
+      "username": "MervinPraison",
+      "url": "https://github.com/MervinPraison"
+    },
+    {
+      "name": "Edgars Nemše",
+      "username": "MuncleUscles",
+      "url": "https://github.com/MuncleUscles"
+    },
+    {
+      "name": "rUv",
+      "username": "ruvnet",
+      "url": "https://github.com/ruvnet"
+    },
+    {
+      "name": "Martian",
+      "username": "martian56",
+      "url": "https://github.com/martian56"
     },
     {
       "name": "Willie",
@@ -64,49 +74,29 @@
       "url": "https://github.com/runkids"
     },
     {
-      "name": "Garry Tan",
-      "username": "garrytan",
-      "url": "https://github.com/garrytan"
-    },
-    {
-      "name": "PhantomPtr",
-      "username": "phantomptr",
-      "url": "https://github.com/phantomptr"
-    },
-    {
-      "name": "Kun Chen",
-      "username": "kunchenguid",
-      "url": "https://github.com/kunchenguid"
-    },
-    {
-      "name": "lif",
-      "username": "majiayu000",
-      "url": "https://github.com/majiayu000"
-    },
-    {
-      "name": "Nick Yu",
-      "username": "thisnick",
-      "url": "https://github.com/thisnick"
-    },
-    {
-      "name": "Matt Van Horn",
-      "username": "mvanhorn",
-      "url": "https://github.com/mvanhorn"
-    },
-    {
-      "name": "Alexander Panasenko",
-      "username": "alex09x",
-      "url": "https://github.com/alex09x"
-    },
-    {
-      "name": "BaaRai",
-      "username": "BaaRai",
-      "url": "https://github.com/BaaRai"
-    },
-    {
       "name": "zhayujie",
       "username": "zhayujie",
       "url": "https://github.com/zhayujie"
+    },
+    {
+      "name": "InlitX",
+      "username": "InlitX",
+      "url": "https://github.com/InlitX"
+    },
+    {
+      "name": "Maciej Lisiewski",
+      "username": "c2h5oh",
+      "url": "https://github.com/c2h5oh"
+    },
+    {
+      "name": "Maximilian Roos",
+      "username": "max-sixty",
+      "url": "https://github.com/max-sixty"
+    },
+    {
+      "name": "zerx-lab",
+      "username": "zerx-lab",
+      "url": "https://github.com/zerx-lab"
     },
     {
       "name": "Everett",
@@ -114,14 +104,9 @@
       "url": "https://github.com/everettjf"
     },
     {
-      "name": "boykopovar",
-      "username": "boykopovar",
-      "url": "https://github.com/boykopovar"
-    },
-    {
-      "name": "Pekka Enberg",
-      "username": "penberg",
-      "url": "https://github.com/penberg"
+      "name": "朱昆鹏",
+      "username": "zhukunpenglinyutong",
+      "url": "https://github.com/zhukunpenglinyutong"
     },
     {
       "name": "Kai",
@@ -129,19 +114,34 @@
       "url": "https://github.com/RealKai42"
     },
     {
-      "name": "Omar Ibrahim",
-      "username": "omaribrahim6",
-      "url": "https://github.com/omaribrahim6"
-    },
-    {
       "name": "morluto",
       "username": "morluto",
       "url": "https://github.com/morluto"
     },
     {
+      "name": "Andy Anderson",
+      "username": "clubanderson",
+      "url": "https://github.com/clubanderson"
+    },
+    {
+      "name": "Kun Chen",
+      "username": "kunchenguid",
+      "url": "https://github.com/kunchenguid"
+    },
+    {
       "name": "physicsdolphin",
       "username": "physicsdolphin",
       "url": "https://github.com/physicsdolphin"
+    },
+    {
+      "name": "Flávio Martil",
+      "username": "flaviomartil",
+      "url": "https://github.com/flaviomartil"
+    },
+    {
+      "name": "DeepCold",
+      "username": "deepcoldy",
+      "url": "https://github.com/deepcoldy"
     }
   ]
 }

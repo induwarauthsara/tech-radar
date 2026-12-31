@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:23:05Z",
+  "updated_at": "2026-12-31T20:38:36Z",
   "items": [
     {
       "title": "Reinforcement learning with prediction-based rewards",
@@ -101,150 +101,6 @@
       "category": "AI & Agents"
     },
     {
-      "title": "RSS is the best social media network/platform/protocol, here's why",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 20:12:23 +0000",
-      "category": "Technology"
-    },
-    {
-      "title": "Terminal Graphics Kit",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://www.tgk.dev/",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 19:51:05 +0000",
-      "category": "Developer Tools"
-    },
-    {
-      "title": "AI is going to kill us all",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51123267",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 19:44:03 +0000",
-      "category": "AI & Agents"
-    },
-    {
-      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://massr.net/maths/two-synthetic-rh/",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 19:38:51 +0000",
-      "category": "Technology"
-    },
-    {
-      "title": "Past Imperfect: The art of telling the full story",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 19:22:42 +0000",
-      "category": "Technology"
-    },
-    {
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 19:16:35 +0000",
-      "category": "AI & Agents"
-    },
-    {
-      "title": "My Dinner with Rasputin (1924)",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 19:16:23 +0000",
-      "category": "Technology"
-    },
-    {
-      "title": "Hollowing out the entirety of society and economy",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 18:10:57 +0000",
-      "category": "Technology"
-    },
-    {
-      "title": "SpaceX covertly used Anthropic AI to train Grok",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 18:09:34 +0000",
-      "category": "AI & Agents"
-    },
-    {
-      "title": "All Oru woodburning stove monitors recalled",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://www.getoru.com/recall#refund",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 18:06:46 +0000",
-      "category": "Technology"
-    },
-    {
-      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 17:52:33 +0000",
-      "category": "Technology"
-    },
-    {
-      "title": "Withings' reverses banning GrapheneOS after pressure",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 17:30:17 +0000",
-      "category": "Technology"
-    },
-    {
-      "title": "Down the USB-C rabbit hole",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://chuck.is/usb-c/",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 17:21:28 +0000",
-      "category": "Technology"
-    },
-    {
-      "title": "Ladybird is now available for Windows",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 16:50:14 +0000",
-      "category": "AI & Agents"
-    },
-    {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 16:38:29 +0000",
-      "category": "AI & Agents"
-    },
-    {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 16:34:35 +0000",
-      "category": "AI & Agents"
-    },
-    {
       "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
       "description": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
@@ -254,66 +110,21 @@
       "category": "AI & Agents"
     },
     {
-      "title": "Who Gets the Moon's Radio Spectrum?",
+      "title": "JD.com to train 100k engineers to run robots remotely",
       "summary": "Comments",
       "description": "Comments",
-      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
       "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 15:06:49 +0000",
-      "category": "Technology"
+      "published": "Wed, 30 Dec 2026 14:51:36 +0000",
+      "category": "AI & Agents"
     },
     {
-      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
       "summary": "Comments",
       "description": "Comments",
-      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "url": "https://github.com/pgmesa/raxis",
       "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 14:15:09 +0000",
-      "category": "Technology"
-    },
-    {
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 13:37:33 +0000",
-      "category": "Developer Tools"
-    },
-    {
-      "title": "A list of websites that are closed for the holidays",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 10:37:45 +0000",
-      "category": "Technology"
-    },
-    {
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://arxiv.org/abs/2612.42643",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 07:55:12 +0000",
-      "category": "Technology"
-    },
-    {
-      "title": "Beating Neural Nets with Code",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 06:35:19 +0000",
-      "category": "Developer Tools"
-    },
-    {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 04:39:27 +0000",
+      "published": "Wed, 30 Dec 2026 14:05:21 +0000",
       "category": "Technology"
     },
     {
@@ -810,6 +621,195 @@
       "source": "OpenAI News",
       "published": "Wed, 24 Apr 2024 00:00:00 GMT",
       "category": "Technology"
+    },
+    {
+      "title": "GPT-4 API general availability and deprecation of older models in the Completions API",
+      "summary": "GPT-3.5 Turbo, DALL·E and Whisper APIs are also generally available, and we are releasing a deprecation plan for older models of the Completions API, which will retire at the beginning of 2024.",
+      "description": "GPT-3.5 Turbo, DALL·E and Whisper APIs are also generally available, and we are releasing a deprecation plan for older models of the Completions API, which will retire at the beginning of 2024.",
+      "url": "https://openai.com/index/gpt-4-api-general-availability",
+      "source": "OpenAI News",
+      "published": "Wed, 24 Apr 2024 00:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "Introducing ChatGPT and Whisper APIs",
+      "summary": "Open the original source for the full announcement and technical details.",
+      "description": "",
+      "url": "https://openai.com/index/introducing-chatgpt-and-whisper-apis",
+      "source": "OpenAI News",
+      "published": "Wed, 24 Apr 2024 00:00:00 GMT",
+      "category": "Technology"
+    },
+    {
+      "title": "AWS CRT for JavaScript and AWS IoT Device SDK for JavaScript v2 align with the Node.js release schedule",
+      "summary": "The AWS CRT for JavaScript is adopting a policy that aligns with the official Node.js release schedule, providing a predictable timeline for when support for older Node.js versions is dropped. The AWS IoT Device SDK for JavaScript v2 is built on top of AWS CRT for JavaScript, so it shares the same minimum Node.js version. […]",
+      "description": "The AWS CRT for JavaScript is adopting a policy that aligns with the official Node.js release schedule, providing a predictable timeline for when support for older Node.js versions is dropped. The AWS IoT Device SDK for JavaScript v2 is built on top of AWS CRT for JavaScript, so it shares the same minimum Node.js version. […]",
+      "url": "https://aws.amazon.com/blogs/developer/aws-crt-for-javascript-and-aws-iot-device-sdk-for-javascript-v2-align-with-the-node-js-release-schedule/",
+      "source": "AWS Developer Tools Blog",
+      "published": "Wed, 23 Sep 2026 17:13:23 +0000",
+      "category": "Developer Tools"
+    },
+    {
+      "title": "Two years of OpenAI Academy",
+      "summary": "Marking two years of OpenAI Academy and bringing AI skills to even more communities.",
+      "description": "Marking two years of OpenAI Academy and bringing AI skills to even more communities.",
+      "url": "https://openai.com/index/two-years-of-openai-academy",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Sep 2026 16:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "OpenAI extends cyber access to Ukraine for civilian defense",
+      "summary": "OpenAI is extending access to its Daybreak program to the Government of Ukraine to support the cyber defense of civilian infrastructure.",
+      "description": "OpenAI is extending access to its Daybreak program to the Government of Ukraine to support the cyber defense of civilian infrastructure.",
+      "url": "https://openai.com/index/openai-extends-cyber-access-to-ukraine-for-civilian-defense",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Sep 2026 13:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "Ringg’s AI agents resolve up to 65% of customer calls with OpenAI",
+      "summary": "Using GPT-5.6, Ringg powers multilingual agents across voice, chat, WhatsApp, and web for 90% less cost vs. GPT-4.1.",
+      "description": "Using GPT-5.6, Ringg powers multilingual agents across voice, chat, WhatsApp, and web for 90% less cost vs. GPT-4.1.",
+      "url": "https://openai.com/index/ringg",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Sep 2026 12:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "How invideo improves color grading 3x with GPT‑6 Astra",
+      "summary": "With GPT‑6 Astra, invideo plans edits with greater precision, improves color correction and grading threefold, and produces 50 custom effects in one day.",
+      "description": "With GPT‑6 Astra, invideo plans edits with greater precision, improves color correction and grading threefold, and produces 50 custom effects in one day.",
+      "url": "https://openai.com/index/invideo-builds-with-gpt-6-astra",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Sep 2026 12:00:00 GMT",
+      "category": "Developer Tools"
+    },
+    {
+      "title": "Harvey turns legal context into stronger drafts with GPT-6 Astra",
+      "summary": "GPT-6 Astra produces more structured, context-aware legal documents, freeing lawyers to focus on strategy.",
+      "description": "GPT-6 Astra produces more structured, context-aware legal documents, freeing lawyers to focus on strategy.",
+      "url": "https://openai.com/index/harvey-from-context-to-confidence-with-astra",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Sep 2026 12:00:00 GMT",
+      "category": "Technology"
+    },
+    {
+      "title": "Sam Altman’s remarks at the United Nations Security Council",
+      "summary": "OpenAI CEO Sam Altman discusses AI safety, human control, and international cooperation in remarks to the United Nations Security Council.",
+      "description": "OpenAI CEO Sam Altman discusses AI safety, human control, and international cooperation in remarks to the United Nations Security Council.",
+      "url": "https://openai.com/index/sam-altman-un-security-council-remarks",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Sep 2026 12:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "Introducing MentalHealthBench",
+      "summary": "MentalHealthBench is an expert-informed benchmark for evaluating helpful and safe AI responses across realistic mental health conversations.",
+      "description": "MentalHealthBench is an expert-informed benchmark for evaluating helpful and safe AI responses across realistic mental health conversations.",
+      "url": "https://openai.com/index/introducing-mentalhealthbench",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Sep 2026 10:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "ChatGPT Ads expands to Southeast Asia and Taiwan",
+      "summary": "ChatGPT Ads is expanding to Southeast Asia and Taiwan, giving eligible businesses new ways to reach people across more than 60 countries.",
+      "description": "ChatGPT Ads is expanding to Southeast Asia and Taiwan, giving eligible businesses new ways to reach people across more than 60 countries.",
+      "url": "https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Sep 2026 02:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "Airbnb widens access to GPT-6 Astra and OpenAI frontier models",
+      "summary": "Learn how Airbnb is expanding access to GPT-6 Astra and OpenAI frontier models to help engineering teams solve bugs, design systems, and ship faster.",
+      "description": "Learn how Airbnb is expanding access to GPT-6 Astra and OpenAI frontier models to help engineering teams solve bugs, design systems, and ship faster.",
+      "url": "https://openai.com/index/airbnb-gpt-6-astra",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Sep 2026 01:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "Grab and OpenAI bring practical AI skills to Southeast Asia",
+      "summary": "OpenAI and Grab launch GO Forward with AI, a regional programme helping 30,000 partners build practical AI skills across Southeast Asia.",
+      "description": "OpenAI and Grab launch GO Forward with AI, a regional programme helping 30,000 partners build practical AI skills across Southeast Asia.",
+      "url": "https://openai.com/index/grab-openai-ai-skills-southeast-asia",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Sep 2026 00:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "Simplifying, stabilizing, and scaling continuous-time consistency models",
+      "summary": "We’ve simplified, stabilized, and scaled continuous-time consistency models, achieving comparable sample quality to leading diffusion models, while using only two sampling steps.",
+      "description": "We’ve simplified, stabilized, and scaled continuous-time consistency models, achieving comparable sample quality to leading diffusion models, while using only two sampling steps.",
+      "url": "https://openai.com/index/simplifying-stabilizing-and-scaling-continuous-time-consistency-models",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Oct 2024 10:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "Model ML is helping financial firms rebuild with AI from the ground up",
+      "summary": "As part of our Executive Function series, Model ML CEO Chaz Englander discusses how AI-native infrastructure and autonomous agents are transforming financial services workflows.",
+      "description": "As part of our Executive Function series, Model ML CEO Chaz Englander discusses how AI-native infrastructure and autonomous agents are transforming financial services workflows.",
+      "url": "https://openai.com/index/model-ml-chaz-englander",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Jul 2025 00:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "Announcing OpenAI DevDay 2025",
+      "summary": "We’re hosting our third annual OpenAI DevDay on October 6, 2025 at Fort Mason in San Francisco.",
+      "description": "We’re hosting our third annual OpenAI DevDay on October 6, 2025 at Fort Mason in San Francisco.",
+      "url": "https://openai.com/index/announcing-devday-2025",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Jul 2025 00:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "description": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "source": "Cloudflare Blog",
+      "published": "Wed, 23 Dec 2026 20:11:04 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "Introducing our latest image generation model in the API",
+      "summary": "Our latest image generation model is now available in the API via ‘gpt-image-1’—enabling developers and businesses to build professional-grade, customizable visuals directly into their own tools and platforms.",
+      "description": "Our latest image generation model is now available in the API via ‘gpt-image-1’—enabling developers and businesses to build professional-grade, customizable visuals directly into their own tools and platforms.",
+      "url": "https://openai.com/index/image-generation-api",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Apr 2025 10:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "The next chapter for UK sovereign AI",
+      "summary": "OpenAI expands its UK partnership with a new Ministry of Justice agreement, bringing ChatGPT to civil servants. It also introduces UK data residency for ChatGPT Enterprise, ChatGPT Edu, and the API Platform to support trusted and secure AI adoption.",
+      "description": "OpenAI expands its UK partnership with a new Ministry of Justice agreement, bringing ChatGPT to civil servants. It also introduces UK data residency for ChatGPT Enterprise, ChatGPT Edu, and the API Platform to support trusted and secure AI adoption.",
+      "url": "https://openai.com/index/the-next-chapter-for-uk-sovereign-ai",
+      "source": "OpenAI News",
+      "published": "Wed, 22 Oct 2025 16:00:00 GMT",
+      "category": "AI & Agents"
     }
   ]
 }
