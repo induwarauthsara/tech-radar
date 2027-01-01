@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:38:36Z",
+  "updated_at": "2027-01-01T20:58:01Z",
   "seen_repositories": [
     "https://github.com/makecindy/cindy",
     "https://github.com/Nutlope/hallmark",
@@ -356,6 +356,11 @@
     "https://github.com/soxoj/maigret",
     "https://github.com/hatchet-dev/hatchet",
     "https://github.com/bytedance/deer-flow",
-    "https://github.com/OpenBMB/MiniCPM-o"
+    "https://github.com/OpenBMB/MiniCPM-o",
+    "https://github.com/t8y2/motty",
+    "https://github.com/google/osv-scanner",
+    "https://github.com/huggingface/speech-to-speech",
+    "https://github.com/DavidHDev/react-bits",
+    "https://github.com/artemnovitckii/claude-animation-skills"
   ]
 }

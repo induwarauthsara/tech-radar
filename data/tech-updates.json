@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:38:36Z",
+  "updated_at": "2027-01-01T20:58:01Z",
   "items": [
     {
       "title": "Reinforcement learning with prediction-based rewards",
@@ -108,24 +108,6 @@
       "source": "GitHub Blog",
       "published": "Wed, 30 Dec 2026 16:00:00 +0000",
       "category": "AI & Agents"
-    },
-    {
-      "title": "JD.com to train 100k engineers to run robots remotely",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 14:51:36 +0000",
-      "category": "AI & Agents"
-    },
-    {
-      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
-      "summary": "Comments",
-      "description": "Comments",
-      "url": "https://github.com/pgmesa/raxis",
-      "source": "Hacker News",
-      "published": "Wed, 30 Dec 2026 14:05:21 +0000",
-      "category": "Technology"
     },
     {
       "title": "gpt-oss-safeguard technical report",
@@ -809,6 +791,24 @@
       "url": "https://openai.com/index/the-next-chapter-for-uk-sovereign-ai",
       "source": "OpenAI News",
       "published": "Wed, 22 Oct 2025 16:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "AI in Japan—OpenAI’s Japan Economic Blueprint",
+      "summary": "OpenAI’s Japan Economic Blueprint outlines how Japan can harness AI to boost innovation, strengthen competitiveness, and enable sustainable, inclusive growth.",
+      "description": "OpenAI’s Japan Economic Blueprint outlines how Japan can harness AI to boost innovation, strengthen competitiveness, and enable sustainable, inclusive growth.",
+      "url": "https://openai.com/index/japan-economic-blueprint",
+      "source": "OpenAI News",
+      "published": "Wed, 22 Oct 2025 00:00:00 GMT",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "A landmark multi-year global partnership with News Corp",
+      "summary": "Companies Join Forces to Enrich OpenAI’s Generative AI Products and Platforms with Premium Journalism",
+      "description": "Companies Join Forces to Enrich OpenAI’s Generative AI Products and Platforms with Premium Journalism",
+      "url": "https://openai.com/index/news-corp-and-openai-sign-landmark-multi-year-global-partnership",
+      "source": "OpenAI News",
+      "published": "Wed, 22 May 2024 13:15:00 GMT",
       "category": "AI & Agents"
     }
   ]
