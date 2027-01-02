@@ -1,55 +1,45 @@
 {
-  "updated_at": "2027-01-01T20:58:01Z",
+  "updated_at": "2027-01-02T19:01:25Z",
   "items": [
     {
-      "name": "motty",
-      "full_name": "t8y2/motty",
-      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-      "url": "https://github.com/t8y2/motty",
-      "language": "Go",
-      "stars_label": "6,851",
-      "period_stars": "160 stars today",
+      "name": "misterdownloadmanager",
+      "full_name": "anefzaoui/misterdownloadmanager",
+      "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager",
+      "language": "Rust",
+      "stars_label": "29,591",
+      "period_stars": "383 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "osv-scanner",
-      "full_name": "google/osv-scanner",
-      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
-      "url": "https://github.com/google/osv-scanner",
-      "language": "Go",
-      "stars_label": "12,566",
-      "period_stars": "160 stars today",
+      "name": "craft-anything",
+      "full_name": "storytold/craft-anything",
+      "description": "Craft Anything: understand how any software works, and craft your own.",
+      "url": "https://github.com/storytold/craft-anything",
+      "language": "Rust",
+      "stars_label": "59,353",
+      "period_stars": "848 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "speech-to-speech",
-      "full_name": "huggingface/speech-to-speech",
-      "description": "Build voice agents with open-source models",
-      "url": "https://github.com/huggingface/speech-to-speech",
+      "name": "dspy",
+      "full_name": "stanfordnlp/dspy",
+      "description": "DSPy: The framework for programming—not prompting—language models",
+      "url": "https://github.com/stanfordnlp/dspy",
       "language": "Python",
-      "stars_label": "14,680",
-      "period_stars": "225 stars today",
+      "stars_label": "40,368",
+      "period_stars": "364 stars today",
       "trend_period": "Daily"
     },
     {
-      "name": "react-bits",
-      "full_name": "DavidHDev/react-bits",
-      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
-      "url": "https://github.com/DavidHDev/react-bits",
-      "language": "JavaScript",
-      "stars_label": "56,550",
-      "period_stars": "374 stars today",
+      "name": "monica",
+      "full_name": "monicahq/monica",
+      "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+      "url": "https://github.com/monicahq/monica",
+      "language": "PHP",
+      "stars_label": "26,932",
+      "period_stars": "605 stars today",
       "trend_period": "Daily"
-    },
-    {
-      "name": "claude-animation-skills",
-      "full_name": "artemnovitckii/claude-animation-skills",
-      "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
-      "url": "https://github.com/artemnovitckii/claude-animation-skills",
-      "language": "HTML",
-      "stars_label": "4,999",
-      "period_stars": "3,224 stars this month",
-      "trend_period": "Monthly"
     }
   ],
   "developers": [
@@ -59,44 +49,9 @@
       "url": "https://github.com/ruvnet"
     },
     {
-      "name": "TheLegendTubaGuy",
-      "username": "thelegendtubaguy",
-      "url": "https://github.com/thelegendtubaguy"
-    },
-    {
-      "name": "Mervin Praison",
-      "username": "MervinPraison",
-      "url": "https://github.com/MervinPraison"
-    },
-    {
-      "name": "Shangjie Chen",
-      "username": "DeanChensj",
-      "url": "https://github.com/DeanChensj"
-    },
-    {
       "name": "Raullen Chai",
       "username": "raullenchai",
       "url": "https://github.com/raullenchai"
-    },
-    {
-      "name": "DeepCold",
-      "username": "deepcoldy",
-      "url": "https://github.com/deepcoldy"
-    },
-    {
-      "name": "Alexander Panasenko",
-      "username": "alex09x",
-      "url": "https://github.com/alex09x"
-    },
-    {
-      "name": "Everett",
-      "username": "everettjf",
-      "url": "https://github.com/everettjf"
-    },
-    {
-      "name": "zhayujie",
-      "username": "zhayujie",
-      "url": "https://github.com/zhayujie"
     },
     {
       "name": "Elie Habib",
@@ -104,39 +59,19 @@
       "url": "https://github.com/koala73"
     },
     {
-      "name": "physicsdolphin",
-      "username": "physicsdolphin",
-      "url": "https://github.com/physicsdolphin"
+      "name": "Edgars Nemše",
+      "username": "MuncleUscles",
+      "url": "https://github.com/MuncleUscles"
     },
     {
-      "name": "François Martin",
-      "username": "martinfrancois",
-      "url": "https://github.com/martinfrancois"
+      "name": "Mervin Praison",
+      "username": "MervinPraison",
+      "url": "https://github.com/MervinPraison"
     },
     {
-      "name": "BaaRai",
-      "username": "BaaRai",
-      "url": "https://github.com/BaaRai"
-    },
-    {
-      "name": "Kun Chen",
-      "username": "kunchenguid",
-      "url": "https://github.com/kunchenguid"
-    },
-    {
-      "name": "Willie",
-      "username": "runkids",
-      "url": "https://github.com/runkids"
-    },
-    {
-      "name": "tc-mb",
-      "username": "tc-mb",
-      "url": "https://github.com/tc-mb"
-    },
-    {
-      "name": "Garry Tan",
-      "username": "garrytan",
-      "url": "https://github.com/garrytan"
+      "name": "TheLegendTubaGuy",
+      "username": "thelegendtubaguy",
+      "url": "https://github.com/thelegendtubaguy"
     },
     {
       "name": "Claus Ibsen",
@@ -144,14 +79,69 @@
       "url": "https://github.com/davsclaus"
     },
     {
-      "name": "lauren",
-      "username": "poteto",
-      "url": "https://github.com/poteto"
+      "name": "Russell Harmon",
+      "username": "eatnumber1",
+      "url": "https://github.com/eatnumber1"
     },
     {
-      "name": "Wesley Liddick",
-      "username": "Wei-Shaw",
-      "url": "https://github.com/Wei-Shaw"
+      "name": "tt-a1i",
+      "username": "tt-a1i",
+      "url": "https://github.com/tt-a1i"
+    },
+    {
+      "name": "François Martin",
+      "username": "martinfrancois",
+      "url": "https://github.com/martinfrancois"
+    },
+    {
+      "name": "physicsdolphin",
+      "username": "physicsdolphin",
+      "url": "https://github.com/physicsdolphin"
+    },
+    {
+      "name": "morluto",
+      "username": "morluto",
+      "url": "https://github.com/morluto"
+    },
+    {
+      "name": "DeepCold",
+      "username": "deepcoldy",
+      "url": "https://github.com/deepcoldy"
+    },
+    {
+      "name": "Sahil Lavingia",
+      "username": "slavingia",
+      "url": "https://github.com/slavingia"
+    },
+    {
+      "name": "wszqkzqk",
+      "username": "wszqkzqk",
+      "url": "https://github.com/wszqkzqk"
+    },
+    {
+      "name": "Xiaoxia",
+      "username": "78",
+      "url": "https://github.com/78"
+    },
+    {
+      "name": "David Fowler",
+      "username": "davidfowl",
+      "url": "https://github.com/davidfowl"
+    },
+    {
+      "name": "Alexander Panasenko",
+      "username": "alex09x",
+      "url": "https://github.com/alex09x"
+    },
+    {
+      "name": "Garry Tan",
+      "username": "garrytan",
+      "url": "https://github.com/garrytan"
+    },
+    {
+      "name": "Chimney",
+      "username": "ccch1mneyyy",
+      "url": "https://github.com/ccch1mneyyy"
     }
   ]
 }

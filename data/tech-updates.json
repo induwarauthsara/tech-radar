@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:58:01Z",
+  "updated_at": "2027-01-02T19:01:25Z",
   "items": [
     {
       "title": "Reinforcement learning with prediction-based rewards",
@@ -101,6 +101,51 @@
       "category": "AI & Agents"
     },
     {
+      "title": "My 250-kilowatt home radar system",
+      "summary": "Comments",
+      "description": "Comments",
+      "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+      "source": "Hacker News",
+      "published": "Wed, 30 Dec 2026 23:56:19 +0000",
+      "category": "Technology"
+    },
+    {
+      "title": "Amazon loads its lorries onto trains to cross the Alps",
+      "summary": "Comments",
+      "description": "Comments",
+      "url": "https://www.railwaypro.com/wp/amazon-loads-its-lorries-onto-trains-to-cross-the-alps/",
+      "source": "Hacker News",
+      "published": "Wed, 30 Dec 2026 22:20:21 +0000",
+      "category": "AI & Agents"
+    },
+    {
+      "title": "Toronto Subway (Typeface)",
+      "summary": "Comments",
+      "description": "Comments",
+      "url": "https://en.wikipedia.org/wiki/Toronto_Subway_(typeface)",
+      "source": "Hacker News",
+      "published": "Wed, 30 Dec 2026 20:33:37 +0000",
+      "category": "Technology"
+    },
+    {
+      "title": "3D printing: How we print our own server parts",
+      "summary": "Comments",
+      "description": "Comments",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "source": "Hacker News",
+      "published": "Wed, 30 Dec 2026 18:55:50 +0000",
+      "category": "Technology"
+    },
+    {
+      "title": "Fonts Can Do What?",
+      "summary": "Comments",
+      "description": "Comments",
+      "url": "https://techiavellian.com/fonts-can-do-what",
+      "source": "Hacker News",
+      "published": "Wed, 30 Dec 2026 16:18:18 +0000",
+      "category": "Technology"
+    },
+    {
       "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
       "description": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
@@ -108,6 +153,15 @@
       "source": "GitHub Blog",
       "published": "Wed, 30 Dec 2026 16:00:00 +0000",
       "category": "AI & Agents"
+    },
+    {
+      "title": "Show HN: Japanese Bug Fights but it's just a signed distance field",
+      "summary": "Comments",
+      "description": "Comments",
+      "url": "https://hellojomp.com/sdf/",
+      "source": "Hacker News",
+      "published": "Wed, 30 Dec 2026 15:30:57 +0000",
+      "category": "Technology"
     },
     {
       "title": "gpt-oss-safeguard technical report",
@@ -755,60 +809,6 @@
       "url": "https://blog.cloudflare.com/tepd-disaggregation/",
       "source": "Cloudflare Blog",
       "published": "Wed, 23 Dec 2026 20:11:04 GMT",
-      "category": "AI & Agents"
-    },
-    {
-      "title": "Animating worlds",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "url": "https://openai.com/index/animating-worlds",
-      "source": "OpenAI News",
-      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "category": "AI & Agents"
-    },
-    {
-      "title": "A Sonnet for Another Machine",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "OpenAI News",
-      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "category": "AI & Agents"
-    },
-    {
-      "title": "Introducing our latest image generation model in the API",
-      "summary": "Our latest image generation model is now available in the API via ‘gpt-image-1’—enabling developers and businesses to build professional-grade, customizable visuals directly into their own tools and platforms.",
-      "description": "Our latest image generation model is now available in the API via ‘gpt-image-1’—enabling developers and businesses to build professional-grade, customizable visuals directly into their own tools and platforms.",
-      "url": "https://openai.com/index/image-generation-api",
-      "source": "OpenAI News",
-      "published": "Wed, 23 Apr 2025 10:00:00 GMT",
-      "category": "AI & Agents"
-    },
-    {
-      "title": "The next chapter for UK sovereign AI",
-      "summary": "OpenAI expands its UK partnership with a new Ministry of Justice agreement, bringing ChatGPT to civil servants. It also introduces UK data residency for ChatGPT Enterprise, ChatGPT Edu, and the API Platform to support trusted and secure AI adoption.",
-      "description": "OpenAI expands its UK partnership with a new Ministry of Justice agreement, bringing ChatGPT to civil servants. It also introduces UK data residency for ChatGPT Enterprise, ChatGPT Edu, and the API Platform to support trusted and secure AI adoption.",
-      "url": "https://openai.com/index/the-next-chapter-for-uk-sovereign-ai",
-      "source": "OpenAI News",
-      "published": "Wed, 22 Oct 2025 16:00:00 GMT",
-      "category": "AI & Agents"
-    },
-    {
-      "title": "AI in Japan—OpenAI’s Japan Economic Blueprint",
-      "summary": "OpenAI’s Japan Economic Blueprint outlines how Japan can harness AI to boost innovation, strengthen competitiveness, and enable sustainable, inclusive growth.",
-      "description": "OpenAI’s Japan Economic Blueprint outlines how Japan can harness AI to boost innovation, strengthen competitiveness, and enable sustainable, inclusive growth.",
-      "url": "https://openai.com/index/japan-economic-blueprint",
-      "source": "OpenAI News",
-      "published": "Wed, 22 Oct 2025 00:00:00 GMT",
-      "category": "AI & Agents"
-    },
-    {
-      "title": "A landmark multi-year global partnership with News Corp",
-      "summary": "Companies Join Forces to Enrich OpenAI’s Generative AI Products and Platforms with Premium Journalism",
-      "description": "Companies Join Forces to Enrich OpenAI’s Generative AI Products and Platforms with Premium Journalism",
-      "url": "https://openai.com/index/news-corp-and-openai-sign-landmark-multi-year-global-partnership",
-      "source": "OpenAI News",
-      "published": "Wed, 22 May 2024 13:15:00 GMT",
       "category": "AI & Agents"
     }
   ]
